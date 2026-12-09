@@ -1,0 +1,6802 @@
+artist_idx,artist,num_segments
+0,Infected Mushroom,543
+1,Autechre,439
+2,Monolake,346
+3,Venetian Snares,277
+4,Tiësto,268
+5,Orbital,235
+6,Daft Punk,229
+7,The Chemical Brothers,225
+8,Summoning,216
+9,Paul Kalkbrenner,194
+10,Combichrist,191
+11,The Prodigy,187
+12,deadmau5,174
+13,Aphex Twin,169
+14,Sonic Youth,168
+15,Astral Projection,167
+16,Squarepusher,162
+17,Underworld,160
+18,Logistics,159
+19,Four Tet,156
+20,Front Line Assembly,156
+21,Armin van Buuren,150
+22,Kraftwerk,150
+23,New Order,147
+24,Depeche Mode,144
+25,Nine Inch Nails,143
+26,Moby,137
+27,Trentemøller,137
+28,Juno Reactor,136
+29,Napalm Death,136
+30,Amon Tobin,135
+31,Dream Theater,131
+32,Burial,128
+33,The Flashbulb,126
+34,:Wumpscut:,125
+35,Fatboy Slim,125
+36,Front 242,125
+37,Shpongle,125
+38,Rank 1,124
+39,Rodrigo y Gabriela,123
+40,Pig Destroyer,115
+41,VNV Nation,115
+42,Primus,114
+43,Swans,113
+44,The Cure,111
+45,Tortoise,111
+46,Dominik Eulberg,110
+47,Lightning Bolt,110
+48,1200 Micrograms,109
+49,Tosca,109
+50,Ayria,108
+51,Can,106
+52,Metallica,106
+53,Skream,106
+54,Feindflug,105
+55,Basic Channel,104
+56,Netsky,104
+57,Tactical Sekt,104
+58,Above & Beyond,101
+59,High Contrast,97
+60,Booka Shade,96
+61,Dzihan & Kamien,96
+62,Assemblage 23,95
+63,Concord Dawn,95
+64,Hocico,95
+65,Apoptygma Berzerk,94
+66,Fela Kuti,94
+67,Mike Oldfield,94
+68,Black Sun Empire,93
+69,Hybrid,93
+70,Pendulum,93
+71,Apparat,92
+72,The Field,92
+73,Bob Dylan,91
+74,Gui Boratto,91
+75,London Elektricity,91
+76,Suicide Commando,91
+77,Enigma,90
+78,LTJ Bukem,90
+79,Sufjan Stevens,90
+80,Syncopix,90
+81,Clark,89
+82,Quantic,89
+83,Ministry,88
+84,Fluke,87
+85,Massive Attack,87
+86,LCD Soundsystem,86
+87,Iced Earth,85
+88,The Rolling Stones,85
+89,Zedd,85
+90,Ferry Corsten,84
+91,Icon of Coil,84
+92,Modeselektor,84
+93,Paradise Lost,84
+94,The Future Sound of London,83
+95,Zomby,83
+96,Spor,82
+97,Fantômas,81
+98,Noisia,81
+99,Photek,81
+100,Type O Negative,80
+101,65daysofstatic,79
+102,Blut aus Nord,79
+103,Boris Brejcha,79
+104,Meshuggah,79
+105,Perfume,79
+106,Sepultura,79
+107,Groove Armada,77
+108,Lemongrass,77
+109,Distance,76
+110,Pink Floyd,76
+111,Soulfly,76
+112,Terry Riley,76
+113,ATB,75
+114,Beastie Boys,75
+115,Jon Hopkins,75
+116,Justice,75
+117,Mo' Horizons,75
+118,Plastikman,75
+119,Animal Collective,74
+120,Creedence Clearwater Revival,74
+121,DJ Shadow,74
+122,Ed Rush & Optical,74
+123,Holy Fuck,74
+124,Isolée,74
+125,SCSI-9,74
+126,Skalpel,74
+127,Nightwish,73
+128,Rusko,73
+129,Avicii,72
+130,Boards of Canada,72
+131,DJ Fresh,72
+132,The White Stripes,72
+133,Fuck Buttons,71
+134,Radiohead,71
+135,Sub Focus,71
+136,Boxcutter,70
+137,Enslaved,70
+138,Shackleton,70
+139,Scooter,69
+140,Anthrax,68
+141,Delerium,68
+142,Frank Zappa,68
+143,The Orb,68
+144,Actress,67
+145,Beck,67
+146,Broken Note,67
+147,The Black Keys,67
+148,Mr. Oizo,66
+149,Yo La Tengo,66
+150,God Module,65
+151,Mogwai,65
+152,Skinny Puppy,65
+153,Blutengel,64
+154,KMFDM,64
+155,Santana,64
+156,The Alan Parsons Project,64
+157,Faithless,63
+158,My Dying Bride,63
+159,Old Man's Child,63
+160,Tabla Beat Science,63
+161,µ-Ziq,63
+162,Burzum,62
+163,Parov Stelar,62
+164,Ruins,62
+165,Symphony X,62
+166,Covenant,61
+167,Lacrimosa,61
+168,Lusine,61
+169,Thievery Corporation,61
+170,2562,60
+171,Bonobo,60
+172,Calvin Harris,60
+173,Cassius,60
+174,DJ Koze,60
+175,Fat Freddy's Drop,60
+176,Gorillaz,60
+177,Porter Robinson,60
+178,Steve Reich,60
+179,Despised Icon,59
+180,Hallucinogen,59
+181,Led Zeppelin,59
+182,Prince,59
+183,Solomun,59
+184,The Knife,59
+185,The Qemists,59
+186,Alex Smoke,58
+187,Knife Party,58
+188,Plej,58
+189,Simian Mobile Disco,58
+190,Stratovarius,58
+191,The Flaming Lips,58
+192,Tool,58
+193,Katatonia,57
+194,Therion,57
+195,Darude,56
+196,Roni Size,56
+197,Röyksopp,56
+198,Aesthetic Perfection,55
+199,Ellen Allien,55
+200,Rush,55
+201,Vex'd,55
+202,Neu!,54
+203,Nu:Tone,54
+204,Paul van Dyk,54
+205,Skrillex,54
+206,St. Germain,54
+207,Tangerine Dream,54
+208,Benga,53
+209,Boys Noize,53
+210,Cannibal Corpse,53
+211,Cradle of Filth,53
+212,Diary of Dreams,53
+213,Iron Maiden,53
+214,Future Prophecies,52
+215,Junior Boys,52
+216,Leftfield,52
+217,Lindstrøm,52
+218,Scuba,52
+219,The Sisters of Mercy,52
+220,Vitalic,52
+221,Balkan Beat Box,51
+222,Bassnectar,51
+223,David Guetta,51
+224,Immortal,51
+225,Marek Hemmann,51
+226,Static-X,51
+227,The Clash,51
+228,Tiamat,51
+229,Bring Me the Horizon,50
+230,Camo & Krooked,50
+231,Everything Is Made in China,50
+232,múm,50
+233,Cascada,49
+234,Korn,49
+235,Mr. Scruff,49
+236,Gregor Tresher,48
+237,Modest Mouse,48
+238,Mount Kimbie,48
+239,Sascha Funke,48
+240,Shellac,48
+241,Tycho,48
+242,Black Sabbath,47
+243,Coldplay,47
+244,DJ Hazard,47
+245,Dead Can Dance,47
+246,Pearl Jam,47
+247,Queens of the Stone Age,47
+248,Swedish House Mafia,47
+249,Alien Vampires,46
+250,Arovane,46
+251,Basshunter,46
+252,Bathory,46
+253,Broken Social Scene,46
+254,Fritz Kalkbrenner,46
+255,Funker Vogt,46
+256,Klaus Schulze,46
+257,Nacho Sotomayor,46
+258,Nitin Sawhney,46
+259,Opeth,46
+260,Pole,46
+261,Siouxsie and the Banshees,46
+262,The Who,46
+263,Celldweller,45
+264,Cream,45
+265,Rammstein,45
+266,Thurston Moore,45
+267,Arcana,44
+268,Blockhead,44
+269,Blur,44
+270,Fila Brazillia,44
+271,Kult,44
+272,Younger Brother,44
+273,Кино,44
+274,The Avett Brothers,43
+275,The Glitch Mob,43
+276,The Smashing Pumpkins,43
+277,Xasthur,43
+278,Caribou,42
+279,Chromatics,42
+280,Crystal Castles,42
+281,High on Fire,42
+282,M83,42
+283,Noisuf-X,42
+284,RJD2,42
+285,iTAL tEK,42
+286,Beats Antique,41
+287,Chromeo,41
+288,Dark Tranquillity,41
+289,James Blake,41
+290,Sigur Rós,41
+291,The Album Leaf,41
+292,Bob Marley & The Wailers,40
+293,Easy Star All-Stars,40
+294,Fugazi,40
+295,Goldie,40
+296,Marilyn Manson,40
+297,Mujuice,40
+298,Murcof,40
+299,Rob Zombie,40
+300,UNKLE,40
+301,Aerosmith,39
+302,Agonoize,39
+303,Audion,39
+304,David Bowie,39
+305,Hella,39
+306,Iron & Wine,39
+307,Michael Jackson,39
+308,Mouse on Mars,39
+309,Qntal,39
+310,Tame Impala,39
+311,Testament,39
+312,The Berzerker,39
+313,Velvet Acid Christ,39
+314,Astrix,38
+315,Ayreon,38
+316,Cut Copy,38
+317,Enter Shikari,38
+318,Joy Division,38
+319,The Herbaliser,38
+320,Yann Tiersen,38
+321,Arch Enemy,37
+322,Big Bud,37
+323,Biosphere,37
+324,Corvus Corax,37
+325,DJ Zinc,37
+326,Foals,37
+327,Gabriel Ananda,37
+328,Gotan Project,37
+329,Grendel,37
+330,Pretty Lights,37
+331,Rage Against the Machine,37
+332,Richard Devine,37
+333,Secret Chiefs 3,37
+334,Strapping Young Lad,37
+335,The Gathering,37
+336,The Mars Volta,37
+337,The Ocean,37
+338,Buckethead,36
+339,Clubroot,36
+340,DJ Cam,36
+341,Grizzly Bear,36
+342,Hot Chip,36
+343,Jimi Hendrix,36
+344,Junkie XL,36
+345,Machine Head,36
+346,Max Cooper,36
+347,Pryda,36
+348,Queen,36
+349,Red Hot Chili Peppers,36
+350,She Wants Revenge,36
+351,Slipknot,36
+352,Talking Heads,36
+353,Teenage Bad Girl,36
+354,The Doors,36
+355,Theatre of Tragedy,36
+356,Wolves in the Throne Room,36
+357,Yes,36
+358,mind.in.a.box,36
+359,Aborted,35
+360,Air,35
+361,Ben Klock,35
+362,Deine Lakaien,35
+363,Ensiferum,35
+364,FaltyDL,35
+365,Kent,35
+366,Madonna,35
+367,Sasha,35
+368,Slagsmålsklubben,35
+369,Zomboy,35
+370,Archive,34
+371,Clan of Xymox,34
+372,Com Truise,34
+373,Death,34
+374,Death Cab for Cutie,34
+375,Deerhoof,34
+376,Digitalism,34
+377,Dying Fetus,34
+378,Feed Me,34
+379,MGMT,34
+380,Metronomy,34
+381,Miles Davis,34
+382,Nachtmahr,34
+383,Nightmares on Wax,34
+384,Primal Scream,34
+385,Project Pitchfork,34
+386,Sevendust,34
+387,The Beatles,34
+388,Thrice,34
+389,Ulver,34
+390,Дельфин,34
+391,Danny Byrd,33
+392,Faun,33
+393,Fields of the Nephilim,33
+394,IAMX,33
+395,Korpiklaani,33
+396,Lamb,33
+397,Laurent Garnier,33
+398,Myslovitz,33
+399,Shining,33
+400,The Crystal Method,33
+401,The Crüxshadows,33
+402,The Temptations,33
+403,Tom Waits,33
+404,U2,33
+405,Unheilig,33
+406,Vader,33
+407,Xploding Plastix,33
+408,Behemoth,32
+409,Commix,32
+410,Cryptopsy,32
+411,El Ten Eleven,32
+412,Electric Universe,32
+413,Evol Intent,32
+414,Fear Factory,32
+415,Fever Ray,32
+416,Manu Chao,32
+417,Mayhem,32
+418,Moonsorrow,32
+419,Owl City,32
+420,Pantha du Prince,32
+421,Rotersand,32
+422,Sofa Surfers,32
+423,Talvin Singh,32
+424,The Police,32
+425,Vibrasphere,32
+426,Wilco,32
+427,Wolf Parade,32
+428,Xiu Xiu,32
+429,Yeah Yeah Yeahs,32
+430,Ляпис Трубецкой,32
+431,Android Lust,31
+432,Death in June,31
+433,Deep Purple,31
+434,"Emerson, Lake & Palmer",31
+435,Empyrium,31
+436,Eric Clapton,31
+437,Feint,31
+438,Fleetwood Mac,31
+439,Foo Fighters,31
+440,Jack Johnson,31
+441,L'Âme Immortelle,31
+442,La Roux,31
+443,Ladytron,31
+444,Lali Puna,31
+445,Nicolas Jaar,31
+446,Perturbator,31
+447,Peter Gabriel,31
+448,Rare Earth,31
+449,Riverside,31
+450,Satyricon,31
+451,Seba,31
+452,Shigeto,31
+453,Susumu Yokota,31
+454,The Bloody Beetroots,31
+455,The Strokes,31
+456,Tinariwen,31
+457,Король и Шут,31
+458,Bauhaus,30
+459,Cocteau Twins,30
+460,Coldcut,30
+461,Deadbeat,30
+462,Dusty Kid,30
+463,Elliott Smith,30
+464,FGFC820,30
+465,Franz Ferdinand,30
+466,Gogol Bordello,30
+467,Green Day,30
+468,Herbie Hancock,30
+469,John Coltrane,30
+470,Lamb of God,30
+471,Lebanon Hanover,30
+472,Liquid Tension Experiment,30
+473,Marduk,30
+474,Mauro Picotto,30
+475,Mortiis,30
+476,Mr. Bungle,30
+477,Nautilus Pompilius,30
+478,Nile,30
+479,O.S.T.R.,30
+480,PJ Harvey,30
+481,PUSH,30
+482,Phaeleh,30
+483,Pig & Dan,30
+484,Slayer,30
+485,Stereolab,30
+486,The Offspring,30
+487,Thom Yorke,30
+488,UB40,30
+489,Amon Amarth,29
+490,Anathema,29
+491,Between the Buried and Me,29
+492,Björk,29
+493,Charles Mingus,29
+494,Don Caballero,29
+495,Entombed,29
+496,MRK1,29
+497,Mala,29
+498,Megadeth,29
+499,Moderat,29
+500,Porcupine Tree,29
+501,Sirenia,29
+502,Subway to Sally,29
+503,Sunset Rubdown,29
+504,The Red Chord,29
+505,Tiga,29
+506,Zемфира,29
+507,Arctic Monkeys,28
+508,At the Gates,28
+509,Autolux,28
+510,Battles,28
+511,Belle and Sebastian,28
+512,Daphni,28
+513,Das Ich,28
+514,Devin Townsend,28
+515,Emilie Autumn,28
+516,Godspeed You! Black Emperor,28
+517,Lady Gaga,28
+518,Lemon Jelly,28
+519,Mathew Jonson,28
+520,"Medeski, Martin and Wood",28
+521,Moonspell,28
+522,Nathan Fake,28
+523,Neil Young,28
+524,Ochre,28
+525,Pain of Salvation,28
+526,Pan-Pot,28
+527,Ram Trilogy,28
+528,Reaper,28
+529,Russian Circles,28
+530,Spoon,28
+531,Steely Dan,28
+532,Thunderball,28
+533,Ария,28
+534,Aphrodite,27
+535,Beneath the Massacre,27
+536,Blackmill,27
+537,Bloc Party,27
+538,Bruce Springsteen,27
+539,Chicane,27
+540,Deathspell Omega,27
+541,Dirtyphonics,27
+542,Do Make Say Think,27
+543,Dopplereffekt,27
+544,Efdemin,27
+545,Faith No More,27
+546,Finntroll,27
+547,Genghis Tron,27
+548,Hardwell,27
+549,Impending Doom,27
+550,Jethro Tull,27
+551,Lifelover,27
+552,Oliver Huntemann,27
+553,Propellerheads,27
+554,Psyclon Nine,27
+555,Red Snapper,27
+556,Rings of Saturn,27
+557,Ronald Jenkees,27
+558,Roxy Music,27
+559,Super8 & Tab,27
+560,The Cardigans,27
+561,The Dillinger Escape Plan,27
+562,Thomas Fehlmann,27
+563,Whitechapel,27
+564,blink-182,27
+565,Abakus,26
+566,And One,26
+567,Basement Jaxx,26
+568,Beirut,26
+569,Black Moth Super Rainbow,26
+570,Boozoo Bajou,26
+571,Broadcast,26
+572,Chimaira,26
+573,Colony 5,26
+574,Cosmic Gate,26
+575,DIR EN GREY,26
+576,Daedelus,26
+577,Darkthrone,26
+578,Emancipator,26
+579,Gas,26
+580,Gotye,26
+581,Graveworm,26
+582,Isis,26
+583,Johnny Cash,26
+584,Klute,26
+585,Kyau vs. Albert,26
+586,Liars,26
+587,Lorn,26
+588,Minilogue,26
+589,Neurosis,26
+590,Panzer AG,26
+591,Paul Ritch,26
+592,Pawel,26
+593,Phutureprimitive,26
+594,Sade,26
+595,Sebastian,26
+596,Sunlounger,26
+597,The Dodos,26
+598,The Sounds,26
+599,Thy Art Is Murder,26
+600,Tim Hecker,26
+601,Сплин,26
+602,Acid Bath,25
+603,Arcade Fire,25
+604,August Burns Red,25
+605,Austra,25
+606,Diplo,25
+607,Eels,25
+608,Einstürzende Neubauten,25
+609,Eisenfunk,25
+610,Emmure,25
+611,Epica,25
+612,Gang Gang Dance,25
+613,Genesis,25
+614,Gesaffelstein,25
+615,Gold Panda,25
+616,Helloween,25
+617,Little Dragon,25
+618,Maybeshewill,25
+619,Mercyful Fate,25
+620,Muse,25
+621,Nero,25
+622,Nirvana,25
+623,Orphaned Land,25
+624,Seabound,25
+625,Solar Fields,25
+626,Talamasca,25
+627,The Mount Fuji Doomjazz Corporation,25
+628,The Notwist,25
+629,Thomas Bronzwaer,25
+630,Total Science,25
+631,Vintersorg,25
+632,Women,25
+633,A Perfect Circle,24
+634,AFX,24
+635,Angelspit,24
+636,Banco De Gaia,24
+637,Calexico,24
+638,Candlemass,24
+639,Coheed and Cambria,24
+640,Converge,24
+641,Dawn of Ashes,24
+642,God Is An Astronaut,24
+643,Groove Coverage,24
+644,Heaven Shall Burn,24
+645,John Frusciante,24
+646,John Maus,24
+647,Kryptic Minds,24
+648,La Dispute,24
+649,Lawrence,24
+650,Luomo,24
+651,Minus 8,24
+652,Mylo,24
+653,Nitzer Ebb,24
+654,Objekt,24
+655,Ohgr,24
+656,Ozzy Osbourne,24
+657,Portugal. The Man,24
+658,Suicide Silence,24
+659,The American Analog Set,24
+660,The Faint,24
+661,The Fall,24
+662,Ленинград,24
+663,AFI,23
+664,Arthur Russell,23
+665,Avenged Sevenfold,23
+666,Baroness,23
+667,Battlelore,23
+668,Blonde Redhead,23
+669,Cornelius,23
+670,De-Phazz,23
+671,Disclosure,23
+672,Eluveitie,23
+673,Enduser,23
+674,Felix da Housecat,23
+675,Floating Points,23
+676,Hey,23
+677,Jamiroquai,23
+678,Jan Jelinek,23
+679,Kasabian,23
+680,Kill the Noise,23
+681,Markus Schulz,23
+682,Mastodon,23
+683,Mylène Farmer,23
+684,Overkill,23
+685,Ratatat,23
+686,Sepalcure,23
+687,Shout Out Louds,23
+688,Soundgarden,23
+689,System 7,23
+690,Telefon Tel Aviv,23
+691,The Fall of Troy,23
+692,The Velvet Underground,23
+693,AC/DC,22
+694,Agalloch,22
+695,Anaal Nathrakh,22
+696,Angels & Airwaves,22
+697,Atari Teenage Riot,22
+698,Chelsea Wolfe,22
+699,Clutch,22
+700,Curtis Mayfield,22
+701,Cyantific,22
+702,DJ Hype,22
+703,Edguy,22
+704,Editors,22
+705,Einherjer,22
+706,Emperor,22
+707,Goldfrapp,22
+708,Gregory Isaacs,22
+709,Irfan,22
+710,John Mayer,22
+711,King Gizzard & The Lizard Wizard,22
+712,Kollektiv Turmstrasse,22
+713,Lebensessenz,22
+714,Loscil,22
+715,M.I.A.,22
+716,Moloko,22
+717,Morphine,22
+718,No Doubt,22
+719,Paysage d'Hiver,22
+720,Phace,22
+721,Samael,22
+722,Sigma,22
+723,Talk Talk,22
+724,Tears for Fears,22
+725,The Presets,22
+726,The Rapture,22
+727,The Tallest Man on Earth,22
+728,Tim Berg,22
+729,Totally Enormous Extinct Dinosaurs,22
+730,Trivium,22
+731,Unearth,22
+732,Way Out West,22
+733,Windir,22
+734,Żywiołak,22
+735,坂本龍一,22
+736,...And You Will Know Us by the Trail of Dead,21
+737,808 State,21
+738,A Sunny Day In Glasgow,21
+739,Anja Schneider,21
+740,Apocalyptica,21
+741,Black Rebel Motorcycle Club,21
+742,Bluetech,21
+743,Bright Eyes,21
+744,Cujo,21
+745,Diamanda Galás,21
+746,Dire Straits,21
+747,Foxy Shazam,21
+748,Gary Numan,21
+749,Grimes,21
+750,Groundation,21
+751,Helios,21
+752,Incubus,21
+753,Jazzanova,21
+754,Karunesh,21
+755,Kavinsky,21
+756,Kings of Convenience,21
+757,Kitaro,21
+758,Konflict,21
+759,LFO,21
+760,MSTRKRFT,21
+761,Mad Caddies,21
+762,Major Lazer,21
+763,Manic Street Preachers,21
+764,Martin Buttrich,21
+765,Medwyn Goodall,21
+766,Merzbow,21
+767,Morrissey,21
+768,Neaera,21
+769,Nevermore,21
+770,PANTyRAiD,21
+771,Philip Glass,21
+772,Prefuse 73,21
+773,Proem,21
+774,Razed in Black,21
+775,Scissor Sisters,21
+776,St. Vincent,21
+777,The New Pornographers,21
+778,Vampire Weekend,21
+779,Waldeck,21
+780,XP8,21
+781,XT Force,21
+782,Alcest,20
+783,Ali Farka Touré,20
+784,Alkaline Trio,20
+785,Altar of Plagues,20
+786,And So I Watch You From Afar,20
+787,Bad Manners,20
+788,Ben Harper,20
+789,Blackfilm,20
+790,Bombay Bicycle Club,20
+791,Buraka Som Sistema,20
+792,Caravan Palace,20
+793,Code 64,20
+794,College,20
+795,Cult of Luna,20
+796,Dave Matthews Band,20
+797,Death in Vegas,20
+798,Deerhunter,20
+799,Derek and the Dominos,20
+800,Dinosaur Jr.,20
+801,Eskmo,20
+802,Flesh Field,20
+803,Flux Pavilion,20
+804,Gillian Welch,20
+805,Guns N' Roses,20
+806,Jaga Jazzist,20
+807,James Figurine,20
+808,John Williams,20
+809,Justin Timberlake,20
+810,Kiuas,20
+811,Less Than Jake,20
+812,Marissa Nadler,20
+813,Melvins,20
+814,Motörhead,20
+815,Municipal Waste,20
+816,Nicola Conte,20
+817,Nina Simone,20
+818,Orjan Nilsen,20
+819,Out Hud,20
+820,Polygon Window,20
+821,Psyche,20
+822,Refused,20
+823,Rotting Christ,20
+824,Ryan Adams,20
+825,Soman,20
+826,Stimming,20
+827,Telemetrik,20
+828,The Dust Brothers,20
+829,The Human League,20
+830,The Jesus and Mary Chain,20
+831,Tristania,20
+832,Unter Null,20
+833,Warpaint,20
+834,Ween,20
+835,Wolfmother,20
+836,Agoria,19
+837,Ahab,19
+838,Alice in Chains,19
+839,Anders Ilar,19
+840,Andy McKee,19
+841,Animal Джаz,19
+842,Animosity,19
+843,Apollo 440,19
+844,Axwell,19
+845,Balmorhea,19
+846,Birdy Nam Nam,19
+847,Black Eyed Peas,19
+848,Blood Orange,19
+849,Blue Six,19
+850,Boddika,19
+851,Breakbeat Era,19
+852,Carnifex,19
+853,Danzig,19
+854,Dark Funeral,19
+855,Darkstar,19
+856,Diablo Swing Orchestra,19
+857,Echo & the Bunnymen,19
+858,Eluvium,19
+859,Example,19
+860,Exodus,19
+861,Fischerspooner,19
+862,Flying Lotus,19
+863,Frozen Plasma,19
+864,Ganja White Night,19
+865,Godflesh,19
+866,Gojira,19
+867,Health,19
+868,Hollenthon,19
+869,Horsepower Productions,19
+870,Laraaji,19
+871,Led Zepagain,19
+872,Ludovico Einaudi,19
+873,Miike Snow,19
+874,Parkway Drive,19
+875,Pond,19
+876,Puscifer,19
+877,Pzychobitch,19
+878,Reso,19
+879,Shakira,19
+880,Ska-P,19
+881,Sonata Arctica,19
+882,The Cars,19
+883,The Cinematic Orchestra,19
+884,The Smiths,19
+885,The Stone Roses,19
+886,Vangelis,19
+887,Yeasayer,19
+888,Yppah,19
+889,雅-MIYAVI-,19
+890,ADULT.,18
+891,Afrojack,18
+892,Alex Under,18
+893,Amorphis,18
+894,Aquasky,18
+895,Arkona,18
+896,B-Complex,18
+897,Bodi Bill,18
+898,Caspa,18
+899,Cookie Monsta,18
+900,DIIV,18
+901,Danger,18
+902,Dirty Vegas,18
+903,Dope Stars Inc.,18
+904,Feist,18
+905,Girls,18
+906,HammerFall,18
+907,Jeff Mills,18
+908,Jega,18
+909,Jesu,18
+910,Joe Satriani,18
+911,Joni Mitchell,18
+912,Joris Delacroix,18
+913,Kaskade,18
+914,Kid Loco,18
+915,L'Arc~en~Ciel,18
+916,Lindsey Stirling,18
+917,Lone,18
+918,Low,18
+919,Luke Vibert,18
+920,Lunice,18
+921,M. Ward,18
+922,Madlib,18
+923,Micatone,18
+924,Mindless Self Indulgence,18
+925,Pantera,18
+926,Pantha du Prince & The Bell Laboratory,18
+927,Paul Oakenfold,18
+928,Pink Martini,18
+929,Plaid,18
+930,Radio Moscow,18
+931,Ryoji Ikeda,18
+932,SHNARPH!,18
+933,Saltillo,18
+934,Sarah Brightman,18
+935,Sodom,18
+936,Soft Machine,18
+937,Sublime,18
+938,Supertramp,18
+939,Swayzak,18
+940,System F,18
+941,The Birthday Massacre,18
+942,The National,18
+943,The Sound of Animals Fighting,18
+944,The Whitest Boy Alive,18
+945,Týr,18
+946,Winds of Plague,18
+947,Woodkid,18
+948,ZZ Top,18
+949,Агата Кристи,18
+950,Andrew Bird,17
+951,Andy Hunter°,17
+952,Angra,17
+953,Animals as Leaders,17
+954,Antimatter,17
+955,Arnej,17
+956,Arsonists Get All The Girls,17
+957,Beach House,17
+958,Benassi Bros.,17
+959,Benny Benassi,17
+960,Bola,17
+961,Burning Spear,17
+962,Cake,17
+963,Caspian,17
+964,Cattle Decapitation,17
+965,Dargaard,17
+966,Death from Above 1979,17
+967,Devendra Banhart,17
+968,DevilDriver,17
+969,Die Apokalyptischen Reiter,17
+970,Die Krupps,17
+971,"Does It Offend You, Yeah?",17
+972,Electric Light Orchestra,17
+973,Excision,17
+974,Gentle Giant,17
+975,Giraffage,17
+976,Glass Candy,17
+977,Gothminister,17
+978,Have a Nice Life,17
+979,Heimataerde,17
+980,Interpol,17
+981,Japandroids,17
+982,Jeff Beck,17
+983,Kreator,17
+984,Mano Negra,17
+985,Metric,17
+986,Niyaz,17
+987,Novaspace,17
+988,Orchestral Manoeuvres in the Dark,17
+989,Paul Simon,17
+990,Placebo,17
+991,Powerwolf,17
+992,Reel Big Fish,17
+993,Robert Miles,17
+994,Scorpions,17
+995,Serge Gainsbourg,17
+996,Sleep,17
+997,Strachy Na Lachy,17
+998,Superpitcher,17
+999,Tanzwut,17
+1000,The Haunted,17
+1001,The Kilimanjaro Darkjazz Ensemble,17
+1002,The Radio Dept.,17
+1003,The Raveonettes,17
+1004,The Residents,17
+1005,The Ting Tings,17
+1006,Theo Parrish,17
+1007,Throbbing Gristle,17
+1008,Tori Amos,17
+1009,Tricky,17
+1010,War from a Harlots Mouth,17
+1011,WhoMadeWho,17
+1012,Wilkinson,17
+1013,Yelle,17
+1014,Сектор Газа,17
+1015,A Silver Mt. Zion,16
+1016,Adrian Lux,16
+1017,Benighted,16
+1018,Betraying the Martyrs,16
+1019,Big Black,16
+1020,Black Dice,16
+1021,Blank & Jones,16
+1022,Bleeding Through,16
+1023,Boris,16
+1024,Cathedral,16
+1025,Coil,16
+1026,D'Angelo,16
+1027,DJ Shah feat. Adrina Thorpe,16
+1028,David Arkenstone,16
+1029,Dengue Fever,16
+1030,Dido,16
+1031,Dillinja,16
+1032,Dimmu Borgir,16
+1033,Dirty Beaches,16
+1034,Disturbed,16
+1035,Drumcorps,16
+1036,Electric Wizard,16
+1037,Elton John,16
+1038,Engenheiros Do Hawaii,16
+1039,Extrawelt,16
+1040,Faces,16
+1041,Flёur,16
+1042,Gang of Four,16
+1043,Gorgoroth,16
+1044,Greyboy,16
+1045,GusGus,16
+1046,HORSE the band,16
+1047,In Extremo,16
+1048,Insomnium,16
+1049,John Talabot,16
+1050,Kings of Leon,16
+1051,Lotus,16
+1052,Lou Reed,16
+1053,Lumen,16
+1054,Martin Garrix,16
+1055,Matrix & Futurebound,16
+1056,Maxwell,16
+1057,Minus the Bear,16
+1058,Mistabishi,16
+1059,Morcheeba,16
+1060,N'to,16
+1061,Nick Drake,16
+1062,Nôze,16
+1063,Panda Bear,16
+1064,Passion Pit,16
+1065,Peaches,16
+1066,Pnau,16
+1067,Public Image Ltd.,16
+1068,SBTRKT,16
+1069,Sabrepulse,16
+1070,Sash!,16
+1071,Scott Grooves,16
+1072,Sikth,16
+1073,Spiritualized,16
+1074,Steve Angello,16
+1075,Streetlight Manifesto,16
+1076,Sunny Day Real Estate,16
+1077,Switchblade Symphony,16
+1078,The Avalanches,16
+1079,The Cat Empire,16
+1080,The Field Mice,16
+1081,The War on Drugs,16
+1082,"Tyler, the Creator",16
+1083,Untold,16
+1084,Volbeat,16
+1085,Wolfgang Gartner,16
+1086,World's End Girlfriend,16
+1087,Wormrot,16
+1088,X Japan,16
+1089,X-Fusion,16
+1090,Zero 7,16
+1091,Zola Jesus,16
+1092,of Montreal,16
+1093,311,15
+1094,8 Wonders,15
+1095,Akira Yamaoka,15
+1096,Amon Düül II,15
+1097,Antibalas Afrobeat Orchestra,15
+1098,Asura,15
+1099,At the Drive-In,15
+1100,Audio Bullys,15
+1101,B.B. King,15
+1102,BADBADNOTGOOD,15
+1103,Bat for Lashes,15
+1104,Ben Howard,15
+1105,Black Mountain,15
+1106,Brian Eno & David Byrne,15
+1107,Caliban,15
+1108,Cat Power,15
+1109,Chelsea Grin,15
+1110,Dada Life,15
+1111,Darkspace,15
+1112,Desiderii Marginis,15
+1113,Devin Townsend Project,15
+1114,Dillon Francis,15
+1115,Drake,15
+1116,Elbow,15
+1117,Elder,15
+1118,Elend,15
+1119,Elvis Presley,15
+1120,Eyehategod,15
+1121,Fennesz,15
+1122,Gescom,15
+1123,Ghost Brigade,15
+1124,Green Carnation,15
+1125,Holden,15
+1126,Holy Ghost!,15
+1127,I Declare War,15
+1128,Islands,15
+1129,Jason Mraz,15
+1130,Jonny L,15
+1131,Junip,15
+1132,Kate Bush,15
+1133,Killing Joke,15
+1134,Killswitch Engage,15
+1135,Komonazmuk,15
+1136,La Femme,15
+1137,Lacuna Coil,15
+1138,Lenny Kravitz,15
+1139,Leonard Cohen,15
+1140,Limp Bizkit,15
+1141,Linkin Park,15
+1142,Long Distance Calling,15
+1143,Los Fabulosos Cadillacs,15
+1144,Mando Diao,15
+1145,Marco V,15
+1146,Martyn,15
+1147,Matmos,15
+1148,Melt-Banana,15
+1149,Minutemen,15
+1150,Misery Index,15
+1151,Modulate,15
+1152,Noise Unit,15
+1153,Norah Jones,15
+1154,Om,15
+1155,Patrice Bäumel,15
+1156,Pavement,15
+1157,Periphery,15
+1158,Popof,15
+1159,Robyn,15
+1160,Rone,15
+1161,Sandro Silva & Quintino,15
+1162,Sarah McLachlan,15
+1163,Scott Walker,15
+1164,Shantel,15
+1165,Stars,15
+1166,Steve Vai,15
+1167,Suffokate,15
+1168,Swallow the Sun,15
+1169,Syrian,15
+1170,The Contortionist,15
+1171,The Dresden Dolls,15
+1172,The Fiery Furnaces,15
+1173,The Number Twelve Looks Like You,15
+1174,The Verve,15
+1175,Ulrich Schnauss,15
+1176,東京事変,15
+1177,4 Strings,14
+1178,ABBA,14
+1179,Adele,14
+1180,Alexisonfire,14
+1181,All Shall Perish,14
+1182,Amethystium,14
+1183,Atlas Sound,14
+1184,BABYMETAL,14
+1185,Bad Company,14
+1186,Blind Guardian,14
+1187,Borgore,14
+1188,Brian Eno,14
+1189,Brookes Brothers,14
+1190,Budka Suflera,14
+1191,Captain Beefheart & His Magic Band,14
+1192,Cibo Matto,14
+1193,Cirez D,14
+1194,Corrosion of Conformity,14
+1195,Cranes,14
+1196,DJ Mehdi,14
+1197,Deftones,14
+1198,Delta Heavy,14
+1199,Donna Summer,14
+1200,E*vax,14
+1201,Grouper,14
+1202,Hans Zimmer,14
+1203,Herbert,14
+1204,Hird,14
+1205,Howard Shore,14
+1206,Hypocrisy,14
+1207,Ion Dissonance,14
+1208,Jelonek,14
+1209,Johnny Winter,14
+1210,Justus Köhncke,14
+1211,Kalliope,14
+1212,King Tubby,14
+1213,Klaypex,14
+1214,Krewella,14
+1215,Kurt Vile,14
+1216,Kygo,14
+1217,Laibach,14
+1218,Lasgo,14
+1219,Manowar,14
+1220,Marc Romboy,14
+1221,Matisyahu,14
+1222,Matthew Dear,14
+1223,Modjo,14
+1224,Motion City Soundtrack,14
+1225,Motorcitysoul,14
+1226,Mägo de Oz,14
+1227,Nic Chagall,14
+1228,Pain,14
+1229,Paperclip People,14
+1230,Pet Shop Boys,14
+1231,Piemont,14
+1232,Pretty Girls Make Graves,14
+1233,Rustie,14
+1234,Sabaton,14
+1235,Sander Kleinenberg,14
+1236,Sandro Silva,14
+1237,Silverchair,14
+1238,Skanna,14
+1239,Sly & The Family Stone,14
+1240,Soil,14
+1241,TC,14
+1242,Tarja,14
+1243,The Algorithm,14
+1244,The Books,14
+1245,The Decemberists,14
+1246,The Hives,14
+1247,The Kovenant,14
+1248,The Neon Judgement,14
+1249,The Skatalites,14
+1250,The Specials,14
+1251,Thee Oh Sees,14
+1252,Tigerskin,14
+1253,Troublemakers,14
+1254,Turisas,14
+1255,Umbra Et Imago,14
+1256,Wagon Christ,14
+1257,Zeds Dead,14
+1258,pg.lost,14
+1259,ムック,14
+1260,椎名林檎,14
+1261,1349,13
+1262,Adam Johnson,13
+1263,Alarm Will Sound,13
+1264,Anna von Hausswolff,13
+1265,Architecture in Helsinki,13
+1266,Art Blakey & The Jazz Messengers,13
+1267,Asian Dub Foundation,13
+1268,Awolnation,13
+1269,Axel Bartsch,13
+1270,B12,13
+1271,Bad Brains,13
+1272,Balearic Bill,13
+1273,Ben Folds Five,13
+1274,Black Uhuru,13
+1275,Blackmore's Night,13
+1276,Bleed from Within,13
+1277,Blondie,13
+1278,Booker T. & the MG's,13
+1279,Born of Osiris,13
+1280,Brazilian Girls,13
+1281,Conjure One,13
+1282,DJ Food,13
+1283,DJ Krush,13
+1284,Dakota,13
+1285,Dan Deacon,13
+1286,Data,13
+1287,Decoded Feedback,13
+1288,Def Leppard,13
+1289,Destroyer,13
+1290,Dioxyde,13
+1291,Dizzee Rascal & Armand Van Helden,13
+1292,Django Reinhardt,13
+1293,Download,13
+1294,Drudkh,13
+1295,Eagles of Death Metal,13
+1296,Eric Prydz,13
+1297,Eurythmics,13
+1298,Fake Blood,13
+1299,Fedde Le Grand,13
+1300,Firewind,13
+1301,Godsmack,13
+1302,Holden & Thompson,13
+1303,Hüsker Dü,13
+1304,Indios Bravos,13
+1305,Jack White,13
+1306,Jonas Steur,13
+1307,Kansas,13
+1308,Kanye West,13
+1309,Karsh Kale,13
+1310,Lantlôs,13
+1311,Lunatic Soul,13
+1312,Marcel Woods,13
+1313,Marek Bois,13
+1314,Matthias Tanzmann,13
+1315,Miss Kittin,13
+1316,Mono,13
+1317,Máire Brennan,13
+1318,Narsilion,13
+1319,Nasum,13
+1320,Ne Obliviscaris,13
+1321,Nurse With Wound,13
+1322,Pentagram,13
+1323,Peter Bjorn and John,13
+1324,Primordial,13
+1325,Ramadanman,13
+1326,Ray LaMontagne,13
+1327,Robert Hood,13
+1328,Saor,13
+1329,Shimon,13
+1330,Shulman,13
+1331,Silversun Pickups,13
+1332,Simon & Garfunkel,13
+1333,Sleater-Kinney,13
+1334,Sleigh Bells,13
+1335,Snow Patrol,13
+1336,Southside Spinners,13
+1337,Stasis,13
+1338,Still Going,13
+1339,Stone Temple Pilots,13
+1340,Sum 41,13
+1341,Sébastien Tellier,13
+1342,The Beta Band,13
+1343,The Brian Jonestown Massacre,13
+1344,The Flatliners,13
+1345,The Hitmen,13
+1346,The Horrors,13
+1347,The Magnetic Fields,13
+1348,The Pipes And Drums Of The Royal Tank regiment,13
+1349,The Postal Service,13
+1350,Toasty,13
+1351,Tommy Trash,13
+1352,Trail of Tears,13
+1353,Two Door Cinema Club,13
+1354,United Future Organization,13
+1355,Urbs,13
+1356,Van Halen,13
+1357,Veil of Maya,13
+1358,Vive La Fête,13
+1359,Weather Report,13
+1360,White Lies,13
+1361,Wild Nothing,13
+1362,happysad,13
+1363,16bit,12
+1364,9 Lazy 9,12
+1365,A Place to Bury Strangers,12
+1366,ASIAN KUNG-FU GENERATION,12
+1367,Achillea,12
+1368,Aes Dana,12
+1369,After the Burial,12
+1370,Anna Ternheim,12
+1371,Architects,12
+1372,Ashbury Heights,12
+1373,Attila,12
+1374,Bar 9,12
+1375,Ben Frost,12
+1376,Billy Joel,12
+1377,Blue Stahli,12
+1378,Blue Öyster Cult,12
+1379,Brain Drill,12
+1380,Breathe Carolina,12
+1381,Brothomstates,12
+1382,C2C,12
+1383,Carolina Chocolate Drops,12
+1384,Chic,12
+1385,Chicago,12
+1386,Cold Cave,12
+1387,Coma,12
+1388,Culture Shock,12
+1389,Darkside,12
+1390,Datsik,12
+1391,Deafheaven,12
+1392,Desimal,12
+1393,Detektivbyrån,12
+1394,Devourment,12
+1395,Dälek,12
+1396,Earth,12
+1397,Electrelane,12
+1398,Elektrochemie,12
+1399,Emilíana Torrini,12
+1400,Empire of the Sun,12
+1401,Era,12
+1402,Flunk,12
+1403,Forest Swords,12
+1404,Foster the People,12
+1405,Frightened Rabbit,12
+1406,Frédéric Chopin,12
+1407,GAK,12
+1408,Galaxie 500,12
+1409,Geomatic,12
+1410,HAIM,12
+1411,Haggard,12
+1412,Hank Williams,12
+1413,Hauschka,12
+1414,Heathen,12
+1415,Heinrichs & Hirtenfellner,12
+1416,High Tone,12
+1417,In Flames,12
+1418,Jackson Browne,12
+1419,Jesse Cook,12
+1420,Jimmy Eat World,12
+1421,Joker & Ginz,12
+1422,Jon & Vangelis,12
+1423,Jon Schmidt,12
+1424,José González,12
+1425,Kai Tracid,12
+1426,Kamelot,12
+1427,Katy Perry,12
+1428,Kuedo,12
+1429,Lake People,12
+1430,Lao Che,12
+1431,Le Butcherettes,12
+1432,Liquid Liquid,12
+1433,Little People,12
+1434,London After Midnight,12
+1435,Lulu Rouge,12
+1436,Maria Peszek,12
+1437,Mazzy Star,12
+1438,Mesh,12
+1439,Mew,12
+1440,My Morning Jacket,12
+1441,Norma Jean,12
+1442,Nujabes,12
+1443,Oi Va Voi,12
+1444,Oomph!,12
+1445,Ott,12
+1446,Overseer,12
+1447,Pan Sonic,12
+1448,Pulp,12
+1449,Pulsedriver,12
+1450,Quarion,12
+1451,Rotten Sound,12
+1452,Schandmaul,12
+1453,School of Seven Bells,12
+1454,Seefeel,12
+1455,Sevdaliza,12
+1456,Shapeshifter,12
+1457,Shimon & Andy C,12
+1458,Shinichi Osawa,12
+1459,Skazi,12
+1460,Skee Mask,12
+1461,Skindred,12
+1462,Slowdive,12
+1463,Speedy J,12
+1464,Stille Volk,12
+1465,Suicide,12
+1466,Sunn O))),12
+1467,TV on the Radio,12
+1468,Television,12
+1469,The Chameleons,12
+1470,The Devil Wears Prada,12
+1471,The Feelies,12
+1472,The Range,12
+1473,The Soft Moon,12
+1474,The xx,12
+1475,Tides From Nebula,12
+1476,Underoath,12
+1477,Venom,12
+1478,Wax Tailor,12
+1479,Witchcraft,12
+1480,Ypey,12
+1481,Zombie Girl,12
+1482,Ólafur Arnalds,12
+1483,Пикник,12
+1484,ギルガメッシュ,12
+1485,Adam F,11
+1486,Art Blakey,11
+1487,Badmarsh & Shri,11
+1488,Band of Horses,11
+1489,Becoming the Archetype,11
+1490,Black Sun Empire & Noisia,11
+1491,Bloodhound Gang,11
+1492,Bonga,11
+1493,Borknagar,11
+1494,CJ Bolland,11
+1495,Cansei de Ser Sexy,11
+1496,Carpathian Forest,11
+1497,Centhron,11
+1498,Circus Maximus,11
+1499,City and Colour,11
+1500,Clap Your Hands Say Yeah,11
+1501,Clear View,11
+1502,Closer Musik,11
+1503,"Crosby, Stills & Nash",11
+1504,Cruachan,11
+1505,Culture Beat,11
+1506,Cymande,11
+1507,Dabrye,11
+1508,Dance With The Dead,11
+1509,Deicide,11
+1510,Derrick May,11
+1511,Die Antwoord,11
+1512,Die Sektor,11
+1513,Digital,11
+1514,Doves,11
+1515,Dubfire,11
+1516,Duran Duran,11
+1517,Equilibrium,11
+1518,Erlend Øye,11
+1519,Eternal Tears of Sorrow,11
+1520,Evergreen Terrace,11
+1521,Fall Out Boy,11
+1522,Farah,11
+1523,Faul,11
+1524,Felix Cartal,11
+1525,Fiona Apple,11
+1526,Garbage,11
+1527,Gatekeeper,11
+1528,Hatesphere,11
+1529,Haujobb,11
+1530,Headhunter,11
+1531,Hellhammer,11
+1532,Helmet,11
+1533,High Places,11
+1534,Hooverphonic,11
+1535,Ihsahn,11
+1536,Insect Warfare,11
+1537,Isaac Hayes,11
+1538,Isan,11
+1539,Jaco Pastorius,11
+1540,Janelle Monáe,11
+1541,Janet Jackson,11
+1542,Janis Joplin,11
+1543,John Mayall & The Bluesbreakers,11
+1544,John Scofield,11
+1545,Kangding Ray,11
+1546,Kap Bambino,11
+1547,Karen O and the Kids,11
+1548,Kiasmos,11
+1549,King Dude,11
+1550,Kivimetsän Druidi,11
+1551,Klangkarussell,11
+1552,Kruder & Dorfmeister,11
+1553,Kultur Shock,11
+1554,Loreena McKennitt,11
+1555,Los Campesinos!,11
+1556,Lykke Li,11
+1557,Lynyrd Skynyrd,11
+1558,Maanam,11
+1559,Madness,11
+1560,Maduk,11
+1561,Max Romeo,11
+1562,Mercenary,11
+1563,Miss Kittin & The Hacker,11
+1564,Mnemic,11
+1565,Mosca,11
+1566,Moving Fusion,11
+1567,Nils Frahm,11
+1568,Northern Lite,11
+1569,Nosaj Thing,11
+1570,Oceansize,11
+1571,Peace Orchestra,11
+1572,Portishead,11
+1573,Protest the Hero,11
+1574,Proxy,11
+1575,Rilo Kiley,11
+1576,Rival Consoles,11
+1577,Rosetta,11
+1578,Rue du Soleil,11
+1579,Saves the Day,11
+1580,Scientist,11
+1581,Scorn,11
+1582,Sean Tyas,11
+1583,Seeed,11
+1584,Sergei Rachmaninoff,11
+1585,Shakedown,11
+1586,Signalrunners,11
+1587,Silver Apples,11
+1588,Sondre Lerche,11
+1589,Sweet Trip,11
+1590,Tayla,11
+1591,The Allman Brothers Band,11
+1592,The Bees,11
+1593,The Chambers Brothers,11
+1594,The Golden Filter,11
+1595,The Hold Steady,11
+1596,The Jam,11
+1597,The Jesus Lizard,11
+1598,The Kills,11
+1599,The Shoes,11
+1600,The Whip,11
+1601,Thieves Like Us,11
+1602,Tripswitch,11
+1603,Triptykon,11
+1604,Twenty One Pilots,11
+1605,Ufomammut,11
+1606,Unwound,11
+1607,"Up, Bustle and Out",11
+1608,Van Morrison,11
+1609,Van der Graaf Generator,11
+1610,Vas,11
+1611,Vildhjarta,11
+1612,Wild Beasts,11
+1613,Wim Mertens,11
+1614,Wolfsheim,11
+1615,Yonderboi,11
+1616,ZHU,11
+1617,Zombie Nation,11
+1618,iamamiwhoami,11
+1619,iwrestledabearonce,11
+1620,tUnE-yArDs,11
+1621,A Fine Frenzy,10
+1622,Abney Park,10
+1623,Accept,10
+1624,Aemen,10
+1625,Alix Perez,10
+1626,All That Remains,10
+1627,Alter Bridge,10
+1628,Alva Noto,10
+1629,Angels & Agony,10
+1630,Arca,10
+1631,Ariel Pink's Haunted Graffiti,10
+1632,Attack Attack!,10
+1633,Audioslave,10
+1634,Black Label Society,10
+1635,Bond,10
+1636,Boney M.,10
+1637,Boom Boom Satellites,10
+1638,Brand New,10
+1639,Brandt Brauer Frick,10
+1640,Carpenter Brut,10
+1641,Chaim,10
+1642,Chevelle,10
+1643,Cynic,10
+1644,DZ,10
+1645,David Lanz,10
+1646,Dirk Leyers,10
+1647,Dizzy Gillespie,10
+1648,Dogzilla,10
+1649,Donae'o,10
+1650,Downlink,10
+1651,Egotronic,10
+1652,Eisbrecher,10
+1653,Elvenking,10
+1654,Everything But the Girl,10
+1655,"Evol Intent, Mayhem & Thinktank",10
+1656,Fairmont,10
+1657,Familjen,10
+1658,Fisher,10
+1659,Flogging Molly,10
+1660,Fragma,10
+1661,Frank Sinatra,10
+1662,From Autumn To Ashes,10
+1663,Gaelic Storm,10
+1664,Ghost,10
+1665,Glee Cast,10
+1666,Glenn Miller,10
+1667,Gorguts,10
+1668,Gramatik,10
+1669,Hadouken!,10
+1670,Hammock,10
+1671,Hurts,10
+1672,Håkan Hellström,10
+1673,In This Moment,10
+1674,James Brown,10
+1675,Jamie Woon,10
+1676,Jane's Addiction,10
+1677,Jean Michel Jarre,10
+1678,Jefferson Airplane,10
+1679,Joe Bonamassa,10
+1680,Joker,10
+1681,Judas Priest,10
+1682,Keren Ann,10
+1683,Kode9,10
+1684,Koop,10
+1685,Kvelertak,10
+1686,LMFAO,10
+1687,Les Rythmes Digitales,10
+1688,Levitation,10
+1689,"Lipps, Inc.",10
+1690,Local Natives,10
+1691,Loefah & Skream,10
+1692,METZ,10
+1693,Martin Solveig,10
+1694,Matt Costa,10
+1695,Mediæval Bæbes,10
+1696,Menomena,10
+1697,Mick Gordon,10
+1698,Morbid Angel,10
+1699,Moritz von Oswald,10
+1700,Nari & Milani,10
+1701,Nicky Romero,10
+1702,Oasis,10
+1703,Oceano,10
+1704,Origin Unknown,10
+1705,Our Last Night,10
+1706,OutKast,10
+1707,Para One,10
+1708,Parliament,10
+1709,Parra for Cuva,10
+1710,Pati Yang,10
+1711,Peace,10
+1712,Pegboard Nerds,10
+1713,Phantom Planet,10
+1714,Phil Collins,10
+1715,Pitchshifter,10
+1716,Pixies,10
+1717,Pride and Fall,10
+1718,Q Project,10
+1719,Raime,10
+1720,Ram,10
+1721,Real Estate,10
+1722,Regina Spektor,10
+1723,Renaissance Man,10
+1724,Ride,10
+1725,Rihanna,10
+1726,Rites of Spring,10
+1727,Rome,10
+1728,Ron van den Beuken,10
+1729,S-Tone Inc.,10
+1730,Sheryl Crow,10
+1731,Simple Minds,10
+1732,Six Feet Under,10
+1733,Slint,10
+1734,Sportfreunde Stiller,10
+1735,Stephan Bodzin,10
+1736,Steve Bug,10
+1737,SuidAkrA,10
+1738,Syd Barrett,10
+1739,Sylver,10
+1740,TRG,10
+1741,Terminal Choice,10
+1742,The Concretes,10
+1743,The Dice Man,10
+1744,The Dining Rooms,10
+1745,The Doppler Effect,10
+1746,The Moody Blues,10
+1747,The Mountain Goats,10
+1748,The Pogues,10
+1749,The Raconteurs,10
+1750,The Shins,10
+1751,The Twilight Sad,10
+1752,The Warlocks,10
+1753,This Will Destroy You,10
+1754,Threat Signal,10
+1755,Three Drives,10
+1756,Through the Eyes of the Dead,10
+1757,Tim Buckley,10
+1758,Trent Reznor and Atticus Ross,10
+1759,Twin Shadow,10
+1760,Wishbone Ash,10
+1761,toe,10
+1762,浜崎あゆみ,10
+1763,!!!,9
+1764,666,9
+1765,A Day to Remember,9
+1766,ASP,9
+1767,Agoraphobic Nosebleed,9
+1768,Alesso,9
+1769,Alice Cooper,9
+1770,Alicia Keys,9
+1771,Amos Lee,9
+1772,Antony and the Johnsons,9
+1773,Aperture Science Psychoacoustics Laboratory,9
+1774,Asia,9
+1775,Athlete,9
+1776,Beatsteaks,9
+1777,Belong,9
+1778,Bibio,9
+1779,Black Sun Empire & State of Mind,9
+1780,Blind Melon,9
+1781,Blue Man Group,9
+1782,Break,9
+1783,British Sea Power,9
+1784,Cabaret Voltaire,9
+1785,Cannibal Ox,9
+1786,Carbon Based Lifeforms,9
+1787,Carcass,9
+1788,Cephalic Carnage,9
+1789,Chase & Status,9
+1790,Chinese Man,9
+1791,Chris Clark,9
+1792,Claude VonStroke,9
+1793,CocoRosie,9
+1794,Current 93,9
+1795,Cusco,9
+1796,Cyndi Lauper,9
+1797,Czesław Śpiewa,9
+1798,Daniel Avery,9
+1799,Daughter,9
+1800,Daughters,9
+1801,Death Angel,9
+1802,Diablo,9
+1803,Diane Arkenstone,9
+1804,Digital Mystikz,9
+1805,Draconian,9
+1806,Dubstep,9
+1807,Envy,9
+1808,Erasure,9
+1809,Factory Floor,9
+1810,Fanfare Ciocărlia,9
+1811,Fatima Yamaha,9
+1812,Fink,9
+1813,Francis Bebey,9
+1814,FuntCase,9
+1815,Girl Talk,9
+1816,Glasvegas,9
+1817,Habakuk,9
+1818,Heidevolk,9
+1819,Here Comes the Kraken,9
+1820,Hidden Orchestra,9
+1821,How to Destroy Angels,9
+1822,I Killed the Prom Queen,9
+1823,Ill Niño,9
+1824,Illumination,9
+1825,Imperative Reaction,9
+1826,In Strict Confidence,9
+1827,Into Eternity,9
+1828,Jeff Buckley,9
+1829,Jennifer Lopez,9
+1830,Jimmy Cliff,9
+1831,Johnossi,9
+1832,Jürgen Paape,9
+1833,KH,9
+1834,KOAN Sound,9
+1835,Kenny Chesney,9
+1836,Lee Ritenour,9
+1837,Letzte Instanz,9
+1838,Lo-Fi-Fnk,9
+1839,MC5,9
+1840,Man Man,9
+1841,Marcos Valle,9
+1842,Mark Knopfler,9
+1843,Melechesh,9
+1844,Michael Bublé,9
+1845,Modestep,9
+1846,Molotov Solution,9
+1847,Motionless in White,9
+1848,Muddy Waters,9
+1849,Mushroomhead,9
+1850,Negură Bunget,9
+1851,Neko Case,9
+1852,Nelly Furtado,9
+1853,Neon Indian,9
+1854,Nico,9
+1855,Nils Petter Molvær,9
+1856,Nuspirit Helsinki,9
+1857,Ohio Players,9
+1858,One Morning Left,9
+1859,Paddy McAloon,9
+1860,Panic! at the Disco,9
+1861,Penguin Cafe Orchestra,9
+1862,Pyotr Ilyich Tchaikovsky,9
+1863,RX Bandits,9
+1864,Red Sparowes,9
+1865,Ritualz,9
+1866,Robbie Williams,9
+1867,Rolo Tomassi,9
+1868,Rotator,9
+1869,Say Anything,9
+1870,Sentenced,9
+1871,Shitdisco,9
+1872,Shlohmo,9
+1873,Sister Sledge,9
+1874,State Of Mind,9
+1875,Suburban Kids with Biblical Names,9
+1876,Suffocation,9
+1877,Sun Ra,9
+1878,Switchfoot,9
+1879,Ted Leo and the Pharmacists,9
+1880,Ten Walls,9
+1881,Tenhi,9
+1882,Tesla Boy,9
+1883,The Appleseed Cast,9
+1884,The Bad Plus,9
+1885,The Blaze,9
+1886,The Chainsmokers,9
+1887,The Courteeners,9
+1888,The Derek Trucks Band,9
+1889,The Dismemberment Plan,9
+1890,The Naked and Famous,9
+1891,The Pains of Being Pure at Heart,9
+1892,The Selecter,9
+1893,The Sound,9
+1894,The Sunshine Underground,9
+1895,The Unicorns,9
+1896,The Walkmen,9
+1897,The Weeknd,9
+1898,The Yardbirds,9
+1899,Them Crooked Vultures,9
+1900,These New Puritans,9
+1901,Thin Lizzy,9
+1902,Timo Maas,9
+1903,Toro y Moi,9
+1904,Train,9
+1905,Tristam,9
+1906,U96,9
+1907,Ugly Casanova,9
+1908,Vavamuffin,9
+1909,Vibesquad,9
+1910,Weezer,9
+1911,Xavier Rudd,9
+1912,Yosi Horikawa,9
+1913,Youandewan,9
+1914,transformed,9
+1915,Łąki Łan,9
+1916,3 Doors Down,8
+1917,30 Seconds to Mars,8
+1918,A Tribe Called Quest,8
+1919,Ace of Base,8
+1920,Air France,8
+1921,Aisha Duo,8
+1922,Alestorm,8
+1923,Alex Gaudino,8
+1924,Alex M.O.R.P.H.,8
+1925,Alice in Videoland,8
+1926,Alien Ant Farm,8
+1927,Alien Sex Fiend,8
+1928,Alphaville,8
+1929,American Football,8
+1930,Ane Brun,8
+1931,Antiloop,8
+1932,Arsis,8
+1933,Asking Alexandria,8
+1934,Atmosphere,8
+1935,Au Revoir Simone,8
+1936,B. Fleischmann,8
+1937,Badly Drawn Boy,8
+1938,Baths,8
+1939,Be'lakor,8
+1940,Beady Belle,8
+1941,Bear in Heaven,8
+1942,Ben Folds,8
+1943,Bitter:Sweet,8
+1944,Blanck Mass,8
+1945,Bliss,8
+1946,Bloodbath,8
+1947,Boubacar Traoré,8
+1948,Brendan Perry,8
+1949,Britney Spears,8
+1950,Clannad,8
+1951,Colin Stetson,8
+1952,Corrupt Souls,8
+1953,Craft Spells,8
+1954,Crookers,8
+1955,Crowbar,8
+1956,Culture Kultür,8
+1957,Cutline,8
+1958,Cybotron,8
+1959,DJ Vadim,8
+1960,Dan Auerbach,8
+1961,Datarock,8
+1962,David Lynch,8
+1963,Deep Forest,8
+1964,Dennis Brown,8
+1965,Dispatch,8
+1966,Dntel,8
+1967,Doc Scott,8
+1968,Donavon Frankenreiter,8
+1969,Down,8
+1970,Dungen,8
+1971,EMMA6,8
+1972,Enya,8
+1973,Ernesto vs. Bastian,8
+1974,Eskimo,8
+1975,"Evelyn ""Champagne"" King",8
+1976,Farben Lehre,8
+1977,Faust,8
+1978,Fear Before The March Of Flames,8
+1979,Five Finger Death Punch,8
+1980,Flevans,8
+1981,Frank Ocean,8
+1982,Free,8
+1983,Good Shoes,8
+1984,Gouryella,8
+1985,Grandaddy,8
+1986,Gridlock,8
+1987,Guano Apes,8
+1988,Guru,8
+1989,Handsome Furs,8
+1990,Haste the Day,8
+1991,Hatebreed,8
+1992,Heartthrob,8
+1993,Hechizeros Band,8
+1994,I:Scintilla,8
+1995,Ian Pooley,8
+1996,Iggy Pop,8
+1997,Ikonika,8
+1998,Incantation,8
+1999,Jam & Spoon,8
+2000,James Holden,8
+2001,Jon Kennedy,8
+2002,Julian Casablancas,8
+2003,Junior Jack,8
+2004,Kaki King,8
+2005,Kiss,8
+2006,Lana Del Rey,8
+2007,Le Tigre,8
+2008,Les Claypool,8
+2009,Lite,8
+2010,Loco Dice,8
+2011,Lost Frequencies,8
+2012,M.A.N.D.Y. vs. Booka Shade,8
+2013,Manchester Orchestra,8
+2014,Marcus Intalex,8
+2015,Mason,8
+2016,Meat Puppets,8
+2017,Mercedes Sosa,8
+2018,Mercury Rev,8
+2019,Metal Church,8
+2020,Michita,8
+2021,Midnattsol,8
+2022,Milk Inc.,8
+2023,MillionYoung,8
+2024,Morgan Heritage,8
+2025,Moriarty,8
+2026,Mutemath,8
+2027,Mystery Jets,8
+2028,Mythos,8
+2029,Móveis Coloniais de Acaju,8
+2030,NORA&LEO,8
+2031,Nickelback,8
+2032,Nightbreed,8
+2033,Noize MC,8
+2034,Nouvelle Vague,8
+2035,OSI,8
+2036,Okkervil River,8
+2037,Otto von Schirach,8
+2038,Passengers,8
+2039,Patrick Watson,8
+2040,Pelican,8
+2041,Penumbra,8
+2042,Pere Ubu,8
+2043,Philipp Poisel,8
+2044,Phoenix,8
+2045,Poets of the Fall,8
+2046,R.E.M.,8
+2047,Ramones,8
+2048,Rawthang,8
+2049,Rhapsody,8
+2050,Rhythm & Sound,8
+2051,Robert Babicz,8
+2052,Rufio,8
+2053,Róisín Murphy,8
+2054,Sacred Reich,8
+2055,Sacred Spirit,8
+2056,Sambassadeur,8
+2057,Scattle,8
+2058,Sephiroth,8
+2059,Simply Red,8
+2060,Skank,8
+2061,Sleepytime Gorilla Museum,8
+2062,Slightly Stoopid,8
+2063,Sly & The Revolutionaries,8
+2064,Sonny Rollins,8
+2065,Sparta,8
+2066,State Of Bengal,8
+2067,Stream of Passion,8
+2068,Super Flu,8
+2069,Surfer Blood,8
+2070,Svartsot,8
+2071,Svenson & Gielen,8
+2072,System of a Down,8
+2073,Sólstafir,8
+2074,T.Love,8
+2075,TR/ST,8
+2076,Taylor Swift,8
+2077,Team Sleep,8
+2078,Tenacious D,8
+2079,The Airborne Toxic Event,8
+2080,The Antlers,8
+2081,The Beach Boys,8
+2082,The Breeders,8
+2083,The Byrds,8
+2084,The Cult,8
+2085,The Dandy Warhols,8
+2086,The Killers,8
+2087,The Sword,8
+2088,The Temper Trap,8
+2089,The Toasters,8
+2090,The Vines,8
+2091,The Weakerthans,8
+2092,Thursday,8
+2093,Thyrfing,8
+2094,Tocotronic,8
+2095,Tomahawk,8
+2096,Tones on Tail,8
+2097,Toy,8
+2098,Tracktor Bowling,8
+2099,Trifonic,8
+2100,Twin Sister,8
+2101,We Butter the Bread With Butter,8
+2102,Why?,8
+2103,Wink,8
+2104,Within Temptation,8
+2105,Xanopticon,8
+2106,Yello,8
+2107,maudlin of the Well,8
+2108,Аквариум,8
+2109,1000 Homo DJs,7
+2110,3OH!3,7
+2111,4hero,7
+2112,A Different Breed Of Killer,7
+2113,A Flock of Seagulls,7
+2114,Agnes Obel,7
+2115,Alan Braxe,7
+2116,Amaranthe,7
+2117,Amorphous Androgynous,7
+2118,Andain,7
+2119,Andy Duguid feat. Leah,7
+2120,Annotations of an Autopsy,7
+2121,Appleblim,7
+2122,Arab on Radar,7
+2123,As I Lay Dying,7
+2124,Ataxia,7
+2125,Atreyu,7
+2126,Autopsy,7
+2127,Bad Astronaut,7
+2128,Bandits of the Acoustic Revolution,7
+2129,Barthezz,7
+2130,Beach Fossils,7
+2131,Beanfield,7
+2132,Benediction,7
+2133,Benjie,7
+2134,Beyoncé,7
+2135,Big Gigantic,7
+2136,Billy Bragg & Wilco,7
+2137,Bingo Players,7
+2138,Birdy,7
+2139,Blind Pilot,7
+2140,Bomfunk MC's,7
+2141,Bon Iver,7
+2142,Breakbot,7
+2143,Brett Dennen,7
+2144,Broder Daniel,7
+2145,Brodka,7
+2146,Buffalo Springfield,7
+2147,Bullet for My Valentine,7
+2148,Cant,7
+2149,Cantoma,7
+2150,Carl Perkins,7
+2151,Catch 22,7
+2152,Cepia,7
+2153,Cesária Évora,7
+2154,Chad VanGaalen,7
+2155,Childish Gambino,7
+2156,Church of Misery,7
+2157,Cobblestone Jazz,7
+2158,Cocoon,7
+2159,Colonel Claypool's Bucket of Bernie Brains,7
+2160,"Crosby, Stills, Nash & Young",7
+2161,D'espairsRay,7
+2162,DJ Jean,7
+2163,DJ Okawari,7
+2164,Da Lata,7
+2165,Dance Gavin Dance,7
+2166,Darkest Hour,7
+2167,David Sylvian,7
+2168,Dead Man's Bones,7
+2169,Dead Skeletons,7
+2170,Deathstars,7
+2171,Deep Dish,7
+2172,Delain,7
+2173,Devo,7
+2174,Dirty Projectors,7
+2175,Distemper,7
+2176,Donny Hathaway,7
+2177,Dope,7
+2178,Dornenreich,7
+2179,Dr. Dog,7
+2180,Dub Fx,7
+2181,Dubba Jonny,7
+2182,Emika,7
+2183,Eric Dolphy,7
+2184,Evanescence,7
+2185,Evergrey,7
+2186,Explosions in the Sky,7
+2187,Faunts,7
+2188,Film School,7
+2189,Fleet Foxes,7
+2190,Fleshgod Apocalypse,7
+2191,Flume,7
+2192,Frank Klepacki,7
+2193,Freedom Call,7
+2194,Gayngs,7
+2195,George Clinton,7
+2196,Good Charlotte,7
+2197,Goran Bregović,7
+2198,Hardfloor,7
+2199,Harry Gregson-Williams,7
+2200,Heyoka,7
+2201,Holy Other,7
+2202,Horace Silver,7
+2203,Hundreds,7
+2204,I'm from Barcelona,7
+2205,Ilya Soloviev & Paul Miller,7
+2206,Imogen Heap,7
+2207,Indian Vibes,7
+2208,Infant Annihilator,7
+2209,Inna,7
+2210,Is Tropical,7
+2211,Isengard,7
+2212,J Majik,7
+2213,Jaakko Eino Kalevi,7
+2214,Jacques Greene,7
+2215,James,7
+2216,James Blunt,7
+2217,Jamie Cullum,7
+2218,Jarabe de Palo,7
+2219,Jawbreaker,7
+2220,Jaytech,7
+2221,Jens Gad,7
+2222,Jens Lekman,7
+2223,Joe Cocker,7
+2224,Jonny Greenwood,7
+2225,Joy Orbison,7
+2226,Kaiser Chiefs,7
+2227,Kalmah,7
+2228,Keane,7
+2229,Kelpe,7
+2230,Kettel,7
+2231,Kid Cudi,7
+2232,King Diamond,7
+2233,King Krule,7
+2234,Kittie,7
+2235,Kitty the Bill,7
+2236,Late of the Pier,7
+2237,Lemâitre,7
+2238,Les Rallizes Dénudés,7
+2239,Lily Allen,7
+2240,Lionel Richie,7
+2241,Lukid,7
+2242,Lycia,7
+2243,Magda,7
+2244,Man With No Name,7
+2245,Marillion,7
+2246,Maserati,7
+2247,Matt Nathanson,7
+2248,Maurice Ravel,7
+2249,Maya Jane Coles,7
+2250,Midival Punditz,7
+2251,Mike Foyle,7
+2252,Mission of Burma,7
+2253,Mord Fustang,7
+2254,Mors Principium Est,7
+2255,Moving Mountains,7
+2256,Mr Hudson,7
+2257,Ms. John Soda,7
+2258,Mudhoney,7
+2259,Mumford & Sons,7
+2260,Månegarm,7
+2261,NOFX,7
+2262,Neuroticfish,7
+2263,Nine Black Alps,7
+2264,Noisestorm,7
+2265,Norther,7
+2266,O.A.R.,7
+2267,Offshore,7
+2268,Omen,7
+2269,OneRepublic,7
+2270,Orange Goblin,7
+2271,Os Paralamas Do Sucesso,7
+2272,P.O.D.,7
+2273,Pale Saints,7
+2274,Paradis,7
+2275,Paul DeMarinis,7
+2276,Perfect,7
+2277,Pete Rock,7
+2278,Petter,7
+2279,Pilote,7
+2280,Poliça,7
+2281,Polvo,7
+2282,Pompeya,7
+2283,Possessed,7
+2284,Rainbow,7
+2285,Rancid,7
+2286,Rasputina,7
+2287,Ravi Shankar,7
+2288,Rebelution,7
+2289,Richard Ashcroft,7
+2290,Rise Against,7
+2291,Rob Dougan,7
+2292,Roger Waters,7
+2293,Roosevelt,7
+2294,Roxette,7
+2295,S.O.S. Band,7
+2296,Salt The Wound,7
+2297,Shaman,7
+2298,She & Him,7
+2299,Siekiera,7
+2300,Skynet,7
+2301,Sopor Aeternus & The Ensemble of Shadows,7
+2302,Sparklehorse,7
+2303,Sparks,7
+2304,Starfucker,7
+2305,Steven Wilson,7
+2306,Stoned Jesus,7
+2307,Subheim,7
+2308,Surkin,7
+2309,Tamtrum,7
+2310,Tash Sultana,7
+2311,The Apples in Stereo,7
+2312,The Ataris,7
+2313,The Azoic,7
+2314,The Black Angels,7
+2315,The Congos,7
+2316,The Cool Kids,7
+2317,The Cranberries,7
+2318,The Divine Comedy,7
+2319,The Kinks,7
+2320,The Mission,7
+2321,The Presidents of the United States of America,7
+2322,The Starting Line,7
+2323,These Arms Are Snakes,7
+2324,Thomas Dolby,7
+2325,Thou,7
+2326,Three Days Grace,7
+2327,Tokyo Police Club,7
+2328,Toots and The Maytals,7
+2329,Tourist,7
+2330,Tranquility Base,7
+2331,Télépopmusik,7
+2332,Ulcerate,7
+2333,Ultravox,7
+2334,Veracocha,7
+2335,Violent Femmes,7
+2336,Volcano Choir,7
+2337,Waglewski Fisz Emade,7
+2338,William Ackerman,7
+2339,William Onyeabor,7
+2340,Wir sind Helden,7
+2341,Wisp,7
+2342,Worm Is Green,7
+2343,Yndi Halda,7
+2344,dredg,7
+2345,keeno,7
+2346,kyary pamyu pamyu,7
+2347,Пилот,7
+2348,10cc,6
+2349,2 Unlimited,6
+2350,Access to Arasaka,6
+2351,Aceyalone,6
+2352,Acid King,6
+2353,Aesma Daeva,6
+2354,Afro Celt Sound System,6
+2355,Ajapai,6
+2356,Alex Gopher,6
+2357,Alexandre Desplat,6
+2358,Amatory,6
+2359,Amduscia,6
+2360,Anberlin,6
+2361,And Hell Followed With,6
+2362,Ani DiFranco,6
+2363,Ania,6
+2364,Animals on Wheels,6
+2365,Anne Clark,6
+2366,Anthony Rother,6
+2367,Ariel Pink,6
+2368,Armand van Helden,6
+2369,Atrium Carceri,6
+2370,BBE,6
+2371,Babyshambles,6
+2372,Bad Religion,6
+2373,Balam Acab,6
+2374,Barcode Brothers,6
+2375,Baron,6
+2376,Ben Kweller,6
+2377,Bill Evans,6
+2378,Billy Idol,6
+2379,Billy Talent,6
+2380,Black Light Burns,6
+2381,Blind Faith,6
+2382,Blind Witness,6
+2383,Blood Red Shoes,6
+2384,Blood Stain Child,6
+2385,"Blood, Sweat & Tears",6
+2386,Blue October,6
+2387,Blueneck,6
+2388,Bo Diddley,6
+2389,Boat Club,6
+2390,Bolt Thrower,6
+2391,Breton,6
+2392,Butthole Surfers,6
+2393,CKY,6
+2394,Caesars,6
+2395,Canned Heat,6
+2396,Cannonball Adderley,6
+2397,Capdown,6
+2398,Carole King,6
+2399,Celtic Cross,6
+2400,Chasing Shadows,6
+2401,Chris Rea,6
+2402,Chris Vrenna,6
+2403,Cloudkicker,6
+2404,Club Des Belugas,6
+2405,Cluster,6
+2406,Colleen,6
+2407,Count Basic,6
+2408,Cressida,6
+2409,Cursive,6
+2410,DJ Satomi,6
+2411,Dark Sanctuary,6
+2412,Death in June & Boyd Rice,6
+2413,Desert Sessions,6
+2414,Deutsch Amerikanische Freundschaft,6
+2415,Diabolical Masquerade,6
+2416,Die Form,6
+2417,Dixie Chicks,6
+2418,Don Cherry,6
+2419,Donald Fagen,6
+2420,Doubting Thomas,6
+2421,Dr. Acula,6
+2422,Drive Like Jehu,6
+2423,Dropkick Murphys,6
+2424,E-Rotic,6
+2425,"Earth, Wind & Fire",6
+2426,Eiffel 65,6
+2427,Electric Guest,6
+2428,Erykah Badu,6
+2429,Esbjörn Svensson Trio,6
+2430,Escal,6
+2431,Esthero,6
+2432,Evbointh,6
+2433,Ex Deo,6
+2434,Exhumed,6
+2435,Fad Gadget,6
+2436,Falkenbach,6
+2437,Feadz,6
+2438,Fen,6
+2439,Floyd Cramer,6
+2440,For the Fallen Dreams,6
+2441,GMS,6
+2442,Gabin,6
+2443,Gaia,6
+2444,Ganga,6
+2445,Gemini,6
+2446,George Michael,6
+2447,Geto Boys,6
+2448,Gigi D'Agostino,6
+2449,Gipsy Kings,6
+2450,Glass Casket,6
+2451,Global Communication,6
+2452,Goblin,6
+2453,Goldfinger,6
+2454,Goo Goo Dolls,6
+2455,Grateful Dead,6
+2456,Gregorian,6
+2457,Grief,6
+2458,Groovezone,6
+2459,Gwen Stefani,6
+2460,Hayley Westenra,6
+2461,Hellfire Society,6
+2462,Hellyeah,6
+2463,Hugh Laurie,6
+2464,Hundredth,6
+2465,Hyper,6
+2466,Ian Van Dahl,6
+2467,Igorrr,6
+2468,Ils,6
+2469,Imagine Dragons,6
+2470,Infernal,6
+2471,Iration,6
+2472,Jackson and His Computer Band,6
+2473,James Gang,6
+2474,Jennifer Daniels,6
+2475,Jenny Lewis,6
+2476,Jimmy Edgar,6
+2477,John B,6
+2478,John Grant,6
+2479,Jonas Bering,6
+2480,Julianna Barwick,6
+2481,Juliet,6
+2482,Junior Kimbrough,6
+2483,Kamasi Washington,6
+2484,Kamaya Painters,6
+2485,Kamp!,6
+2486,Kampfar,6
+2487,Karnivool,6
+2488,Kasper Bjørke,6
+2489,Katie Melua,6
+2490,Khruangbin,6
+2491,Kid Koala,6
+2492,Killwhitneydead,6
+2493,Knights Of The Abyss,6
+2494,Kode9 & The Spaceape,6
+2495,Kosheen,6
+2496,Kylesa,6
+2497,Kölsch,6
+2498,Labrinth,6
+2499,Lady Pank,6
+2500,Lange,6
+2501,Lazerhawk,6
+2502,Les Rita Mitsouko,6
+2503,Little Big,6
+2504,Lorde,6
+2505,Luca Turilli,6
+2506,Luminary,6
+2507,Lustmord,6
+2508,M6,6
+2509,Macklemore & Ryan Lewis,6
+2510,Mad Season,6
+2511,Madsen,6
+2512,Mahala Rai Banda,6
+2513,Malajube,6
+2514,Maleo Reggae Rockers,6
+2515,Mark Ronson,6
+2516,Mars Lasar,6
+2517,Mat Kearney,6
+2518,Matt & Kim,6
+2519,Maxïmo Park,6
+2520,Meat Beat Manifesto,6
+2521,Mehdi,6
+2522,Memro,6
+2523,Metrik,6
+2524,Mighty Dub Katz,6
+2525,Miley Cyrus,6
+2526,Minitel Rose,6
+2527,Misfits,6
+2528,Moondog,6
+2529,Motorcycle,6
+2530,Mötley Crüe,6
+2531,Nada Surf,6
+2532,Narrows,6
+2533,Nightrage,6
+2534,No Age,6
+2535,OK Go,6
+2536,Oceanlab,6
+2537,Oingo Boingo,6
+2538,Ojos de Brujo,6
+2539,Ordo Rosarius Equilibrio,6
+2540,Ornette Coleman,6
+2541,Os Mutantes,6
+2542,Otep,6
+2543,Pachanga Boys,6
+2544,Papa Roach,6
+2545,Passafire,6
+2546,Patrice,6
+2547,Patrick Wolf,6
+2548,Patti Smith,6
+2549,Paul McCartney,6
+2550,Pedro the Lion,6
+2551,Phantogram,6
+2552,Pitbull,6
+2553,Pogo,6
+2554,Power Trip,6
+2555,Punch Brothers,6
+2556,Pure Reason Revolution,6
+2557,Radical Face,6
+2558,Rampue,6
+2559,Razorlight,6
+2560,Recoil,6
+2561,Rick Wakeman,6
+2562,Robag Wruhme,6
+2563,Rocco,6
+2564,Rod Stewart,6
+2565,Rogue Wave,6
+2566,Rowland S. Howard,6
+2567,Rudimental,6
+2568,Ry Legit,6
+2569,S.P.Y,6
+2570,SIS,6
+2571,Safri Duo,6
+2572,Sander Van Doorn,6
+2573,Sarcófago,6
+2574,Scann-Tec,6
+2575,Seasick Steve,6
+2576,Sensible Soccers,6
+2577,Seven Lions,6
+2578,Shania Twain,6
+2579,She Past Away,6
+2580,Sia,6
+2581,Silencer,6
+2582,Sister Machine Gun,6
+2583,Sixtoo,6
+2584,Soap&Skin,6
+2585,Space Dimension Controller,6
+2586,Spineshank,6
+2587,Stick to Your Guns,6
+2588,Stone Sour,6
+2589,Storm,6
+2590,Stormlord,6
+2591,Stéphane Pompougnac,6
+2592,Submotion Orchestra,6
+2593,Supershine,6
+2594,Suuns,6
+2595,Teebs,6
+2596,Teena Marie,6
+2597,Temples,6
+2598,Terrorizer,6
+2599,The Abyssinians,6
+2600,The Besnard Lakes,6
+2601,The Bird and the Bee,6
+2602,The Black Crowes,6
+2603,The Black Dahlia Murder,6
+2604,The Egg,6
+2605,The Get Up Kids,6
+2606,The Haxan Cloak,6
+2607,The Kooks,6
+2608,The Living End,6
+2609,The Locos,6
+2610,The Mamas & the Papas,6
+2611,The Mighty Mighty Bosstones,6
+2612,The Pigeon Detectives,6
+2613,The Psychedelic Furs,6
+2614,The Rakes,6
+2615,The Replacements,6
+2616,The Ruins of Beverast,6
+2617,The Rural Alberta Advantage,6
+2618,The Sea and Cake,6
+2619,The Stooges,6
+2620,The Subways,6
+2621,The Thrillseekers,6
+2622,The Tough Alliance,6
+2623,The Upbeats,6
+2624,The Very Best,6
+2625,The Wombats,6
+2626,The eyes of a traitor,6
+2627,Thousand Foot Krutch,6
+2628,Thundercat,6
+2629,Tito Puente,6
+2630,Touché Amoré,6
+2631,Townes Van Zandt,6
+2632,Traffic,6
+2633,Tune Up!,6
+2634,Turmion Kätilöt,6
+2635,Underneath the Gun,6
+2636,Unknown Mortal Orchestra,6
+2637,Van She,6
+2638,Versailles,6
+2639,Vital Remains,6
+2640,We Came As Romans,6
+2641,Weedeater,6
+2642,White Rabbits,6
+2643,White Zombie,6
+2644,Wintersun,6
+2645,Wolfgang Amadeus Mozart,6
+2646,Worakls,6
+2647,Xilent feat. Shaz Sparks,6
+2648,Yanni,6
+2649,Yazoo,6
+2650,Yesterday's New Quintet,6
+2651,Yngwie Malmsteen,6
+2652,Young Marble Giants,6
+2653,Young the Giant,6
+2654,Your Demise,6
+2655,Yuksek,6
+2656,Yuri Kane,6
+2657,alt-J,6
+2658,mewithoutYou,6
+2659,t.A.T.u.,6
+2660,Ásmegin,6
+2661,Би-2,6
+2662,Линда,6
+2663,Ногу Свело!,6
+2664,Ночные Снайперы,6
+2665,13 & God,5
+2666,2000F & J Kamata,5
+2667,501,5
+2668,A Skylit Drive,5
+2669,Acid Drinkers,5
+2670,Afterlife,5
+2671,Aim,5
+2672,Alan Jackson,5
+2673,Alex Adair,5
+2674,Alice Deejay,5
+2675,Amadou & Mariam,5
+2676,Ambulance Ltd,5
+2677,Ametsub,5
+2678,Anamanaguchi,5
+2679,Angus & Julia Stone,5
+2680,Anna Nalick,5
+2681,Anoraak,5
+2682,Anouar Brahem,5
+2683,Arab Strap,5
+2684,Arcturus,5
+2685,As Cities Burn,5
+2686,Ascii.Disko,5
+2687,Astrud Gilberto,5
+2688,Auf Der Maur,5
+2689,Avantasia,5
+2690,Avril Lavigne,5
+2691,Azam Ali,5
+2692,Azealia Banks,5
+2693,Bachelors of Science,5
+2694,Bag Raiders,5
+2695,Bakermat,5
+2696,Barenaked Ladies,5
+2697,Barry White,5
+2698,Bebel Gilberto,5
+2699,Bee Gees,5
+2700,Beherit,5
+2701,Belphegor,5
+2702,Ben Benjamin,5
+2703,Benny Sings,5
+2704,Beseech,5
+2705,Bicep,5
+2706,Biffy Clyro,5
+2707,Black Marble,5
+2708,Blancmange,5
+2709,Blood Axis,5
+2710,Blue Foundation,5
+2711,Blümchen,5
+2712,Bob Moses,5
+2713,Bondage Fairies,5
+2714,Boom Bip,5
+2715,Bowerbirds,5
+2716,Box Car Racer,5
+2717,Boy,5
+2718,Boy Harsher,5
+2719,Brujeria,5
+2720,Bungle,5
+2721,CHVRCHES,5
+2722,Cage the Elephant,5
+2723,Camel,5
+2724,Camera Obscura,5
+2725,Car Seat Headrest,5
+2726,Caro Emerald,5
+2727,Celtic Spirit,5
+2728,Charli XCX,5
+2729,Charlie Brown JR.,5
+2730,Children of Bodom,5
+2731,Chris Cornell,5
+2732,Chrispy,5
+2733,Chroma Key,5
+2734,Citizen Cope,5
+2735,Claude Debussy,5
+2736,Clear Conscience,5
+2737,Control Denied,5
+2738,Creature Feature,5
+2739,Crown the Empire,5
+2740,DJ Quicksilver,5
+2741,Daemonia Nymphe,5
+2742,Darker My Love,5
+2743,Dashboard Confessional,5
+2744,Dave Gahan,5
+2745,David Garrett,5
+2746,Days of the New,5
+2747,Dead Meadow,5
+2748,Decapitated,5
+2749,Deichkind,5
+2750,Demon Hunter,5
+2751,Deniz Koyu,5
+2752,Diana King,5
+2753,Dillon,5
+2754,Disarmonia Mundi,5
+2755,Django Django,5
+2756,Dr. John,5
+2757,Drop Nineteens,5
+2758,Dub the magic Dragon,5
+2759,E-Craft,5
+2760,Edvard Grieg,5
+2761,Efterklang,5
+2762,Eftos!rx,5
+2763,El Guincho,5
+2764,Electric Six,5
+2765,Electric Youth,5
+2766,Elis,5
+2767,Emarosa,5
+2768,Emmanuel Top,5
+2769,Energy 52,5
+2770,Entheogenic,5
+2771,Ewun,5
+2772,Extreme,5
+2773,Fanfarlo,5
+2774,Fauxliage,5
+2775,Federico Franchi,5
+2776,Fisz Emade jako Tworzywo Sztuczne,5
+2777,Fit for a King,5
+2778,Flight of the Conchords,5
+2779,Foxygen,5
+2780,Franz Liszt,5
+2781,From First to Last,5
+2782,Fucked Up,5
+2783,Fuel,5
+2784,Gabriel & Dresden,5
+2785,Gabriel Rios,5
+2786,George Fitzgerald,5
+2787,George Winston,5
+2788,Golden Earring,5
+2789,Golden Smog,5
+2790,Gomez,5
+2791,Gordon Lightfoot,5
+2792,Gov't Mule,5
+2793,Great Lake Swimmers,5
+2794,Guy Gerber,5
+2795,Hacienda,5
+2796,Head Automatica,5
+2797,Heavy1,5
+2798,Hercules and Love Affair,5
+2799,Hevia,5
+2800,Him,5
+2801,Hive,5
+2802,Hole,5
+2803,Hope Sandoval & The Warm Inventions,5
+2804,Hudson Mohawke,5
+2805,Huey Lewis & The News,5
+2806,Husky Rescue,5
+2807,Hybrid Minds,5
+2808,I Am Robot and Proud,5
+2809,IN CREDO,5
+2810,Icicle,5
+2811,In Gowan Ring,5
+2812,In The Woods...,5
+2813,In-Grid,5
+2814,Indochine,5
+2815,Israel Vibration,5
+2816,Jack Ü,5
+2817,Jamie Lidell,5
+2818,Jamie xx,5
+2819,Jimmy Buffett,5
+2820,Josh Ritter,5
+2821,Julee Cruise,5
+2822,Justin Bieber,5
+2823,Kaada/Patton,5
+2824,Karl Sanders,5
+2825,Kate Ryan,5
+2826,Keep of Kalessin,5
+2827,Ken Ishii,5
+2828,Kettcar,5
+2829,Khlyst,5
+2830,Kid Rock,5
+2831,Kill Hannah,5
+2832,King Midas Sound,5
+2833,Klaus Badelt,5
+2834,Klaxons,5
+2835,Kleerup,5
+2836,Komety,5
+2837,Koushik,5
+2838,Krazy Baldhead,5
+2839,Kyuss,5
+2840,Lagwagon,5
+2841,Lake of Tears,5
+2842,Laser Inc,5
+2843,Leaves' Eyes,5
+2844,Legião Urbana,5
+2845,Les Claypool's Frog Brigade,5
+2846,Les Cowboys Fringants,5
+2847,Lesiëm,5
+2848,Leæther Strip,5
+2849,Liquid Stranger,5
+2850,Love,5
+2851,Love Is All,5
+2852,Luc Arbogast,5
+2853,Lullatone,5
+2854,MF DOOM,5
+2855,Mac DeMarco,5
+2856,Machinedrum,5
+2857,Magrudergrind,5
+2858,Mandy Moore,5
+2859,Manu Dibango,5
+2860,Matty G,5
+2861,Maylene and the Sons of Disaster,5
+2862,Meat Loaf,5
+2863,Memory Tapes,5
+2864,Men at Work,5
+2865,Message To Bears,5
+2866,Michael Mind,5
+2867,Millencolin,5
+2868,Minitimer Katzenposter,5
+2869,Mirah,5
+2870,Miranda Lambert,5
+2871,Miss Construction,5
+2872,MitiS,5
+2873,Modest Petrovich Mussorgsky,5
+2874,Mortician,5
+2875,Motorama,5
+2876,Mt Eden,5
+2877,Mud Flow,5
+2878,Museum,5
+2879,Mustard Plug,5
+2880,Muzzy,5
+2881,MxPx,5
+2882,My Brightest Diamond,5
+2883,My Chemical Romance,5
+2884,N.W.A,5
+2885,Necessary Response,5
+2886,Neil Diamond,5
+2887,Neutral Milk Hotel,5
+2888,Nick Cave & The Bad Seeds,5
+2889,Nicki Minaj,5
+2890,Noah and the Whale,5
+2891,Noma,5
+2892,Novembers Doom,5
+2893,Oliver Shanti & Friends,5
+2894,Ophelia's Dream,5
+2895,Other Lives,5
+2896,Paramore,5
+2897,Paul Dukas,5
+2898,Peter Murphy,5
+2899,Pianos Become the Teeth,5
+2900,Pidżama Porno,5
+2901,Pierce The Veil,5
+2902,Pinch,5
+2903,Pinkshinyultrablast,5
+2904,Piscide,5
+2905,Plan B,5
+2906,Ponytail,5
+2907,Powerman 5000,5
+2908,Pressure Drop,5
+2909,Quigley G,5
+2910,Raekwon,5
+2911,Rage,5
+2912,Rawtekk,5
+2913,Republika,5
+2914,Richard Wagner,5
+2915,Robert Nickson,5
+2916,Roman Flügel,5
+2917,Running Wild,5
+2918,S U R V I V E,5
+2919,SIN,5
+2920,Saint Etienne,5
+2921,Sally Shapiro,5
+2922,Samiyam,5
+2923,Sara Bareilles,5
+2924,Saul Williams,5
+2925,Scar Symmetry,5
+2926,Schock,5
+2927,Scratch Acid,5
+2928,Sebadoh,5
+2929,Secondhand Serenade,5
+2930,Secret Machines,5
+2931,Seether,5
+2932,Serebro,5
+2933,Sesto Sento,5
+2934,Shadow Dancer,5
+2935,Shadows Fall,5
+2936,She,5
+2937,Shogun,5
+2938,Sied van Riel,5
+2939,Skywave,5
+2940,Smith Westerns,5
+2941,Son Lux,5
+2942,Songs: Ohia,5
+2943,Special D.,5
+2944,Spiral Rhythm,5
+2945,Spiritual Front,5
+2946,Spooky Tooth,5
+2947,St. Lucia,5
+2948,Steppenwolf,5
+2949,Steps,5
+2950,Stereophonics,5
+2951,Stevie Ray Vaughan,5
+2952,Stevie Wonder,5
+2953,Stina Nordenstam,5
+2954,Sting,5
+2955,Stratus,5
+2956,Sun of a Gun,5
+2957,Supergrass,5
+2958,Supreme Beings of Leisure,5
+2959,TM Juke,5
+2960,Taproot,5
+2961,Ted Nugent,5
+2962,Tegan and Sara,5
+2963,Tensnake,5
+2964,The 5.6.7.8's,5
+2965,The 69 Eyes,5
+2966,The Aggrolites,5
+2967,The Animals,5
+2968,The Aquabats,5
+2969,The Black Ghosts,5
+2970,The Blackbyrds,5
+2971,The Blues Brothers,5
+2972,The Brand New Heavies,5
+2973,The Bucketheads,5
+2974,The Bug,5
+2975,The Charlatans,5
+2976,The Cinematics,5
+2977,The Clifford Gilberto Rhythm Combination,5
+2978,The Coral,5
+2979,The Depreciation Guild,5
+2980,The Distillers,5
+2981,The Faceless,5
+2982,The Futureheads,5
+2983,The Gaslight Anthem,5
+2984,The Guess Who,5
+2985,The Hundred in the Hands,5
+2986,The Jacksons,5
+2987,The John Butler Trio,5
+2988,The Juan Maclean,5
+2989,The La's,5
+2990,The Locust,5
+2991,The Meters,5
+2992,The Pop Group,5
+2993,The Stills,5
+2994,The Telescopes,5
+2995,The Tony Danza Tapdance Extravaganza,5
+2996,The Tragically Hip,5
+2997,The Undertones,5
+2998,The Ventures,5
+2999,This Mortal Coil,5
+3000,Thomas Newman,5
+3001,Title Fight,5
+3002,Todd Terje,5
+3003,Tom Petty and The Heartbreakers,5
+3004,Tomte,5
+3005,Trace Bundy,5
+3006,Trisomie 21,5
+3007,Two Gallants,5
+3008,Usher,5
+3009,Vector Lovers,5
+3010,Vengaboys,5
+3011,Vess L. Ossman,5
+3012,Viet Cong,5
+3013,Visions of Atlantis,5
+3014,Voodoo Glow Skulls,5
+3015,Voxtrot,5
+3016,Vulfpeck,5
+3017,W&W,5
+3018,Walk the Moon,5
+3019,Walls,5
+3020,Watain,5
+3021,Wham!,5
+3022,William Fitzsimmons,5
+3023,Within the Ruins,5
+3024,Wolf Alice,5
+3025,Xample,5
+3026,Xandria,5
+3027,Yellowcard,5
+3028,You Me at Six,5
+3029,Youth Lagoon,5
+3030,Zach Hill,5
+3031,a-ha,5
+3032,blessthefall,5
+3033,ill.Gates,5
+3034,oOoOO,5
+3035,Émilie Simon,5
+3036,АлисА,5
+3037,Найк Борзов,5
+3038,大塚愛,5
+3039,10 Ft. Ganja Plant,4
+3040,2cellos,4
+3041,3 Inches of Blood,4
+3042,36,4
+3043,3nd,4
+3044,9mm Parabellum Bullet,4
+3045,A Life Once Lost,4
+3046,A Taste Of Honey,4
+3047,A Veil of Water,4
+3048,ABC,4
+3049,Absolute Body Control,4
+3050,Adept,4
+3051,Adiemus,4
+3052,Adventure Club,4
+3053,Aiden,4
+3054,Aimee Mann,4
+3055,Airhead,4
+3056,Airlock,4
+3057,Alabama Shakes,4
+3058,Alacran,4
+3059,Alai Oli,4
+3060,Alanis Morissette,4
+3061,Alborosie,4
+3062,Alexi Murdoch,4
+3063,Almeidinha Do El Gringo,4
+3064,Amelie Lens,4
+3065,America,4
+3066,Amesoeurs,4
+3067,Ananda Shankar,4
+3068,Angels Of Venice,4
+3069,Annie,4
+3070,Armor for Sleep,4
+3071,Art of Noise,4
+3072,Artie Shaw,4
+3073,Asobi Seksu,4
+3074,Audrey,4
+3075,Balligomingo,4
+3076,Banks,4
+3077,Bayside,4
+3078,Bedouin Soundclash,4
+3079,Before the Dawn,4
+3080,Belinda Carlisle,4
+3081,Bersarin Quartett,4
+3082,Big Brother & The Holding Company,4
+3083,Big D And The Kids Table,4
+3084,Bilal,4
+3085,Black Box,4
+3086,Black Tape for a Blue Girl,4
+3087,Blaqk Audio,4
+3088,Blue Sky Black Death,4
+3089,Bomb the Music Industry!,4
+3090,Bonde do Rolê,4
+3091,Bosse,4
+3092,Botch,4
+3093,Boy Meets Computer,4
+3094,Braids,4
+3095,Bran Van 3000,4
+3096,Breakdown of Sanity,4
+3097,Breaking Benjamin,4
+3098,Breakout,4
+3099,Brodinski,4
+3100,Bryan Adams,4
+3101,Bryan Ferry,4
+3102,Buscemi,4
+3103,Bush,4
+3104,Busta Rhymes,4
+3105,C418,4
+3106,Camper Van Beethoven,4
+3107,Car Bomb,4
+3108,Carissa's Wierd,4
+3109,Carrie Underwood,4
+3110,Charlotte Gainsbourg,4
+3111,Chastity Belt,4
+3112,Chateau Marmont,4
+3113,Cher,4
+3114,Chiodos,4
+3115,Chris Isaak,4
+3116,Chuck Berry,4
+3117,Classixx,4
+3118,Clawfinger,4
+3119,Cliff Martinez,4
+3120,Clinic,4
+3121,Clint Mansell,4
+3122,Coal Chamber,4
+3123,Coconut Records,4
+3124,Cold War Kids,4
+3125,ColdWorld,4
+3126,Collective Soul,4
+3127,Cornershop,4
+3128,Counterstrike,4
+3129,Counting Crows,4
+3130,Courtney Barnett,4
+3131,Creed,4
+3132,Crossfaith,4
+3133,Culture Club,4
+3134,Current Value,4
+3135,CygnosiC,4
+3136,Cygnus X,4
+3137,D-Bridge,4
+3138,DEPAPEPE,4
+3139,DJ Ross,4
+3140,DJ Shog,4
+3141,DJ T.,4
+3142,DVBBS,4
+3143,Dahlia's Tear,4
+3144,Dance Nation,4
+3145,Daniel Powter,4
+3146,Daughtry,4
+3147,Dave Spoon,4
+3148,David Broza,4
+3149,DeVotchKa,4
+3150,DeadLock,4
+3151,Defeater,4
+3152,Department of Eagles,4
+3153,Desire,4
+3154,Desmond Dekker,4
+3155,Die Toten Hosen,4
+3156,Disgorge,4
+3157,Divine Heresy,4
+3158,Djrum,4
+3159,Dodge & Fuski,4
+3160,Doe Maar,4
+3161,Don Carlos,4
+3162,Doom,4
+3163,DragonForce,4
+3164,Dragonette,4
+3165,Dream Evil,4
+3166,Dritte Wahl,4
+3167,Drumsound & Bassline Smith,4
+3168,Dry Kill Logic,4
+3169,Dustin O'Halloran,4
+3170,Dżem,4
+3171,Eagles,4
+3172,Ed Sheeran,4
+3173,Edward Sharpe & The Magnetic Zeros,4
+3174,Edyta Bartosiewicz,4
+3175,Egyptian Hip Hop,4
+3176,Emery,4
+3177,Esben and the Witch,4
+3178,Excel,4
+3179,F.U.S.E.,4
+3180,Falconer,4
+3181,Fitz and the Tantrums,4
+3182,Flaw,4
+3183,Flight Facilities,4
+3184,Florence + the Machine,4
+3185,Florrie,4
+3186,Flotsam and Jetsam,4
+3187,Freakpower,4
+3188,Fred V,4
+3189,Freddie King,4
+3190,Free the Robots,4
+3191,Full of Hell,4
+3192,Funeral for a Friend,4
+3193,Galantis,4
+3194,Gamma Ray,4
+3195,Gauntlet Hair,4
+3196,Gazpacho,4
+3197,Georg Friedrich Händel,4
+3198,George Gershwin,4
+3199,George Harrison,4
+3200,George Strait,4
+3201,Glasser,4
+3202,Gloria Estefan,4
+3203,Goatsnake,4
+3204,God Forbid,4
+3205,Goldfish,4
+3206,Grace Jones,4
+3207,Graham Coxon,4
+3208,Grails,4
+3209,Grave Digger,4
+3210,Grouplove,4
+3211,Gustavo Cerati,4
+3212,Halou,4
+3213,Harmonic 313,4
+3214,Heaven & Hell,4
+3215,Helium Vola,4
+3216,Hermitude,4
+3217,Hidrogenesse,4
+3218,Horse Feathers,4
+3219,Hot Butter,4
+3220,Hot Snakes,4
+3221,Howard Jones,4
+3222,Hozier,4
+3223,Ian Brown,4
+3224,Ini Kamoze,4
+3225,Insane Clown Posse,4
+3226,Iron Butterfly,4
+3227,Ishome,4
+3228,Italobrothers,4
+3229,J Majik & Wickaman,4
+3230,J. Cole,4
+3231,J.J. Cale,4
+3232,Jack Off Jill,4
+3233,Jack Peñate,4
+3234,Jamie T,4
+3235,Jane Air,4
+3236,Jazzsteppa,4
+3237,Jenny Wilson,4
+3238,Jerry Cantrell,4
+3239,Jesus On Extasy,4
+3240,Jimi Tenor,4
+3241,Job for a Cowboy,4
+3242,Joe Nichols,4
+3243,Joe Walsh,4
+3244,John Fahey,4
+3245,John Mellencamp,4
+3246,Jonathan Johansson,4
+3247,Jonathan Richman And The Modern Lovers,4
+3248,Joss Stone,4
+3249,Julian Plenti,4
+3250,Justin Townes Earle,4
+3251,K-OS,4
+3252,KC and The Sunshine Band,4
+3253,KT Tunstall,4
+3254,Kacey Musgraves,4
+3255,Kammerflimmer Kollektief,4
+3256,Kaori,4
+3257,Katy B,4
+3258,Keenhouse,4
+3259,Kendrick Lamar,4
+3260,Kerli,4
+3261,Kikagaku Moyo,4
+3262,King Sunny Ade,4
+3263,Klingande,4
+3264,Koan,4
+3265,Konono Nº1,4
+3266,Koreless,4
+3267,Kromestar,4
+3268,Laid Blak,4
+3269,Laurie Anderson,4
+3270,"Lee ""Scratch"" Perry & The Upsetters",4
+3271,Len Faki,4
+3272,Les Discrets,4
+3273,Les Savy Fav,4
+3274,Letting Up Despite Great Faults,4
+3275,Life Cried,4
+3276,Life of Agony,4
+3277,Lightnin' Hopkins,4
+3278,Lights,4
+3279,Liturgy,4
+3280,Long Beach Dub All Stars,4
+3281,Long Beach Shortbus,4
+3282,Los Hermanos,4
+3283,Los Pericos,4
+3284,Lost Horizon,4
+3285,Louie Austen,4
+3286,Lowlife,4
+3287,Lucinda Williams,4
+3288,Luna,4
+3289,Lush,4
+3290,M People,4
+3291,MAE,4
+3292,MUST DIE!,4
+3293,Machinae Supremacy,4
+3294,Madina Lake,4
+3295,Magnetic Man,4
+3296,Margot & the Nuclear So and So's,4
+3297,Marianne Faithfull,4
+3298,Mark Lanegan,4
+3299,Maroon 5,4
+3300,Mars,4
+3301,Martin Tungevaag,4
+3302,Martina Topley-Bird,4
+3303,MartyParty,4
+3304,Marvin Gaye,4
+3305,Max Richter,4
+3306,Mela Koteluk,4
+3307,Members of Mayday,4
+3308,Metro Area,4
+3309,Miami Horror,4
+3310,Michael Hedges,4
+3311,Michael Nyman,4
+3312,Michael Rose,4
+3313,Mike & Rich,4
+3314,Milanese,4
+3315,Missy Higgins,4
+3316,Moa Pillar,4
+3317,Modern Talking,4
+3318,Mojo Blues Band,4
+3319,Molly Nilsson,4
+3320,Monogatari Series,4
+3321,Moodswing,4
+3322,Moonbootica,4
+3323,Mr. Flash,4
+3324,My Bitter End,4
+3325,MyGrain,4
+3326,Nachtgeschrei,4
+3327,Nanomancer,4
+3328,Nat King Cole,4
+3329,Nause,4
+3330,New Found Glory,4
+3331,New Model Army,4
+3332,New Young Pony Club,4
+3333,Nickel Creek,4
+3334,Nortt,4
+3335,Nox Arcana,4
+3336,Numbernin6,4
+3337,Obituary,4
+3338,Odesza,4
+3339,Of Mice & Men,4
+3340,Om Unit,4
+3341,Oneohtrix Point Never,4
+3342,PFM,4
+3343,Paavoharju,4
+3344,Paco de Lucía,4
+3345,Paolo Nutini,4
+3346,Paris Combo,4
+3347,Parquet Courts,4
+3348,Passenger,4
+3349,Paul Schwartz,4
+3350,Percival Schuttenbach,4
+3351,Perfect Pussy,4
+3352,Pinback,4
+3353,Pleasurekraft,4
+3354,Poisonblack,4
+3355,Poni Hoax,4
+3356,Primal Fear,4
+3357,Progression,4
+3358,PsyOpus,4
+3359,Purity Ring,4
+3360,Q Lazzarus,4
+3361,Quarta 330,4
+3362,Queensrÿche,4
+3363,Quincy Jones,4
+3364,Rachid Taha,4
+3365,Radio 4,4
+3366,Rajna,4
+3367,Ralph Myerz And The Jack Herren Band,4
+3368,Rebecca & Fiona,4
+3369,Red Fang,4
+3370,Relient K,4
+3371,Respect Your Mom,4
+3372,Rhapsody of Fire,4
+3373,Rick James,4
+3374,Rob Mayth,4
+3375,Robert Cray,4
+3376,Robots in Disguise,4
+3377,Roots Radics,4
+3378,Rose Funeral,4
+3379,Rozalla,4
+3380,Rufus Wainwright,4
+3381,S. Carey,4
+3382,SAKURA,4
+3383,SKOLD vs. KMFDM,4
+3384,Saint Vitus,4
+3385,Sam Sparro,4
+3386,Saxon Shore,4
+3387,Schwefelgelb,4
+3388,Screaming Trees,4
+3389,Scritti Politti,4
+3390,Sea Wolf,4
+3391,Secret Garden,4
+3392,Shiny Toy Guns,4
+3393,ShockOne,4
+3394,Siriusmo,4
+3395,Sisyphus,4
+3396,Skinless,4
+3397,Slapbak,4
+3398,Slumber,4
+3399,Small Faces,4
+3400,Smash Mouth,4
+3401,Smokie,4
+3402,Sneaker Pimps,4
+3403,Soft Cell,4
+3404,Some Girls,4
+3405,Sonic Adventure Project,4
+3406,Sonic Syndicate,4
+3407,Sono,4
+3408,Sophie Ellis-Bextor,4
+3409,Stabbing Westward,4
+3410,Stan Getz,4
+3411,Starsailor,4
+3412,Status Quo,4
+3413,Steel Pulse,4
+3414,Steve Earle,4
+3415,Steve Miller Band,4
+3416,Steve Roach,4
+3417,Still Corners,4
+3418,Story of the Year,4
+3419,Straylight Run,4
+3420,Stromkern,4
+3421,Styx,4
+3422,Suicidal Tendencies,4
+3423,Sun City Girls,4
+3424,Susanne Sundfør,4
+3425,Suzanne Ciani,4
+3426,Suzanne Vega,4
+3427,Swarms,4
+3428,Sybreed,4
+3429,Sztywny Pal Azji,4
+3430,Tamaryn,4
+3431,Technimatic,4
+3432,Tera Melos,4
+3433,Tesco Value,4
+3434,TesseracT,4
+3435,The 1975,4
+3436,The Agonist,4
+3437,The B-52's,4
+3438,The Bangles,4
+3439,The Bled,4
+3440,The Blizzard,4
+3441,The Bravery,4
+3442,The Brunettes,4
+3443,The Cab,4
+3444,The Crimson Armada,4
+3445,The Damned,4
+3446,The Dear Hunter,4
+3447,The Echelon Effect,4
+3448,The Fixx,4
+3449,The Frames,4
+3450,The Gladiators,4
+3451,The Hollies,4
+3452,The Libertines,4
+3453,The M Machine,4
+3454,The Maine,4
+3455,The Olivia Tremor Control,4
+3456,The Piano Guys,4
+3457,The Prototypes,4
+3458,The Quantic Soul Orchestra,4
+3459,The Rice Twins,4
+3460,The Sabres of Paradise,4
+3461,The Sorrow,4
+3462,The Spill Canvas,4
+3463,The Stranglers,4
+3464,The Sundays,4
+3465,The Teenagers,4
+3466,The Thermals,4
+3467,The Toxic Avenger,4
+3468,The Used,4
+3469,The Vaughan Brothers,4
+3470,The Weepies,4
+3471,The Whispers,4
+3472,The Wiseguys,4
+3473,The Wonder Years,4
+3474,The Zutons,4
+3475,Thees Uhlmann,4
+3476,Third Eye Blind,4
+3477,Tim McGraw,4
+3478,Timbaland,4
+3479,Tom Petty,4
+3480,Tom Vek,4
+3481,Toto,4
+3482,Trespassers William,4
+3483,Tristeza,4
+3484,Tryo,4
+3485,Tsjuder,4
+3486,Tuatha de Danann,4
+3487,Tujiko Noriko,4
+3488,Twisted Individual,4
+3489,Udo Jürgens,4
+3490,Unitz,4
+3491,Urban Cone,4
+3492,Utada,4
+3493,Utah Jazz,4
+3494,Valravn,4
+3495,Vinterriket,4
+3496,Visage,4
+3497,Wardruna,4
+3498,Watch TV,4
+3499,We Are Scientists,4
+3500,We Were Promised Jetpacks,4
+3501,Weval,4
+3502,White Ring,4
+3503,Whitesnake,4
+3504,Widowspeak,4
+3505,Willie Mitchell,4
+3506,Witch,4
+3507,Wolfgang Petry,4
+3508,Yael Naim,4
+3509,Yagya,4
+3510,Yiruma,4
+3511,Yoshida Brothers,4
+3512,d'Eon,4
+3513,edIT,4
+3514,will.i.am,4
+3515,xKore,4
+3516,Гражданская оборона,4
+3517,ДДТ,4
+3518,Руки вверх,4
+3519,Самое большое простое число,4
+3520,Смысловые галлюцинации,4
+3521,Эпидемия,4
+3522,アンティック-珈琲店-,4
+3523,久石譲,4
+3524,倖田來未,4
+3525,水樹奈々,4
+3526,+44,3
+3527,36 Crazyfists,3
+3528,7раса,3
+3529,A Reminiscent Drive,3
+3530,A Sound of Thunder,3
+3531,ACIDMAN,3
+3532,ATB pres. Flanders,3
+3533,Aaliyah,3
+3534,Abacabb,3
+3535,Abominable Putridity,3
+3536,Absu,3
+3537,Absynthe Minded,3
+3538,Acid House Kings,3
+3539,Adagio,3
+3540,Adam Lambert,3
+3541,Adam and the Ants,3
+3542,Adana Twins,3
+3543,Aeroplane,3
+3544,Afghan Whigs,3
+3545,Agent Alvin,3
+3546,Akcent,3
+3547,Akercocke,3
+3548,Al Di Meola,3
+3549,Al Green,3
+3550,Alabama,3
+3551,Alesana,3
+3552,Alex C,3
+3553,Alex Turner,3
+3554,Alexander Marcus,3
+3555,Alison Krauss,3
+3556,Alizée,3
+3557,All India Radio,3
+3558,Altered Images,3
+3559,Amberian Dawn,3
+3560,American Head Charge,3
+3561,Amerie,3
+3562,Amiina,3
+3563,Amparanoia,3
+3564,Amplifier,3
+3565,Amy Macdonald,3
+3566,Andreas Vollenweider,3
+3567,Andrew Hill,3
+3568,Andreya Triana,3
+3569,Antena,3
+3570,Apostle of Hustle,3
+3571,Aqualung,3
+3572,Aretha Franklin,3
+3573,Ariana Grande,3
+3574,Arthur Brown,3
+3575,Ashra,3
+3576,Astor Piazzolla,3
+3577,Astral Sleep,3
+3578,Atomix Avenue,3
+3579,Autumn Tears,3
+3580,Azari & III,3
+3581,BEAT!BEAT!BEAT!,3
+3582,BROCKHAMPTON,3
+3583,Babylon System,3
+3584,Bahamas,3
+3585,Bal-Sagoth,3
+3586,Band of Skulls,3
+3587,Bang Gang,3
+3588,Bark Psychosis,3
+3589,Beacon,3
+3590,Being As An Ocean,3
+3591,Belay My Last,3
+3592,Ben l'Oncle Soul,3
+3593,Bill Haley & His Comets,3
+3594,Billie Eilish,3
+3595,Billie Holiday,3
+3596,Black Eyes,3
+3597,Black Heaven,3
+3598,Black Kids,3
+3599,Black Strobe,3
+3600,Black Tide,3
+3601,Black Veil Brides,3
+3602,Blue States,3
+3603,Bo Kaspers Orkester,3
+3604,Bob Sinclar,3
+3605,Bobby Hughes Combination,3
+3606,Bokka,3
+3607,Bombino,3
+3608,Bongripper,3
+3609,Boston,3
+3610,Brian Crain,3
+3611,Bronski Beat,3
+3612,Brooks & Dunn,3
+3613,Brothers Johnson,3
+3614,Bruno Mars,3
+3615,Bud Powell,3
+3616,Buddy Holly,3
+3617,Bugge Wesseltoft,3
+3618,Built to Spill,3
+3619,Bullion,3
+3620,Bunny Wailer,3
+3621,C-Bool,3
+3622,Cap'n Jazz,3
+3623,Capercaillie,3
+3624,Cappella,3
+3625,Carla Bruni,3
+3626,Carpenters,3
+3627,Cary Brothers,3
+3628,Cashmere Cat,3
+3629,Celtic Woman,3
+3630,Ceo,3
+3631,Chairlift,3
+3632,Chaka Khan,3
+3633,Chambao,3
+3634,Chapterhouse,3
+3635,Cheap Trick,3
+3636,Chico Science & Nação Zumbi,3
+3637,Christina Aguilera,3
+3638,Chuck Ragan,3
+3639,Cinema Bizarre,3
+3640,Circa Survive,3
+3641,Client,3
+3642,Clive Tanaka y su orquesta,3
+3643,Coleman Hell,3
+3644,Colette,3
+3645,Collie Buddz,3
+3646,Con Funk Shun,3
+3647,Connan Mockasin,3
+3648,Conor Oberst,3
+3649,Copeland,3
+3650,Corinne Bailey Rae,3
+3651,Crippled Black Phoenix,3
+3652,Crystal Fighters,3
+3653,Cults,3
+3654,Cut Chemist,3
+3655,Cute Is What We Aim For,3
+3656,Cymbals Eat Guitars,3
+3657,D-Mad,3
+3658,D.R.I.,3
+3659,DHT,3
+3660,DJ Antoine,3
+3661,DJ Bobo,3
+3662,Damageplan,3
+3663,Damon Albarn,3
+3664,Dan Balan,3
+3665,Daniel Kandi,3
+3666,Daniel Steinberg,3
+3667,Daphne Loves Derby,3
+3668,Dave Darell,3
+3669,Dave Matthews,3
+3670,David Gilmour,3
+3671,David Gray,3
+3672,David Thomas Broughton,3
+3673,Dead Kennedys,3
+3674,Deap Vally,3
+3675,Deep & Wide,3
+3676,Delorean,3
+3677,Deorro,3
+3678,Destruction,3
+3679,Deva Premal,3
+3680,Diana Ross,3
+3681,Die Fantastischen Vier,3
+3682,Digby Jones,3
+3683,Disfiguring the Goddess,3
+3684,Disillusion,3
+3685,Do As Infinity,3
+3686,Dokken,3
+3687,Don McLean,3
+3688,Drive-By Truckers,3
+3689,Dry the River,3
+3690,Duck Sauce,3
+3691,Duke Dumont,3
+3692,Duster,3
+3693,E.S. Posthumus,3
+3694,EF,3
+3695,EOTO,3
+3696,EZ3kiel,3
+3697,East Clubbers,3
+3698,Echidna,3
+3699,Ed Gein,3
+3700,Eddie Vedder & The Million Dollar Bashers,3
+3701,Eden Synthetic Corps,3
+3702,Edward Maya,3
+3703,Edwyn Collins,3
+3704,Einmusik,3
+3705,Elder Island,3
+3706,Elf,3
+3707,Ellie Goulding,3
+3708,Emily Jane White,3
+3709,Emily Neveu,3
+3710,Ennio Morricone,3
+3711,Ephel Duath,3
+3712,Eric Church,3
+3713,Ernest Tubb,3
+3714,Escala,3
+3715,Escape the Fate,3
+3716,Esmerine,3
+3717,Estatic Fear,3
+3718,Eva Cassidy,3
+3719,Evans Blue,3
+3720,Evenings,3
+3721,Excision & Datsik,3
+3722,Excision & Downlink,3
+3723,Faber Drive,3
+3724,Failure,3
+3725,Fallujah,3
+3726,Fang Island,3
+3727,Feel,3
+3728,Feine Sahne Fischfilet,3
+3729,Felix Jaehn,3
+3730,Fettes Brot,3
+3731,Filthy Dukes,3
+3732,First State feat. Anita Kelsey,3
+3733,Five Deez,3
+3734,Flo Rida,3
+3735,Foghat,3
+3736,Fort Knox Five,3
+3737,Fox Stevenson,3
+3738,France Gall,3
+3739,Francesco De Gregori,3
+3740,Frankie Valli & the Four Seasons,3
+3741,Freelance Whales,3
+3742,Freezepop,3
+3743,Friendly Fires,3
+3744,Fujiya & Miyagi,3
+3745,Funkadelic,3
+3746,G. Love & Special Sauce,3
+3747,Gala,3
+3748,Garmarna,3
+3749,Generationals,3
+3750,George McCrae,3
+3751,Get Well Soon,3
+3752,Gil Scott-Heron and Jamie xx,3
+3753,Gladys Knight & The Pips,3
+3754,Glassjaw,3
+3755,Glen Hansard & Markéta Irglová,3
+3756,Goldmund,3
+3757,Govi,3
+3758,Grafix,3
+3759,Green River,3
+3760,Greg Laswell,3
+3761,Gregory and the Hawk,3
+3762,Gym Class Heroes,3
+3763,Hagalaz' Runedance,3
+3764,Hanayo,3
+3765,Hank Williams III,3
+3766,Hank Williams Jr.,3
+3767,Happy Mondays,3
+3768,Harold Budd,3
+3769,Harold Faltermeyer,3
+3770,Hawkwind,3
+3771,Heavy Heavy Low Low,3
+3772,Hello Saferide,3
+3773,Heroin and Your Veins,3
+3774,Hiding in Public,3
+3775,His Name Is Alive,3
+3776,Hoobastank,3
+3777,How to Dress Well,3
+3778,Howie Day,3
+3779,Howlin' Wolf,3
+3780,Hugh Masekela,3
+3781,Humo del Cairo,3
+3782,Hyde,3
+3783,Héroes del Silencio,3
+3784,I Am Waiting for You Last Summer,3
+3785,I Break Horses,3
+3786,Ice MC,3
+3787,Icona Pop,3
+3788,Impetigo,3
+3789,In Slaughter Natives,3
+3790,Indukti,3
+3791,Inquisition,3
+3792,Iris,3
+3793,Isis + Aereogramme,3
+3794,It Dies Today,3
+3795,J Dilla,3
+3796,Jacaszek,3
+3797,Jace Everett,3
+3798,Jack's Mannequin,3
+3799,Jakob Dylan,3
+3800,James Horner,3
+3801,James Taylor,3
+3802,Jay-Z,3
+3803,Jem,3
+3804,Jennifer Thomas,3
+3805,Jeremy Soule,3
+3806,Jerry Goldsmith,3
+3807,Jerry Lee Lewis,3
+3808,Jet,3
+3809,Joe Strummer and the Mescaleros,3
+3810,John Dahlbäck,3
+3811,John Fogerty,3
+3812,John Mayall,3
+3813,Josh Groban,3
+3814,Josh Kelley,3
+3815,Joshua Radin,3
+3816,Journey,3
+3817,Judge Dread,3
+3818,June Madrona,3
+3819,Jurgen Vries,3
+3820,Kadavar,3
+3821,Kaizers Orchestra,3
+3822,Ke$ha,3
+3823,Kevin Kern,3
+3824,Kinky,3
+3825,Kirlian Camera,3
+3826,Kisses,3
+3827,Kool & The Gang,3
+3828,Krystyna Janda,3
+3829,Kylie Minogue,3
+3830,L7,3
+3831,La Rue Kétanou,3
+3832,Land of Talk,3
+3833,Laroque,3
+3834,Laura Veirs,3
+3835,Lenzman,3
+3836,Leprous,3
+3837,Les Gammas,3
+3838,Light Asylum,3
+3839,Lisa Lynne,3
+3840,Liv Kristine,3
+3841,Live,3
+3842,Living Colour,3
+3843,Liz Phair,3
+3844,Lloyd Cole and The Commotions,3
+3845,Loopless,3
+3846,Lopazz,3
+3847,Lord Huron,3
+3848,Los Auténticos Decadentes,3
+3849,Lotus Plaza,3
+3850,Lou Bega,3
+3851,Louis Armstrong,3
+3852,Love Spirals Downwards,3
+3853,Lower Dens,3
+3854,Ludique,3
+3855,Luke Abbott,3
+3856,Lunar Aurora,3
+3857,Lunatica,3
+3858,Lydia,3
+3859,Lützenkirchen,3
+3860,Machines of Loving Grace,3
+3861,Madredeus,3
+3862,Mahavishnu Orchestra,3
+3863,Mahogany,3
+3864,Marc Houle,3
+3865,Maria McKee,3
+3866,Marit Bergman,3
+3867,Mark Farina,3
+3868,Mason Jennings,3
+3869,Masterboy,3
+3870,Mayday Parade,3
+3871,Mayer Hawthorne,3
+3872,Mediengruppe Telekommander,3
+3873,Melody's Echo Chamber,3
+3874,Memoryhouse,3
+3875,Metaform,3
+3876,Mice Parade,3
+3877,Mo-Do,3
+3878,Mobb Deep,3
+3879,Molotov,3
+3880,Mondo Grosso,3
+3881,Mooncake,3
+3882,Moonrock,3
+3883,Mount Sims,3
+3884,Mr. Little Jeans,3
+3885,Mudvayne,3
+3886,Muffler,3
+3887,Mum,3
+3888,MyChildren MyBride,3
+3889,N*E*R*D,3
+3890,Nadia Ali,3
+3891,Naomi,3
+3892,Natacha Atlas,3
+3893,Nathaniel Rateliff & the Night Sweats,3
+3894,Neighbour,3
+3895,Nicholas Gunn,3
+3896,Nils Frahm & Anne Müller,3
+3897,Nneka,3
+3898,"Not Drowning, Waving",3
+3899,Nothing,3
+3900,Noumena,3
+3901,Nova Nova,3
+3902,Novembre,3
+3903,Novika,3
+3904,OFENBACH,3
+3905,ONE OK ROCK,3
+3906,Ocean Colour Scene,3
+3907,Of Monsters and Men,3
+3908,Olli Schulz & der Hund Marie,3
+3909,Omnium Gatherum,3
+3910,One Night Only,3
+3911,Orange Juice,3
+3912,Oranssi Pazuzu,3
+3913,Orchestra Baobab,3
+3914,Osborne,3
+3915,Owen Pallett,3
+3916,Ozric Tentacles,3
+3917,POLYSICS,3
+3918,PPK,3
+3919,Paktofonika,3
+3920,Pat Benatar,3
+3921,Paul Potts,3
+3922,Paul Young,3
+3923,Peeping Tom,3
+3924,Pete Murray,3
+3925,Peter Broderick,3
+3926,Peter Doherty,3
+3927,Peter Fox,3
+3928,Peter Frampton,3
+3929,Petra,3
+3930,Phantom Pregnancies,3
+3931,Phish,3
+3932,Phosgore,3
+3933,Pink Turns Blue,3
+3934,Plain Ride,3
+3935,Poison the Well,3
+3936,Princess Chelsea,3
+3937,Propaganda,3
+3938,Psapp,3
+3939,RENTRER EN SOI,3
+3940,RIP SLYME,3
+3941,Ra Ra Riot,3
+3942,Rabia Sorda,3
+3943,Rahsaan Roland Kirk,3
+3944,Ralphie B,3
+3945,Rantanplan,3
+3946,"Raz, Dwa, Trzy",3
+3947,Republica,3
+3948,Repulsion,3
+3949,Ringo Deathstarr,3
+3950,Rinôçérôse,3
+3951,Rishloo,3
+3952,Rob Costlow,3
+3953,Robert Wyatt,3
+3954,Rokia Traoré,3
+3955,Rosie Thomas,3
+3956,Rupert Holmes,3
+3957,Russian Red,3
+3958,Röyksopp & Robyn,3
+3959,S.C.U.M,3
+3960,SKisM,3
+3961,SONOIO,3
+3962,Sadie,3
+3963,Sam Smith,3
+3964,Santigold,3
+3965,Scale the Summit,3
+3966,Sean Banan,3
+3967,Semisonic,3
+3968,September,3
+3969,Sergent Garcia,3
+3970,Serj Tankian,3
+3971,Set Fire to Flames,3
+3972,Shakey Graves,3
+3973,Shameboy,3
+3974,Shocking Pinks,3
+3975,Shugo Tokumaru,3
+3976,Silverstein,3
+3977,Sistars,3
+3978,Skid Row,3
+3979,Sleepmakeswaves,3
+3980,Sleepthief,3
+3981,Smith & Pledger,3
+3982,Snoop Dogg,3
+3983,SoKo,3
+3984,Soda Stereo,3
+3985,Soilwork,3
+3986,Sol Invictus,3
+3987,Something Beginning With L,3
+3988,Something Corporate,3
+3989,Son Volt,3
+3990,Son of Kick,3
+3991,Sons and Daughters,3
+3992,Soulwax,3
+3993,Spandau Ballet,3
+3994,Spice Girls,3
+3995,Spiderbait,3
+3996,Spliff,3
+3997,Squirrel Nut Zippers,3
+3998,Stafrænn Hákon,3
+3999,Staind,3
+4000,Stefan Diestelmann,3
+4001,Stellamara,3
+4002,Stereo Total,3
+4003,Steve Aoki,3
+4004,Steve Hackett,3
+4005,Steve Jablonsky,3
+4006,Stiff Little Fingers,3
+4007,Stolen Babies,3
+4008,Stromae,3
+4009,Sturgill Simpson,3
+4010,Suicidal Romance,3
+4011,Sun Kil Moon,3
+4012,Susheela Raman,3
+4013,Swell Maps,3
+4014,T. Raumschmiere,3
+4015,T. Rex,3
+4016,TNGHT,3
+4017,TOKiMONSTA,3
+4018,TRUSTcompany,3
+4019,Taken by Trees,3
+4020,Taking Back Sunday,3
+4021,Teitanblood,3
+4022,Teki Latex,3
+4023,Ten Years After,3
+4024,Tennis,3
+4025,Tequila,3
+4026,Terranova,3
+4027,Texas Is the Reason,3
+4028,Texas in July,3
+4029,That 1 Guy,3
+4030,The 13th Sign,3
+4031,The Acacia Strain,3
+4032,The Anix,3
+4033,The Ark,3
+4034,The Ascent Of Everest,3
+4035,The Babies,3
+4036,The Band,3
+4037,The Beau Brummels,3
+4038,The Beloved,3
+4039,The Big Pink,3
+4040,The Black Seeds,3
+4041,The Blue Nile,3
+4042,The C90s,3
+4043,The Chills,3
+4044,The Civil Wars,3
+4045,The Crown,3
+4046,The Dance Inc.,3
+4047,The Drums,3
+4048,The Edgar Winter Group,3
+4049,The Funkees,3
+4050,The Game,3
+4051,The Good Life,3
+4052,The Growlers,3
+4053,The Gun Club,3
+4054,The Hotelier,3
+4055,The Hush Sound,3
+4056,The Internet,3
+4057,The Isley Brothers,3
+4058,The Jackson 5,3
+4059,The Jezabels,3
+4060,The Jon Spencer Blues Explosion,3
+4061,The Lightning Seeds,3
+4062,The Lively Ones,3
+4063,The Lovin' Spoonful,3
+4064,The Maccabees,3
+4065,The March Violets,3
+4066,The Mary Onettes,3
+4067,The Microphones,3
+4068,The Mighty Diamonds,3
+4069,The Modern Lovers,3
+4070,The Most Serene Republic,3
+4071,The Neighbourhood,3
+4072,The Organ,3
+4073,The Pretenders,3
+4074,The Red Shore,3
+4075,The Rocket Summer,3
+4076,The Tubes,3
+4077,The Upsetters,3
+4078,The Vaselines,3
+4079,The Wailers,3
+4080,The Wallflowers,3
+4081,The Zombies,3
+4082,Thelonious Monk,3
+4083,Theory of a Deadman,3
+4084,Therapy?,3
+4085,They Might Be Giants,3
+4086,Third World,3
+4087,This Heat,3
+4088,Ticklah,3
+4089,Tiefschwarz,3
+4090,Tiger Army,3
+4091,Timmy Thomas,3
+4092,Timmy Trumpet,3
+4093,Toby Keith,3
+4094,Today Is The Day,3
+4095,Tomas Andersson,3
+4096,Tomcraft,3
+4097,Tommy Emmanuel,3
+4098,Torche,3
+4099,TrollfesT,3
+4100,Troye Sivan,3
+4101,Trüby Trio,3
+4102,Turnover,3
+4103,Turquoise Days,3
+4104,Twisted Wheel,3
+4105,Two Steps from Hell,3
+4106,Uffie,3
+4107,Umphrey's McGee,3
+4108,Vanessa Paradis,3
+4109,Vashti Bunyan,3
+4110,Vektor,3
+4111,Vertical Horizon,3
+4112,Veruca Salt,3
+4113,Vesania,3
+4114,Viraemia,3
+4115,Virginia Jetzt!,3
+4116,Vivian Girls,3
+4117,Vortex Rikers,3
+4118,Walls of Jericho,3
+4119,Washed Out,3
+4120,Wayne Wade,3
+4121,Whigfield,3
+4122,Whirr,3
+4123,Whiskeytown,3
+4124,White Rose Movement,3
+4125,William Control,3
+4126,Windsor For The Derby,3
+4127,Wires Under Tension,3
+4128,Wolf Myer Orchestra,3
+4129,Wolfchant,3
+4130,Woven Hand,3
+4131,Wye Oak,3
+4132,XXYYXX,3
+4133,Xinobi,3
+4134,YOB,3
+4135,YUI,3
+4136,Yacht,3
+4137,Yalls,3
+4138,Yellow Swans,3
+4139,Young Galaxy,3
+4140,Zeigeist,3
+4141,Zimpala,3
+4142,Zoo Brazil,3
+4143,Zora Young,3
+4144,Zu,3
+4145,abingdon boys school,3
+4146,iio,3
+4147,nobody.one,3
+4148,school food punishment,3
+4149,Änglagård,3
+4150,БАСТА,3
+4151,Иван Дорн,3
+4152,Мумий Тролль,3
+4153,Наив,3
+4154,Неба Жители,3
+4155,Танцы Минус,3
+4156,Чиж & Co,3
+4157,عمر دياب,3
+4158,フジファブリック,3
+4159,少年ナイフ,3
+4160,"""Weird Al"" Yankovic",2
+4161,10:32,2
+4162,12th Planet & Juakali,2
+4163,16 Horsepower,2
+4164,2002,2
+4165,2:54,2
+4166,2H Company,2
+4167,2PM,2
+4168,A Forest Mighty Black,2
+4169,A$AP Rocky,2
+4170,A.A. Bondy,2
+4171,ASHES dIVIDE,2
+4172,Aaron Copland,2
+4173,Adam Green,2
+4174,Adema,2
+4175,Adolar,2
+4176,Adolescents,2
+4177,After Forever,2
+4178,Against Me!,2
+4179,Agnieszka Chylińska,2
+4180,Air Traffic,2
+4181,Alain Souchon,2
+4182,Alejandro Fernández,2
+4183,Alex Clare,2
+4184,Alice Coltrane,2
+4185,Alison Krauss & Union Station,2
+4186,Alison Moyet,2
+4187,All Them Witches,2
+4188,All Time Low,2
+4189,Allah-Las,2
+4190,Alle Farben,2
+4191,Almamegretta,2
+4192,Alphawezen,2
+4193,Alpine,2
+4194,Alter Ego,2
+4195,Amber Asylum,2
+4196,Amber Rubarth,2
+4197,Amenra,2
+4198,Ammoncontact,2
+4199,Amy Winehouse,2
+4200,Anal Cunt,2
+4201,Ancient Astronauts,2
+4202,Anderson .Paak,2
+4203,Andrew Gold,2
+4204,Andrew Lloyd Webber,2
+4205,Angel Tears,2
+4206,Anita O'Day,2
+4207,AnnenMayKantereit,2
+4208,Annie Lennox,2
+4209,Anoushka Shankar,2
+4210,Anti-Flag,2
+4211,Antônio Carlos Jobim,2
+4212,Aphrodite's Child,2
+4213,Aqua,2
+4214,Aqua Timez,2
+4215,Aqueduct,2
+4216,Arcangelo Corelli,2
+4217,Ari Koivunen,2
+4218,Ark,2
+4219,Arlo Guthrie,2
+4220,Armia,2
+4221,Armin Van Buuren & DJ Shah feat. Chris Jones,2
+4222,Arms and Sleepers,2
+4223,Aromabar,2
+4224,Art of Trance,2
+4225,Arty,2
+4226,Asaf Avidan & The Mojos,2
+4227,Atheist,2
+4228,Atoms for Peace,2
+4229,Attlas,2
+4230,Audiomachine,2
+4231,Avatar,2
+4232,Aversions Crown,2
+4233,BTS,2
+4234,Babasónicos,2
+4235,Baby D,2
+4236,Backstreet Boys,2
+4237,Baden Powell,2
+4238,Baka Beyond,2
+4239,Barry Adamson,2
+4240,Barry Manilow,2
+4241,Base Ball Bear,2
+4242,Basia,2
+4243,Battle Beast,2
+4244,Beauty's Confusion,2
+4245,Beborn Beton,2
+4246,Beginner,2
+4247,Bella Lune,2
+4248,Belly,2
+4249,Beni,2
+4250,Bent,2
+4251,Beth Ditto,2
+4252,Beth Orton,2
+4253,Better Than Ezra,2
+4254,Beyond Creation,2
+4255,Big Black Delta,2
+4256,Big Country,2
+4257,Big Cyc,2
+4258,Billy Cobham,2
+4259,Black Flag,2
+4260,Black Tambourine,2
+4261,Black Tusk,2
+4262,Blackfield,2
+4263,Blake Shelton,2
+4264,Blitzen Trapper,2
+4265,Blu Mar Ten,2
+4266,Blue Rodeo,2
+4267,Bob Seger & The Silver Bullet Band,2
+4268,Bobby Biggs,2
+4269,Bobby Darin,2
+4270,Bobby Womack,2
+4271,Bohren & der Club of Gore,2
+4272,Bok Bok,2
+4273,Bomb the Bass,2
+4274,Bonaparte,2
+4275,Bonnie Raitt,2
+4276,Bosnian Rainbows,2
+4277,Boyzone,2
+4278,Boz Scaggs,2
+4279,Brad Mehldau,2
+4280,Brad Sucks,2
+4281,Brian Wilson,2
+4282,Broken Bells,2
+4283,Brooklyn Funk Essentials,2
+4284,Buddy Guy,2
+4285,Buddy Rich,2
+4286,CHON,2
+4287,Cabas,2
+4288,Café Tacvba,2
+4289,Caifanes,2
+4290,Calyx & TeeBee,2
+4291,Camouflage,2
+4292,Candlebox,2
+4293,Candy Claws,2
+4294,Captain Hollywood Project,2
+4295,Carl Craig,2
+4296,Carlos Santana,2
+4297,Cars On Fire,2
+4298,Cartel,2
+4299,Casper,2
+4300,Caterwaul,2
+4301,Cazzette,2
+4302,Charly García,2
+4303,Chavela Vargas,2
+4304,Chayanne,2
+4305,Chet Baker,2
+4306,Chimarruts,2
+4307,Chinawoman,2
+4308,Choir of Young Believers,2
+4309,Choking Victim,2
+4310,Cholera,2
+4311,Chris Cagle,2
+4312,Chris Palmer,2
+4313,Christian Death,2
+4314,Christian Löffler,2
+4315,Christopher O'Riley,2
+4316,Chrome,2
+4317,Château Flight,2
+4318,Cibelle,2
+4319,Ciccone Youth,2
+4320,Cinderella,2
+4321,Citizen,2
+4322,Clint Black,2
+4323,Close Your Eyes,2
+4324,Closure in Moscow,2
+4325,Cloud Boat,2
+4326,Cloud Nothings,2
+4327,Cock Robin,2
+4328,Colbie Caillat,2
+4329,Collide,2
+4330,Commodores,2
+4331,Concrete Blonde,2
+4332,Coockoo,2
+4333,Coralie Clément,2
+4334,Count Basie,2
+4335,Counterparts,2
+4336,Coverdale/Page,2
+4337,Craig Armstrong,2
+4338,Craig Ogden,2
+4339,Craig Pruess,2
+4340,Crazy Frog,2
+4341,Crematory,2
+4342,Crossfade,2
+4343,Cry Of Love,2
+4344,Cult of Youth,2
+4345,Culture,2
+4346,Curumin,2
+4347,Cyanotic,2
+4348,Cypress Hill,2
+4349,Céu,2
+4350,Cœur de Pirate,2
+4351,DJ Disse,2
+4352,DJ Encore,2
+4353,DJ Sammy,2
+4354,DT8 Project,2
+4355,DVBBS & Borgeous,2
+4356,Dale Cooper Quartet & The Dictaphones,2
+4357,Damien Rice,2
+4358,Dan Fogelberg,2
+4359,Daniel Balavoine,2
+4360,Daniel Masson,2
+4361,Danny Elfman,2
+4362,Danzel,2
+4363,Darius,2
+4364,Darius Rucker,2
+4365,Dark Moor,2
+4366,Daso,2
+4367,Datsik & Kill the Noise,2
+4368,Dauwd,2
+4369,David Holmes,2
+4370,David Kane,2
+4371,David Nevue,2
+4372,Deadcell,2
+4373,Dean Martin,2
+4374,Deceptikon,2
+4375,Decrepit Birth,2
+4376,Deep Cut,2
+4377,Default,2
+4378,Delta Spirit,2
+4379,Deltron 3030,2
+4380,Deptford Goth,2
+4381,Desaparecidos,2
+4382,Descendents,2
+4383,Diamond Rings,2
+4384,Diane Cluck,2
+4385,Dick Annegarn,2
+4386,Diecast,2
+4387,Dieselboy,2
+4388,Dio,2
+4389,Dirty Pretty Things,2
+4390,Disco Inferno,2
+4391,Diva Destruction,2
+4392,Dj Mangoo,2
+4393,Dmitri Shostakovich,2
+4394,Doctor P,2
+4395,Dog Blood,2
+4396,Don Blackman,2
+4397,Don Henley,2
+4398,Donots,2
+4399,Doomriders,2
+4400,Dorian Concept,2
+4401,Dosh,2
+4402,Dozer,2
+4403,Dr. Alban,2
+4404,Dragonland,2
+4405,Drowning Pool,2
+4406,Dune,2
+4407,Dye,2
+4408,ECLECTIKA,2
+4409,ESG,2
+4410,Ebba Grön,2
+4411,Eddie Money,2
+4412,Eddie Vedder,2
+4413,Edenbridge,2
+4414,Eighteen Visions,2
+4415,El Sexteto Miramar,2
+4416,Element Eighty,2
+4417,Ella Fitzgerald,2
+4418,Emalkay,2
+4419,Embrace,2
+4420,Emigrate,2
+4421,En Vogue,2
+4422,Enrique Iglesias,2
+4423,Eric Krasno,2
+4424,Erutan,2
+4425,Escort,2
+4426,Eskamon,2
+4427,Estampie,2
+4428,Etherwood,2
+4429,Etro Anime,2
+4430,Every Time I Die,2
+4431,Everything Everything,2
+4432,Evi Vine,2
+4433,Eyes Set to Kill,2
+4434,FC/Kahuna,2
+4435,FKA twigs,2
+4436,Face to Face,2
+4437,Fairyland,2
+4438,Falco,2
+4439,Fantômas Melvins Big Band,2
+4440,Fates Warning,2
+4441,Federleicht,2
+4442,Feeder,2
+4443,Femi Kuti,2
+4444,Fenech-Soler,2
+4445,Fernanda Porto,2
+4446,Fingathing,2
+4447,Finley Quaye,2
+4448,Firewater,2
+4449,Fishbone,2
+4450,Fishmans,2
+4451,Flughand,2
+4452,Flying Saucer Attack,2
+4453,Flykkiller,2
+4454,For My Pain...,2
+4455,For Today,2
+4456,Foreigner,2
+4457,Four Year Strong,2
+4458,Foxes,2
+4459,Frankie Goes to Hollywood,2
+4460,Frankie Rose,2
+4461,Frankmusik,2
+4462,Françoise Hardy,2
+4463,Freakangel,2
+4464,Fred Astaire,2
+4465,Freemasons,2
+4466,Freestylers,2
+4467,French Affair,2
+4468,French Horn Rebellion,2
+4469,Frittenbude,2
+4470,Frog Eyes,2
+4471,From The Shallows,2
+4472,GG Allin,2
+4473,Gabriel Fauré,2
+4474,Gaias Pendulum,2
+4475,Gardens & Villa,2
+4476,Gary Allan,2
+4477,Gary Jules,2
+4478,Gaudi,2
+4479,Gazebo,2
+4480,Gene Loves Jezebel,2
+4481,Geoffrey Oryema,2
+4482,George Baker Selection,2
+4483,Ghostland Observatory,2
+4484,Giant Drag,2
+4485,Gin Blossoms,2
+4486,Gioacchino Rossini,2
+4487,Girls Aloud,2
+4488,Girma Bèyènè,2
+4489,Giuseppe Verdi,2
+4490,Glass Animals,2
+4491,Global Deejays,2
+4492,Go West,2
+4493,GoGo Penguin,2
+4494,Grafton Primary,2
+4495,Graham Parker,2
+4496,Grand Funk Railroad,2
+4497,Graveyard,2
+4498,Gravity Kills,2
+4499,Greeley Estates,2
+4500,Grinderman,2
+4501,Griz,2
+4502,Grzegorz Turnau,2
+4503,Gypsy & The Cat,2
+4504,Haken,2
+4505,Half Moon Run,2
+4506,Hall & Oates,2
+4507,Hanne Hukkelberg,2
+4508,Hanzel und Gretyl,2
+4509,Hatcha & Benga,2
+4510,Hate Eternal,2
+4511,Haywyre,2
+4512,Head,2
+4513,Heart,2
+4514,Heartsrevolution,2
+4515,Heliogabale,2
+4516,Her Name Is Calla,2
+4517,Herbert Grönemeyer,2
+4518,Herman van Veen,2
+4519,Hexstatic,2
+4520,Hi-Fi,2
+4521,Hiromi,2
+4522,Hot Hot Heat,2
+4523,Hum,2
+4524,Human,2
+4525,Humble Pie,2
+4526,Hunter,2
+4527,Huun-Huur-Tu,2
+4528,I Love You But I've Chosen Darkness,2
+4529,I See Stars,2
+4530,I Set My Friends on Fire,2
+4531,INXS,2
+4532,Ibrahim Ferrer,2
+4533,Ice Nine Kills,2
+4534,If These Trees Could Talk,2
+4535,Il Divo,2
+4536,Imagination,2
+4537,Imany,2
+4538,In Mourning,2
+4539,Inkubus Sukkubus,2
+4540,Inspector,2
+4541,Interstate,2
+4542,Into The Moat,2
+4543,Irene Cara,2
+4544,Isaac Shepard,2
+4545,Isbells,2
+4546,Issues,2
+4547,Ivete Sangalo,2
+4548,JPEGMAFIA,2
+4549,Jakalope,2
+4550,Jakwob,2
+4551,Jamal,2
+4552,James Bay,2
+4553,James Yuill,2
+4554,Japan,2
+4555,Jars of Clay,2
+4556,Jason Isbell,2
+4557,Jaydee,2
+4558,Jeckyll & Hyde,2
+4559,Jel,2
+4560,Jennifer Haines,2
+4561,Jenny Hval,2
+4562,Jes,2
+4563,Jessica Grace,2
+4564,Jessie J,2
+4565,Jessy Lanza,2
+4566,Jets to Brazil,2
+4567,Jex Thoth,2
+4568,Jim Hall,2
+4569,Jim White,2
+4570,Jimmy Reed,2
+4571,Joan as Police Woman,2
+4572,Joe Jackson,2
+4573,Johnny Hollow,2
+4574,Johnny Mathis,2
+4575,Johnny Truant,2
+4576,Jon Brion,2
+4577,Jon McLaughlin,2
+4578,Jonas Blue,2
+4579,Jonas Brothers,2
+4580,Jonathan Wilson,2
+4581,Jonny Lang,2
+4582,Jorge Drexler,2
+4583,Joris Voorn,2
+4584,Juan Blas,2
+4585,Julian Casablancas + The Voidz,2
+4586,June Carter Cash,2
+4587,Junior Senior,2
+4588,Jurassic 5,2
+4589,Just Jack,2
+4590,Justin Vernon + Aaron Dessner,2
+4591,Jónsi,2
+4592,K.C. Accidental,2
+4593,KSU,2
+4594,Kabanos,2
+4595,Kalafina,2
+4596,Kaleo,2
+4597,Kaliber 44,2
+4598,Kaolin,2
+4599,Kardinal Offishall,2
+4600,Karen Matheson,2
+4601,Karen O & The Million Dollar Bashers,2
+4602,Karl Jenkins,2
+4603,Kaskade & Skrillex,2
+4604,Kate Boy,2
+4605,Kate Havnevik,2
+4606,Kate Walsh,2
+4607,Kathleen Edwards,2
+4608,Kauan,2
+4609,Kaya Project,2
+4610,Kaytranada,2
+4611,Keith Urban,2
+4612,Kelly Rowland,2
+4613,Kill Memory Crash,2
+4614,Kilo Kish,2
+4615,Kim Carnes,2
+4616,Kim Sozzi,2
+4617,Kim Wilde,2
+4618,Kindness,2
+4619,Kodaline,2
+4620,Koko Taylor,2
+4621,Kombajn Do Zbierania Kur Po Wioskach,2
+4622,Kormac,2
+4623,Koven.,2
+4624,Kraak & Smaak,2
+4625,Krach,2
+4626,Krypteria,2
+4627,L.Stadt,2
+4628,La Bouche,2
+4629,La Caution,2
+4630,Labyrinth,2
+4631,Laid Back,2
+4632,Late Night Alumni,2
+4633,Laura Marling,2
+4634,Laurent Wolf,2
+4635,Le Youth,2
+4636,Level 42,2
+4637,Lexy & K. Paul,2
+4638,Lifehouse,2
+4639,Linda Ronstadt,2
+4640,Lisa Hannigan,2
+4641,Lisa Shaw,2
+4642,Little Big Town,2
+4643,Little Boots,2
+4644,Little Feat,2
+4645,Loggins & Messina,2
+4646,Loisirs,2
+4647,London Philharmonic Orchestra,2
+4648,Los Del Rio,2
+4649,Lostprophets,2
+4650,Louis Prima,2
+4651,Louise Attaque,2
+4652,Love And Rockets,2
+4653,Luciano Pavarotti,2
+4654,Lucius,2
+4655,Lumsk,2
+4656,Lunatic Calm,2
+4657,Lune,2
+4658,Låpsley,2
+4659,M/A/R/R/S,2
+4660,MC L da Vinte,2
+4661,Mac Miller,2
+4662,Macabre,2
+4663,Madison Avenue,2
+4664,Mamonas Assassinas,2
+4665,Mandrill,2
+4666,Mani Sharma,2
+4667,Marc Anthony,2
+4668,Marek Grechuta,2
+4669,Mari Boine,2
+4670,Maria Mena,2
+4671,Markize,2
+4672,Marky Mark and The Funky Bunch,2
+4673,Marlene Dietrich,2
+4674,Marshmello,2
+4675,Martin Jensen,2
+4676,Mary Chapin Carpenter,2
+4677,Mary's Kids,2
+4678,Marya Roxx,2
+4679,Maskavo,2
+4680,Massive Attack vs. Mad Professor,2
+4681,Matchbook Romance,2
+4682,Mattafix,2
+4683,Me First and the Gimme Gimmes,2
+4684,Mein Mio,2
+4685,Mel Tormé,2
+4686,Mellow Grave,2
+4687,Melvins & Lustmord,2
+4688,Memphis May Fire,2
+4689,Merle Haggard,2
+4690,Merry Ellen Kirk,2
+4691,Metro Station,2
+4692,Michael Andrews,2
+4693,Michael Cassette,2
+4694,Michael Gira,2
+4695,Michael Sembello,2
+4696,Midnight Syndicate,2
+4697,Mighty Oaks,2
+4698,Mike & The Mechanics,2
+4699,Mike Posner,2
+4700,Mikey Dread,2
+4701,Milky Chance,2
+4702,Milli Vanilli,2
+4703,Milosh,2
+4704,Minor Threat,2
+4705,Miranda Sex Garden,2
+4706,Miss May I,2
+4707,Mongo Santamaria,2
+4708,Moon Ate the Dark,2
+4709,Moony,2
+4710,Morgan Delt,2
+4711,Mory Kanté,2
+4712,Mos Def,2
+4713,Moviola,2
+4714,Mr. Probz,2
+4715,Mustasch,2
+4716,Mux Mool,2
+4717,My Name Is Music,2
+4718,Myrath,2
+4719,Mélanie Laurent,2
+4720,N.O. Wordsmyths,2
+4721,NIKITA,2
+4722,Nachtmystium,2
+4723,"Nadia Ali, Starkillers & Alex Kenji",2
+4724,Nails,2
+4725,Naked Eyes,2
+4726,Nancy Ajram,2
+4727,Natalia Przybysz,2
+4728,Natalie Merchant,2
+4729,Nate Dogg,2
+4730,Natiruts,2
+4731,Nazareth,2
+4732,Necrophagist,2
+4733,Nedry,2
+4734,Nekta,2
+4735,Nemesea,2
+4736,Nena,2
+4737,Nest,2
+4738,Nickodemus,2
+4739,Nico Vega,2
+4740,Nine Days,2
+4741,NoMBe,2
+4742,Nordman,2
+4743,Northern Kings,2
+4744,Nosowska,2
+4745,Novos Baianos,2
+4746,Oh Land,2
+4747,Ohmna,2
+4748,Ohrbooten,2
+4749,Okera,2
+4750,Old 97's,2
+4751,Old Crow Medicine Show,2
+4752,Oleta Adams,2
+4753,Oliver Cheatham,2
+4754,Olivia Newton-John,2
+4755,Omar A. Rodriguez-Lopez,2
+4756,Omnitica,2
+4757,One Day as a Lion,2
+4758,One Way,2
+4759,Opus III,2
+4760,Orgy,2
+4761,Our Lady Peace,2
+4762,Owen,2
+4763,Oysterhead,2
+4764,P!nk,2
+4765,PRODUCE 48,2
+4766,Pallbearer,2
+4767,Pariah,2
+4768,Patrick Bruel,2
+4769,Patrick Doyle,2
+4770,Paul Weller,2
+4771,Peaches & Herb,2
+4772,Peaking Lights,2
+4773,Perfume Genius,2
+4774,Persiana Jones,2
+4775,Persistence in Mourning,2
+4776,Pete Yorn,2
+4777,Peter Schilling,2
+4778,Petra Marklund,2
+4779,Pezet,2
+4780,Pharmakon,2
+4781,Pharrell Williams,2
+4782,Phildel,2
+4783,Philip Bailey & Phil Collins,2
+4784,Philip George,2
+4785,Philipp Dittberner,2
+4786,Phillip Phillips,2
+4787,Pissed Jeans,2
+4788,Planet Funk,2
+4789,Plumtree,2
+4790,Porno for Pyros,2
+4791,Portico Quartet,2
+4792,Prawn,2
+4793,Prefab Sprout,2
+4794,Prem Joshua,2
+4795,Psycroptic,2
+4796,Q and Not U,2
+4797,Quatermass,2
+4798,Rachael Yamagata,2
+4799,Railroad Earth,2
+4800,Raimundos,2
+4801,Raymond Scott,2
+4802,Real McCoy,2
+4803,Red Elvises,2
+4804,Reggie and the Full Effect,2
+4805,Retro Stefson,2
+4806,Revolverheld,2
+4807,Rezz,2
+4808,Richard Marx,2
+4809,Richard O'Brien,2
+4810,Ricky Nelson,2
+4811,Robert Palmer,2
+4812,Robert Plant,2
+4813,Roberto Cacciapaglia,2
+4814,Robin Schulz,2
+4815,Rockwell,2
+4816,Roksonix,2
+4817,Rooney,2
+4818,Rory Gallagher,2
+4819,Royal Blood,2
+4820,Royal Republic,2
+4821,Run the Jewels,2
+4822,Ryan Farish,2
+4823,Salem,2
+4824,Saliva,2
+4825,Sam & Dave,2
+4826,Sam Gellaitry,2
+4827,Samantha James,2
+4828,Sampha,2
+4829,Sandra,2
+4830,Saosin,2
+4831,Saturnus,2
+4832,Say Lou Lou,2
+4833,Scars on Broadway,2
+4834,Scary Kids Scaring Kids,2
+4835,Sebastian Bach,2
+4836,Sebastian Ingrosso,2
+4837,See You Next Tuesday,2
+4838,Seelenkrank,2
+4839,Seinabo Sey,2
+4840,Selena Gomez,2
+4841,Self Against City,2
+4842,Serial Killaz,2
+4843,Set Your Goals,2
+4844,Seu Jorge,2
+4845,Seven Mary Three,2
+4846,Sex Pistols,2
+4847,Shaban & Käptn Peng,2
+4848,Sharaab,2
+4849,Sharelle,2
+4850,Sharon Jones and the Dap-Kings,2
+4851,Shiva in Exile,2
+4852,Shuggie Otis,2
+4853,Sido,2
+4854,Silbermond,2
+4855,Simple Plan,2
+4856,Sina Vodjani,2
+4857,Singapore Sling,2
+4858,Sinéad O'Connor,2
+4859,Sioum,2
+4860,Siouxsie,2
+4861,Skeletal Family,2
+4862,Skeletonwitch,2
+4863,Skeptiks,2
+4864,Skiltron,2
+4865,Skip James,2
+4866,Skyclad,2
+4867,Slash,2
+4868,Slave,2
+4869,Slavic Soul Party!,2
+4870,Sleep Party People,2
+4871,Sleepy Sun,2
+4872,Slow Magic,2
+4873,Snail Mail,2
+4874,Snakadaktal,2
+4875,Snatam Kaur,2
+4876,Snowing,2
+4877,Soen,2
+4878,Soft Kill,2
+4879,Solange,2
+4880,Solid Space,2
+4881,Soul for Real,2
+4882,Spetsnaz,2
+4883,Spin Doctors,2
+4884,Spock's Beard,2
+4885,Stachursky,2
+4886,Stardust,2
+4887,Starkey,2
+4888,State of Sound,2
+4889,Steam,2
+4890,Stefan Hrusca,2
+4891,Stendeck,2
+4892,Stephen Swartz,2
+4893,Steve Harley & Cockney Rebel,2
+4894,Steve Winwood,2
+4895,Stillife,2
+4896,Storm Corrosion,2
+4897,Strange Talk,2
+4898,Stray Cats,2
+4899,Strike,2
+4900,Styles of Beyond,2
+4901,Suede,2
+4902,Sugababes,2
+4903,Sugar Ray,2
+4904,Superette,2
+4905,Superfly,2
+4906,Superjoint Ritual,2
+4907,Swedish House Mafia vs. Knife Party,2
+4908,Sweet,2
+4909,Swervedriver,2
+4910,Switch,2
+4911,Sylvain Chauveau,2
+4912,Säkert!,2
+4913,TSA,2
+4914,Taio Cruz,2
+4915,Tapes 'n Tapes,2
+4916,Tarkan,2
+4917,Tastexperience,2
+4918,Technical Itch,2
+4919,Teddybears,2
+4920,Teengirl Fantasy,2
+4921,Telekinesis,2
+4922,Tenniscoats,2
+4923,Teodasia,2
+4924,Tesla,2
+4925,Texas,2
+4926,Thalía,2
+4927,The Acorn,2
+4928,The All Seeing I,2
+4929,The Analogs,2
+4930,The Angels of Light,2
+4931,The Asteroids Galaxy Tour,2
+4932,The Avener,2
+4933,The Bar-Kays,2
+4934,The Beat,2
+4935,The Beautiful Girls,2
+4936,The Beautiful South,2
+4937,The Beauty of Gemina,2
+4938,The Bilinda Butchers,2
+4939,The Birthday Party,2
+4940,The Black Heart Procession,2
+4941,The Blow Monkeys,2
+4942,The Breakpoint Method,2
+4943,The Brian Setzer Orchestra,2
+4944,The Chieftains,2
+4945,The Communards,2
+4946,The Cramps,2
+4947,The Cribs,2
+4948,The Danse Society,2
+4949,The Darkness,2
+4950,The Dave Brubeck Quartet,2
+4951,The Dead Texan,2
+4952,The Del-Vikings,2
+4953,The Disco Boys,2
+4954,The Districts,2
+4955,The Dumplings,2
+4956,The Durutti Column,2
+4957,The Dø,2
+4958,The Fratellis,2
+4959,The Fray,2
+4960,The Frozen Autumn,2
+4961,The Funky Lowlives,2
+4962,The Ghost Inside,2
+4963,The Go-Go's,2
+4964,"The Good, the Bad & the Queen",2
+4965,The Handsome Family,2
+4966,The House of Love,2
+4967,The Human Abstract,2
+4968,The Jayhawks,2
+4969,The Joy Formidable,2
+4970,The Knack,2
+4971,The Lab Rats,2
+4972,The Lighthouse and the Whaler,2
+4973,The Little Willies,2
+4974,The Lonely Island,2
+4975,The Marshall Tucker Band,2
+4976,The Matches,2
+4977,The Melodians,2
+4978,The Middle East,2
+4979,The Monotones,2
+4980,The Notorious B.I.G.,2
+4981,The Octopus Project,2
+4982,The Other People Place,2
+4983,The Perishers,2
+4984,The Peter Nice Trio,2
+4985,The Pierces,2
+4986,The Pointer Sisters,2
+4987,The Polyphonic Spree,2
+4988,The Preatures,2
+4989,The Pretty Things,2
+4990,The Protagonist,2
+4991,The Real Tuesday Weld,2
+4992,The Receiving End of Sirens,2
+4993,The Rentals,2
+4994,The Roots,2
+4995,The Rosebuds,2
+4996,The Ruby Suns,2
+4997,The Shadows,2
+4998,The Sight Below,2
+4999,The Soggy Bottom Boys,2
+5000,The Spencer Davis Group,2
+5001,The Staves,2
+5002,The Streets,2
+5003,The Stylistics,2
+5004,The Urge,2
+5005,The Vaccines,2
+5006,The Von Bondies,2
+5007,Theatres Des Vampires,2
+5008,This Providence,2
+5009,Thompson Twins,2
+5010,Those Dancing Days,2
+5011,Throwing Snow,2
+5012,Tiger Lou,2
+5013,Tiger Please,2
+5014,Tim Armstrong,2
+5015,Timber Timbre,2
+5016,Tina Turner,2
+5017,Titãs,2
+5018,Tiësto feat. Nelly Furtado,2
+5019,Tom Browne,2
+5020,Tom Jones,2
+5021,Tom Odell,2
+5022,Tomas Ledin,2
+5023,Tone-Lōc,2
+5024,Tony Igy,2
+5025,Topaz Rags,2
+5026,Topmodelz,2
+5027,Touch and Go,2
+5028,Toumani Diabaté,2
+5029,Tracy Chapman,2
+5030,Trailer Trash Tracys,2
+5031,Transatlantic,2
+5032,Travis,2
+5033,Tribal Seeds,2
+5034,Triggerfinger,2
+5035,Trio,2
+5036,Trisha Yearwood,2
+5037,Triumvirat,2
+5038,Tropic of Cancer,2
+5039,True Widow,2
+5040,Tune Up! vs. Italobrothers,2
+5041,Turbonegro,2
+5042,Tuxedo,2
+5043,Tweet,2
+5044,Two Fingers,2
+5045,Tyler Bates,2
+5046,Téléphone,2
+5047,UFO,2
+5048,UKO,2
+5049,Udo Lindenberg,2
+5050,Uncle Tupelo,2
+5051,Unexpect,2
+5052,United Nations,2
+5053,Unquote,2
+5054,Uppermost,2
+5055,Us3,2
+5056,VHS or Beta,2
+5057,Vaavi,2
+5058,Van Canto,2
+5059,Vanessa da Mata,2
+5060,Vanessa-Mae,2
+5061,Variety Lab,2
+5062,Vas Deferens Organization,2
+5063,Vast,2
+5064,Velvet Revolver,2
+5065,Veronica Maggio,2
+5066,Vespers Descent,2
+5067,Vicentico,2
+5068,WRLD,2
+5069,WTF!,2
+5070,WU LYF,2
+5071,Wamdue Project,2
+5072,Wanessa,2
+5073,Was (Not Was),2
+5074,Wavves,2
+5075,Waylon Jennings,2
+5076,We Have Band,2
+5077,Werle & Stankowski,2
+5078,Wess Meets West,2
+5079,While She Sleeps,2
+5080,Whisteria Cottage,2
+5081,White Denim,2
+5082,White Lion,2
+5083,White Noise,2
+5084,Who Dies In Siberian Slush,2
+5085,Wibutee,2
+5086,Wire,2
+5087,Witchfinder General,2
+5088,Womack & Womack,2
+5089,Wooden Shjips,2
+5090,Woods,2
+5091,Xavier Cugat,2
+5092,Xela,2
+5093,Xero,2
+5094,Yahel,2
+5095,Yellow Claw,2
+5096,You Say Party! We Say Die!,2
+5097,Young M.C.,2
+5098,Zach Gill,2
+5099,Zaz,2
+5100,Ziggy Marley,2
+5101,Zoé,2
+5102,cEVIN Key,2
+5103,dEUS,2
+5104,daoko,2
+5105,fun.,2
+5106,sToa,2
+5107,stellastarr*,2
+5108,xxxy,2
+5109,Ассаи,2
+5110,Валерий Меладзе,2
+5111,Виа Гра,2
+5112,Високосный год,2
+5113,Звери,2
+5114,Игорь Тальков,2
+5115,Катя Чехова,2
+5116,Константин Никольский,2
+5117,Кровосток,2
+5118,Михаил Шуфутинский,2
+5119,Ноггано,2
+5120,Обе Две,2
+5121,Слот,2
+5122,Чайф,2
+5123,カヒミ・カリィ,2
+5124,ストレイテナー,2
+5125,布袋寅泰,2
+5126,梅林茂,2
+5127,鬼束ちひろ,2
+5128,"10,000 Maniacs",1
+5129,12 Stones,1
+5130,13th Floor Elevators,1
+5131,2Pac,1
+5132,2raumwohnung,1
+5133,4 Non Blondes,1
+5134,40 Below Summer,1
+5135,5 Seconds of Summer,1
+5136,50 Cent,1
+5137,7 Year Bitch,1
+5138,999,1
+5139,:Of the Wand & the Moon:,1
+5140,A,1
+5141,A Change of Pace,1
+5142,A Forest of Stars,1
+5143,A Hawk and a Hacksaw,1
+5144,A Plea for Purging,1
+5145,A Static Lullaby,1
+5146,A Whisper in the Noise,1
+5147,A.C. Newman,1
+5148,A1,1
+5149,Aaron Ackerson,1
+5150,Aaron Carter,1
+5151,Abandon All Ships,1
+5152,Abel Korzeniowski,1
+5153,Abigail Washburn,1
+5154,Above & Beyond pres. Tranquility Base,1
+5155,Acceptance,1
+5156,Ace Frehley,1
+5157,Across Five Aprils,1
+5158,Acrostichon,1
+5159,Adam Nickey,1
+5160,Adickdid,1
+5161,Adna,1
+5162,Adrian Von Ziegler,1
+5163,Aereogramme,1
+5164,Afrojack feat. Eva Simons,1
+5165,After the Fire,1
+5166,Against All Authority,1
+5167,Agathodaimon,1
+5168,Agnelli & Nelson,1
+5169,Agnes,1
+5170,Airiel,1
+5171,Ajattara,1
+5172,Akira Kiteshi,1
+5173,Akon,1
+5174,Al Barry & The Cimarons,1
+5175,Alabama 3,1
+5176,Alain Bashung,1
+5177,Alamo Race Track,1
+5178,Alan Walker,1
+5179,Albert Ayler,1
+5180,"Albert Hammond, Jr.",1
+5181,Alceu Valença,1
+5182,Alejandro Sanz,1
+5183,Alex Cornell,1
+5184,Alexander Scriabin,1
+5185,Alexandra Stan,1
+5186,Alice Merton,1
+5187,Alif Tree,1
+5188,All Found Out,1
+5189,All My Faith Lost ...,1
+5190,Alma Cogan,1
+5191,Aloe Blacc,1
+5192,Alpha,1
+5193,Alphabeat,1
+5194,Altan,1
+5195,Alton Ellis,1
+5196,Alvvays,1
+5197,Amanda Palmer,1
+5198,Amatorski,1
+5199,Ambeon,1
+5200,Amber Pacific,1
+5201,Amber Run,1
+5202,Ambrosia,1
+5203,American Hi-Fi,1
+5204,Amina Alaoui,1
+5205,Amy Millan,1
+5206,Anarbor,1
+5207,Andrea Bocelli,1
+5208,Andrew Belle,1
+5209,Andru Donalds,1
+5210,Andrés Calamaro,1
+5211,Andy Williams,1
+5212,Anekdoten,1
+5213,Angelzoom,1
+5214,Angtoria,1
+5215,Angélique Kidjo,1
+5216,Anika,1
+5217,Anja Garbarek,1
+5218,Anna Naklab,1
+5219,Annette Peacock,1
+5220,Anni Piper,1
+5221,Annihilator,1
+5222,Anorexia Nervosa,1
+5223,Anouk,1
+5224,Anthony Hamilton,1
+5225,Anton Bruckner,1
+5226,Antonio Vivaldi,1
+5227,Anya Marina,1
+5228,Apocalypse Orchestra,1
+5229,Arcadia,1
+5230,Archie Bell and The Drells,1
+5231,Archie Bronson Outfit,1
+5232,Arena,1
+5233,Argent,1
+5234,Arion,1
+5235,Armandinho,1
+5236,Armored Saint,1
+5237,Art Garfunkel,1
+5238,Art Tatum,1
+5239,Ash,1
+5240,Ashley Tisdale,1
+5241,Aswad,1
+5242,Atlas Plug,1
+5243,Au5,1
+5244,Audio Lotion,1
+5245,Augustana,1
+5246,Augustus Pablo,1
+5247,Aural Planet,1
+5248,Autumn,1
+5249,Aythis,1
+5250,Ayọ,1
+5251,Azure Ray,1
+5252,B.o.B,1
+5253,BB Brunes,1
+5254,BUCK-TICK,1
+5255,Babyface,1
+5256,Bachman-Turner Overdrive,1
+5257,Backyard Babies,1
+5258,Balance and Composure,1
+5259,Ball Park Music,1
+5260,Bananarama,1
+5261,Baracuda,1
+5262,Bardo State,1
+5263,Barefoot Truth,1
+5264,Barem,1
+5265,Barrett Strong,1
+5266,Barrington Levy,1
+5267,Barry Louis Polisar,1
+5268,Barry McGuire,1
+5269,Battle of Mice,1
+5270,Be Your Own Pet,1
+5271,Beady Eye,1
+5272,Beast in Black,1
+5273,Beat Happening,1
+5274,Beatfreakz,1
+5275,Bedřich Smetana,1
+5276,Before Their Eyes,1
+5277,Belanova,1
+5278,Bell Biv DeVoe,1
+5279,Belleruche,1
+5280,Ben Harper & The Innocent Criminals,1
+5281,Ben Lee,1
+5282,Ben Westbeech,1
+5283,Benjamin Francis Leftwich,1
+5284,Benny Benassi Presents The Biz,1
+5285,Benny Goodman,1
+5286,Berlin,1
+5287,Bernard Fanning,1
+5288,Bernie Barlow,1
+5289,Best Coast,1
+5290,Beth Gibbons & Rustin Man,1
+5291,Bethlehem,1
+5292,Betty Everett,1
+5293,Beulah,1
+5294,Big Data,1
+5295,Big Joe Turner,1
+5296,Big Mama Thornton,1
+5297,Big Muff,1
+5298,Bikini Kill,1
+5299,Bill Evans Trio,1
+5300,Billie the Vision & the Dancers,1
+5301,Billy Currington,1
+5302,Billy Ocean,1
+5303,Bing Crosby,1
+5304,Biting Elbows,1
+5305,Black Box Recorder,1
+5306,Black Lips,1
+5307,Black Messiah,1
+5308,Black Star,1
+5309,Black Stone Cherry,1
+5310,Black Tongue,1
+5311,Blackbird Blackbird,1
+5312,Blank Banshee,1
+5313,Blessid Union Of Souls,1
+5314,Blinded Colony,1
+5315,Bloodbound,1
+5316,Bloodsimple,1
+5317,Blouse,1
+5318,Blue Cheer,1
+5319,Blue Hawaii,1
+5320,Blue Stone,1
+5321,Blues Image,1
+5322,Blues Pills,1
+5323,Blues Traveler,1
+5324,Bløf,1
+5325,Bob Seger,1
+5326,Bobby Fuller Four,1
+5327,Bobby Hill,1
+5328,Bobby Vee,1
+5329,BodyRockers,1
+5330,Bodyrox feat. Luciana,1
+5331,Bon Jovi,1
+5332,Bongzilla,1
+5333,Bonnie 'Prince' Billy,1
+5334,Bonnie Tyler,1
+5335,Booij,1
+5336,Bootsy Collins,1
+5337,Booty Luv,1
+5338,Born Ruffians,1
+5339,Bossa Nostra,1
+5340,Bow Wow Wow,1
+5341,Bowery Electric,1
+5342,Bowling for Soup,1
+5343,BoySetsFire,1
+5344,Boys Like Girls,1
+5345,Boys Night Out,1
+5346,Bracia Figo Fagot,1
+5347,Brad Paisley,1
+5348,Brandon Flowers,1
+5349,Bread,1
+5350,Breathe,1
+5351,Brett Bixby,1
+5352,Brian LeBarton,1
+5353,Broken Back,1
+5354,Brooklyn Bounce,1
+5355,Bruno Coulais,1
+5356,Buena Vista Social Club,1
+5357,Buried in Verona,1
+5358,Burning Skies,1
+5359,Burning Witch,1
+5360,Burt Bacharach,1
+5361,Busy P,1
+5362,Buzzcocks,1
+5363,Bénabar,1
+5364,Böhse Onkelz,1
+5365,CALI,1
+5366,CFCF,1
+5367,CUBISMO GRAFICO,1
+5368,Califone,1
+5369,Camila Cabello,1
+5370,Camille,1
+5371,Camille Jones,1
+5372,Cancer Bats,1
+5373,Candy Dulfer,1
+5374,Capital Cities,1
+5375,Captain Jack,1
+5376,Caravan,1
+5377,Carl Maria von Weber,1
+5378,Carl Orff,1
+5379,Caroline Polachek,1
+5380,Cartoons,1
+5381,Cash Cash,1
+5382,Casiotone for the Painfully Alone,1
+5383,Cassandra Wilson,1
+5384,Cat's Eyes,1
+5385,Catamenia,1
+5386,Catastrophic,1
+5387,Cazuza,1
+5388,CeeLo Green,1
+5389,Celina González,1
+5390,Chad Kroeger,1
+5391,Chad Lawson,1
+5392,Chapeau Claque,1
+5393,Charles & Eddie,1
+5394,Charles Aznavour,1
+5395,Charles Bolt,1
+5396,Charles Bradley,1
+5397,Charlie Feathers,1
+5398,Charlie Rich,1
+5399,Charon,1
+5400,Cherish The Ladies,1
+5401,Cherry Glazerr,1
+5402,Cherry Poppin' Daddies,1
+5403,Chet Faker,1
+5404,Chicane feat. Tom Jones,1
+5405,Chicks On Speed,1
+5406,Chorus of Tribes,1
+5407,Chris Joss,1
+5408,Chris Montez,1
+5409,Chris Norman,1
+5410,Chris Thomas King,1
+5411,Chris Young,1
+5412,Chris de Burgh,1
+5413,Christian Bruhn,1
+5414,Christian Walz,1
+5415,Christina Perri,1
+5416,Christophe Beck,1
+5417,Chrome Sparks,1
+5418,Chuck Ragan & Nagel,1
+5419,Chuck Wicks,1
+5420,Chumbawamba,1
+5421,Circulatory System,1
+5422,Cire,1
+5423,Citizen Fish,1
+5424,Civil Twilight,1
+5425,Clairo,1
+5426,Clams Casino,1
+5427,Clannad & Bono,1
+5428,Clarence Carter,1
+5429,ClariS,1
+5430,Class Actress,1
+5431,Claude-Michel Schönberg,1
+5432,Claudia Schmidt,1
+5433,Clean Bandit,1
+5434,Cliff Richard,1
+5435,Cloud Cult,1
+5436,Club 8,1
+5437,Coach Said Not to,1
+5438,Cold,1
+5439,Cole Swindell,1
+5440,Colour Haze,1
+5441,Comeback Kid,1
+5442,Common,1
+5443,Compay Segundo,1
+5444,Confide,1
+5445,Coolio,1
+5446,Cornelis Vreeswijk,1
+5447,Coronatus,1
+5448,Cortex,1
+5449,Cough,1
+5450,Country Joe & The Fish,1
+5451,Cowboy Junkies,1
+5452,Crim3s,1
+5453,Cristian Castro,1
+5454,Crocodiles,1
+5455,Cultura Profética,1
+5456,Cut La Roc,1
+5457,Czerwone Gitary,1
+5458,Cássia Eller,1
+5459,Cécile Corbel,1
+5460,D*Note,1
+5461,DJ Kentaro,1
+5462,DJ Khaled,1
+5463,DNR,1
+5464,Daddy Yankee,1
+5465,Daler Mehndi,1
+5466,Damian Marley,1
+5467,Damien Jurado,1
+5468,Dan Black,1
+5469,Dan Hartman,1
+5470,Danderliers,1
+5471,Daniel Johnston,1
+5472,Daniel Melero,1
+5473,Daniela Mercury,1
+5474,Dannii Minogue,1
+5475,Darcie Miner,1
+5476,Dario G,1
+5477,Dark New Day,1
+5478,Dark Sky,1
+5479,Darkseed,1
+5480,Dash Berlin,1
+5481,Dave Barnes,1
+5482,David August,1
+5483,David Cook,1
+5484,David McCallum,1
+5485,David Nail,1
+5486,David Ruffin,1
+5487,David Torn,1
+5488,Dawid Podsiadło,1
+5489,Daylight Dies,1
+5490,Dead By Sunrise,1
+5491,Dead Confederate,1
+5492,Dead Poetic,1
+5493,Dead Silence Hides My Cries,1
+5494,Dead To Fall,1
+5495,Dead or Alive,1
+5496,Deadstar Assembly,1
+5497,Deaf Center,1
+5498,Deastro,1
+5499,Death By Stereo,1
+5500,Declan Mckenna,1
+5501,Deepak Ram,1
+5502,Deez Nuts,1
+5503,Delphic,1
+5504,Delroy Wilson,1
+5505,Delta Goodrem,1
+5506,Deluxe,1
+5507,Denez Prigent,1
+5508,Deniece Williams,1
+5509,Derrick Morgan,1
+5510,Deru,1
+5511,Desireless,1
+5512,Desmond Dekker & The Aces,1
+5513,Destroy Rebuild Until God Shows,1
+5514,Devin the Dude,1
+5515,Dexys Midnight Runners,1
+5516,Diamond Rio,1
+5517,Die Verbannten Kinder Evas,1
+5518,Dierks Bentley,1
+5519,Dimension,1
+5520,Dirty Elegance,1
+5521,Dirty Three,1
+5522,Disciple,1
+5523,Disco Ensemble,1
+5524,Discordance Axis,1
+5525,Discount,1
+5526,Disembowelment,1
+5527,Disrupt,1
+5528,District 97,1
+5529,Divinyls,1
+5530,Dizzee Rascal,1
+5531,Dodgy,1
+5532,Dog Fashion Disco,1
+5533,Doja Cat,1
+5534,Don Davis,1
+5535,Don't Wait Animate,1
+5536,Donkeyboy,1
+5537,Dover,1
+5538,Down By Law,1
+5539,Dr. Octagon,1
+5540,Dreadzone,1
+5541,Dub Pistols,1
+5542,Dub Trio,1
+5543,Ducktails,1
+5544,Duffy,1
+5545,Dum Dum Girls,1
+5546,Duncan Dhu,1
+5547,Dusty Springfield,1
+5548,Dystopia,1
+5549,EMA,1
+5550,EVE 6,1
+5551,Eagulls,1
+5552,Earlimart,1
+5553,Eastmountainsouth,1
+5554,Eazy-E,1
+5555,Echt,1
+5556,Eddie Hazel,1
+5557,Eddie Rabbitt,1
+5558,Eddy Grant,1
+5559,Edvin Marton,1
+5560,Edwin Birdsong,1
+5561,Edwin McCain,1
+5562,Eek-a-Mouse,1
+5563,El Gran Silencio,1
+5564,Elane,1
+5565,Elastica,1
+5566,Electric Valentine,1
+5567,Elephant Man,1
+5568,Eli Young Band,1
+5569,Elle King,1
+5570,Elvis Costello & The Attractions,1
+5571,Ely Guerra,1
+5572,Emily Browning,1
+5573,Emily Loizeau,1
+5574,Emma Shapplin,1
+5575,Emma Stevens,1
+5576,Emmylou Harris,1
+5577,Enemy,1
+5578,Engelbert Humperdinck,1
+5579,Engineers,1
+5580,Enigma Dubz,1
+5581,Entwine,1
+5582,Envy on the Coast,1
+5583,Eric B. & Rakim,1
+5584,Eric Carmen,1
+5585,Erick E,1
+5586,Erik Satie,1
+5587,Erik Truffaz,1
+5588,Eros Ramazzotti,1
+5589,Eskimo Joe,1
+5590,Esperanza Spalding,1
+5591,Europe,1
+5592,Eva Simons,1
+5593,Everclear,1
+5594,Every Avenue,1
+5595,Extrabreit,1
+5596,F.R. David,1
+5597,FAUVE,1
+5598,FM Belfast,1
+5599,Fabrizio De André,1
+5600,Faderhead,1
+5601,Fairground Attraction,1
+5602,Fairport Convention,1
+5603,Faith Hill,1
+5604,Faith and the Muse,1
+5605,Fakear,1
+5606,Falling in Reverse,1
+5607,Family Force 5,1
+5608,Fantastic Mr Fox,1
+5609,Far Too Loud,1
+5610,Farin Urlaub,1
+5611,Fastball,1
+5612,Father John Misty,1
+5613,Fazerdaze,1
+5614,Fear of Men,1
+5615,Feargal Sharkey,1
+5616,Federico Aubele,1
+5617,Fejd,1
+5618,Fellsilent,1
+5619,Fenne Lily,1
+5620,Feuerschwanz,1
+5621,Fiddler's Green,1
+5622,Fidlar,1
+5623,Fightstar,1
+5624,Finch,1
+5625,Finghin Collins,1
+5626,Finsterforst,1
+5627,Fireball Ministry,1
+5628,Firefall,1
+5629,Fireflight,1
+5630,Firehouse,1
+5631,Fish,1
+5632,Fismoll,1
+5633,Fit For An Autopsy,1
+5634,Florent Pagny,1
+5635,Florian Ostertag,1
+5636,Flow,1
+5637,Flower Travellin' Band,1
+5638,Flowing Tears,1
+5639,Folk Uke,1
+5640,Fontella Bass,1
+5641,Fools For Rowan,1
+5642,Forever the Sickest Kids,1
+5643,Fotos,1
+5644,Foxtails Brigade,1
+5645,Francis Cabrel,1
+5646,Francisco Tárrega,1
+5647,Franco Battiato,1
+5648,Franek Kimono,1
+5649,Frank Black,1
+5650,Frank Popp Ensemble,1
+5651,Frankie J,1
+5652,Fred Neil,1
+5653,Fred V & Grafix,1
+5654,Freddie Hubbard,1
+5655,Freddie McGregor,1
+5656,Freddie Mercury,1
+5657,Free Kitten,1
+5658,Freeform Five,1
+5659,Friska Viljor,1
+5660,From a Second Story Window,1
+5661,Frou Frou,1
+5662,Frozen Silence,1
+5663,Fruit Bats,1
+5664,Fréhel,1
+5665,Fu Manchu,1
+5666,Fugees,1
+5667,Full Blown Chaos,1
+5668,Funki Porcini,1
+5669,Future World Music,1
+5670,GBH,1
+5671,Gabrielle,1
+5672,Gabrielle Aplin,1
+5673,Gang Starr,1
+5674,Garou,1
+5675,Gary Moore,1
+5676,Gavin James,1
+5677,Gazelle Twin,1
+5678,General Elektriks,1
+5679,Genki Rockets,1
+5680,Gentleman,1
+5681,George Ezra,1
+5682,George Jones,1
+5683,George Thorogood & The Destroyers,1
+5684,Gerard Way,1
+5685,Gerry & The Pacemakers,1
+5686,Gheorghe Zamfir,1
+5687,Ghinzu,1
+5688,GhosteMane,1
+5689,Ghostface Killah,1
+5690,Gil Scott-Heron,1
+5691,Gilberto Gil,1
+5692,Ginuwine,1
+5693,Giovanni Allevi,1
+5694,Girls Under Glass,1
+5695,Girls in Hawaii,1
+5696,Gisbert zu Knyphausen,1
+5697,Giuseppe Torelli,1
+5698,Givers,1
+5699,Gladys Knight,1
+5700,Glenn Branca,1
+5701,Glenn Frey,1
+5702,Glenn Morrison,1
+5703,Glittertind,1
+5704,Globus,1
+5705,Gloria Gaynor,1
+5706,Gloria Groove,1
+5707,Gnarls Barkley,1
+5708,Goat,1
+5709,Gondwana,1
+5710,Gonjasufi,1
+5711,Gonzales,1
+5712,Good Old War,1
+5713,Goose,1
+5714,Gorilla Biscuits,1
+5715,Gorky Park,1
+5716,Gossip,1
+5717,Goya,1
+5718,Gravenhurst,1
+5719,Great White,1
+5720,Greg Haines,1
+5721,Guided by Voices,1
+5722,Guillemots,1
+5723,Guru Josh,1
+5724,Guru Josh Project,1
+5725,Gustavo Santaolalla,1
+5726,Guster,1
+5727,Guts,1
+5728,Guy Mitchell,1
+5729,Guy Sweens,1
+5730,Gyptian,1
+5731,H2O,1
+5732,HTRK,1
+5733,Halsey,1
+5734,Hank Levy,1
+5735,Hannah Fury,1
+5736,Hard-Fi,1
+5737,Hardcore Superstar,1
+5738,Harmonia,1
+5739,Harpo,1
+5740,Harry Belafonte,1
+5741,"Harry Connick, Jr.",1
+5742,Harry Styles,1
+5743,Harvey Danger,1
+5744,Hatchie,1
+5745,"Have Gun, Will Travel",1
+5746,Hawk Nelson,1
+5747,Hawthorne Heights,1
+5748,Hayley Kiyoko,1
+5749,Hazel English,1
+5750,Hazmat Modine,1
+5751,Heather Findlay,1
+5752,Heatmiser,1
+5753,Heaven 17,1
+5754,Heavens,1
+5755,Helalyn Flowers,1
+5756,Hellogoodbye,1
+5757,Hemina,1
+5758,Henry Purcell,1
+5759,Hepcat,1
+5760,Her Space Holiday,1
+5761,Herbie Goins & The Nightimers,1
+5762,Here We Go Magic,1
+5763,Herman Düne,1
+5764,Hester Prynne,1
+5765,High School Musical,1
+5766,Hildur Guðnadóttir,1
+5767,Hilight Tribe,1
+5768,Hindi Zahra,1
+5769,His Statue Falls,1
+5770,Hockey,1
+5771,Holly Brook,1
+5772,Holly Herndon,1
+5773,Hollywood Undead,1
+5774,Hood,1
+5775,Hopes Die Last,1
+5776,Horace Andy,1
+5777,Hot 8 Brass Band,1
+5778,Hot Chelle Rae,1
+5779,Hot Chocolate,1
+5780,Hugo Maldoro,1
+5781,Hund am Strand,1
+5782,Hunter Hayes,1
+5783,Hurt,1
+5784,Hype Williams,1
+5785,Hyper Crush,1
+5786,HÆLOS,1
+5787,I Am Ghost,1
+5788,I Hate Myself,1
+5789,I Would Set Myself on Fire for You,1
+5790,IC3PEAK,1
+5791,IZ*ONE,1
+5792,Ice Cube,1
+5793,Ideal,1
+5794,Ideя Fix,1
+5795,Idiot Pilot,1
+5796,Ike & Tina Turner,1
+5797,Il Tempio delle Clessidre,1
+5798,Imelda May,1
+5799,Immanu El,1
+5800,Imperia,1
+5801,Inc.,1
+5802,Incognito,1
+5803,Infectious Grooves,1
+5804,Information Society,1
+5805,Ingested,1
+5806,Ingrimm,1
+5807,Intergalactic Lovers,1
+5808,Iowa,1
+5809,Iron Savior,1
+5810,Ismaël Lô,1
+5811,Ivy,1
+5812,J Balvin,1
+5813,J. Tillman,1
+5814,Jackie Brenston and His Delta Cats,1
+5815,Jaguar Love,1
+5816,Jagwar Ma,1
+5817,Jain,1
+5818,Jake Owen,1
+5819,Jakob,1
+5820,Jamaica,1
+5821,Jan A.P. Kaczmarek,1
+5822,Jarvis Cocker,1
+5823,Jason Aldean,1
+5824,Jason Walker,1
+5825,Jasper Forks,1
+5826,Jax Jones,1
+5827,Jay & The Americans,1
+5828,Jaya the Cat,1
+5829,Jaymay,1
+5830,Jazzamor,1
+5831,Jeff Loomis,1
+5832,Jefre Cantu-Ledesma,1
+5833,Jehro,1
+5834,Jelly & Fish,1
+5835,Jen & Abby,1
+5836,Jerome Isma-Ae,1
+5837,JerryC,1
+5838,Jessica Curry,1
+5839,Jessica Pratt,1
+5840,Jessica Simpson,1
+5841,Jessie Ware,1
+5842,Jesus Culture,1
+5843,Jill Scott,1
+5844,Jim Croce,1
+5845,Jim James,1
+5846,Jimmy Page,1
+5847,Jin Hashimoto,1
+5848,Jo Swan,1
+5849,Joaquín Sabina,1
+5850,Jochen Miller,1
+5851,Jodeci,1
+5852,Joe Dassin,1
+5853,Joe Diffie,1
+5854,Joe Goddard,1
+5855,Joe Purdy,1
+5856,Joey Beltram,1
+5857,Jogger,1
+5858,Johann Pachelbel,1
+5859,John Adams,1
+5860,John Holt,1
+5861,John Lee Hooker,1
+5862,John Legend,1
+5863,John Lennon,1
+5864,John Parr,1
+5865,John Prine,1
+5866,John Tejada,1
+5867,Johnny Bristol,1
+5868,Johnny Cash & Willie Nelson,1
+5869,Johnny Clarke,1
+5870,Johnny Flynn,1
+5871,Johnny Nash,1
+5872,Johnny Osbourne,1
+5873,Jon Lajoie,1
+5874,Jona Lewie,1
+5875,Jonathan Boulet,1
+5876,Jonathan Richman,1
+5877,Jorge Ben,1
+5878,Josh Turner,1
+5879,José Feliciano,1
+5880,Joy Wants Eternity,1
+5881,Joywave,1
+5882,Juanes,1
+5883,Juice Newton,1
+5884,Juli,1
+5885,Julia Holter,1
+5886,Julia Kent,1
+5887,Julia Marcell,1
+5888,Julian Lennon,1
+5889,Julie Andrews,1
+5890,Julie London,1
+5891,Julien Baker,1
+5892,Julien Neto,1
+5893,July Skies,1
+5894,Junior Kelly,1
+5895,Justyna Steczkowska,1
+5896,Jóhann Jóhannsson,1
+5897,Jónsi & Alex,1
+5898,Kailash Kher,1
+5899,Kamisshake,1
+5900,Kaoma,1
+5901,Karen Souza,1
+5902,Karmella's Game,1
+5903,Kataklysm,1
+5904,Kate Nash,1
+5905,Kate Voegele,1
+5906,Kate Winslet,1
+5907,Katherine Jenkins,1
+5908,Katrina Parker,1
+5909,Kayo Dot,1
+5910,Kazik,1
+5911,Keith Fullerton Whitman,1
+5912,Keith Richards,1
+5913,Keith Sweat,1
+5914,Kele,1
+5915,Kelis,1
+5916,Kelly Clarkson,1
+5917,Ken Boothe,1
+5918,Kenny Loggins,1
+5919,Kenny Rogers,1
+5920,Kero Kero Bonito,1
+5921,Kids See Ghosts,1
+5922,Kids of 88,1
+5923,Kiesza,1
+5924,Kim Hiorthøy,1
+5925,Kim Mitchell,1
+5926,Kim Nowak,1
+5927,Kim Weston,1
+5928,Kina Grannis,1
+5929,King Conquer,1
+5930,King Missile,1
+5931,Kingdom of the Holy Sun,1
+5932,Kiroro,1
+5933,Kishi Bashi,1
+5934,Kitchens of Distinction,1
+5935,Klaus Lage,1
+5936,Knorkator,1
+5937,Kobranocka,1
+5938,Kode9 & LD,1
+5939,Kotipelto,1
+5940,Kočani Orkestar,1
+5941,Krishna Das,1
+5942,LIL PEEP,1
+5943,La Mosca Tsé-Tsé,1
+5944,La Sera,1
+5945,La Vela Puerca,1
+5946,Labradford,1
+5947,Ladyhawke,1
+5948,Lafee,1
+5949,Laing,1
+5950,Laleh,1
+5951,Landon Pigg,1
+5952,Lapalux,1
+5953,Lara & Reyes,1
+5954,Laura Branigan,1
+5955,Layo & Bushwacka!,1
+5956,Le Sport,1
+5957,Leadbelly,1
+5958,Lebo M,1
+5959,Lech Janerka,1
+5960,Lee Brice,1
+5961,Leftöver Crack,1
+5962,Leila K.,1
+5963,Leng Tch'e,1
+5964,Lento,1
+5965,Les Nubians,1
+5966,Lescop,1
+5967,Leviathan,1
+5968,Light This City,1
+5969,Lighthouse Family,1
+5970,Lightning Dust,1
+5971,Lights Out Asia,1
+5972,Lil' Wayne,1
+5973,Lindsay Lohan,1
+5974,Linea Aspera,1
+5975,Lions of March,1
+5976,Liquido,1
+5977,Lisa Ekdahl,1
+5978,Lisa Gerrard,1
+5979,Lisa Stansfield,1
+5980,Little Comets,1
+5981,Little Joy,1
+5982,Little Richard,1
+5983,Little Texas,1
+5984,Lizzy Mercier Descloux,1
+5985,Lloyd Banks,1
+5986,Lobo,1
+5987,Locrian,1
+5988,Lombard,1
+5989,Long Arm,1
+5990,Lord Creator,1
+5991,Lord Echo,1
+5992,Los Cafres,1
+5993,Los Delinqüentes,1
+5994,Los Látigos,1
+5995,Los Prisioneros,1
+5996,Lou Rawls,1
+5997,Louis XIV,1
+5998,Lovage,1
+5999,Love Is Colder Than Death,1
+6000,Lovehatehero,1
+6001,Loverboy,1
+6002,Low Roar,1
+6003,Lucie Silvas,1
+6004,Lucille Bogan,1
+6005,Ludwig van Beethoven,1
+6006,Luis Bacalov,1
+6007,Luke Bryan,1
+6008,Lunchmoney Lewis,1
+6009,Luther Vandross,1
+6010,MC Solaar,1
+6011,MILZ,1
+6012,MNDR,1
+6013,MNEK,1
+6014,MONORAL,1
+6015,Macy Gray,1
+6016,Mad Rad,1
+6017,Madcon,1
+6018,Made of Hate,1
+6019,Madeleine Peyroux,1
+6020,Maethelvin,1
+6021,Magik Markers,1
+6022,Magna Canta,1
+6023,Magnifico,1
+6024,Maia Hirasawa,1
+6025,Majestic Downfall,1
+6026,Makoto,1
+6027,Malaria!,1
+6028,Mallu Magalhães,1
+6029,Man Overboard,1
+6030,Man Without Country,1
+6031,Manfred Mann's Earth Band,1
+6032,Mannheim Steamroller,1
+6033,Maná,1
+6034,Maps & Atlases,1
+6035,Marcia Griffiths,1
+6036,Marcy Playground,1
+6037,Maria Rita,1
+6038,Mariah Carey & Whitney Houston,1
+6039,Marian Hill,1
+6040,Marika,1
+6041,Marika Hackman,1
+6042,Marilyn Monroe,1
+6043,Marina & the Diamonds,1
+6044,Marius Müller-Westernhagen,1
+6045,Mark Hollis,1
+6046,Mark Isham,1
+6047,Mark Knight & Funkagenda,1
+6048,Mark Wills,1
+6049,Marlena Shaw,1
+6050,Mars Red Sky,1
+6051,Marsheaux,1
+6052,Martha Reeves & The Vandellas,1
+6053,Martha Wainwright,1
+6054,Martika,1
+6055,Martin L. Gore,1
+6056,Martina McBride,1
+6057,Mary J. Blige,1
+6058,Mason vs Princess Superstar,1
+6059,Masterplan,1
+6060,Matanza,1
+6061,Matchbox Twenty,1
+6062,Mates of State,1
+6063,Matmatah,1
+6064,Matt Elliott,1
+6065,Matt Simons,1
+6066,Matt Wertz,1
+6067,Max Romeo & The Upsetters,1
+6068,Max Sedgley,1
+6069,Maxence Cyrin,1
+6070,Me And That Man,1
+6071,Measure,1
+6072,Mecano,1
+6073,Meg Myers,1
+6074,Meitz,1
+6075,Mekalek,1
+6076,Melanie C,1
+6077,Melissa Etheridge,1
+6078,Melissa Horn,1
+6079,Melody Club,1
+6080,Mercan Dede,1
+6081,Mercy Mercedes,1
+6082,Mesajah,1
+6083,Metallspürhunde,1
+6084,Metropolitan Jazz Affair,1
+6085,Metsatöll,1
+6086,Mia Vermillion,1
+6087,Michael Franti & Spearhead,1
+6088,Michael Gray,1
+6089,Michael McCann,1
+6090,Michel Sardou,1
+6091,Midlake,1
+6092,Migos,1
+6093,Mika,1
+6094,Milagres,1
+6095,Milburn,1
+6096,Milcho Leviev,1
+6097,Millionaires,1
+6098,Milo Greene,1
+6099,Mink DeVille,1
+6100,Minnie Riperton,1
+6101,Minsk,1
+6102,Mint Royale,1
+6103,Miracle Fortress,1
+6104,Misery Signals,1
+6105,Mississippi John Hurt,1
+6106,Missy Elliott,1
+6107,Mithotyn,1
+6108,Mitski,1
+6109,Modern Baseball,1
+6110,Mohammed Rafi,1
+6111,Monica,1
+6112,Monster Magnet,1
+6113,Monsters of Folk,1
+6114,Montgomery Gentry,1
+6115,Monty Python,1
+6116,Morningwood,1
+6117,Motograter,1
+6118,Mount Eerie,1
+6119,Mouth of the Architect,1
+6120,Moya Brennan,1
+6121,Mr Twin Sister,1
+6122,Mr. Big,1
+6123,Muna,1
+6124,Mura Masa,1
+6125,Murderdolls,1
+6126,Murray Head,1
+6127,Muzyka Końca Lata,1
+6128,Myrkgrav,1
+6129,Myrkur,1
+6130,M|O|O|N,1
+6131,N-Trance,1
+6132,N.O.H.A.,1
+6133,NEIKED,1
+6134,NERVO,1
+6135,NONONO,1
+6136,NX Zero,1
+6137,Nadia Carolina,1
+6138,Nancy Wilson,1
+6139,"Nas & Damian ""Jr. Gong"" Marley",1
+6140,Natalia Kills,1
+6141,Natalie Walker,1
+6142,Nate Ruess,1
+6143,Nationalteatern,1
+6144,Necare,1
+6145,Ned's Atomic Dustbin,1
+6146,Neil Sedaka,1
+6147,Neon Jungle,1
+6148,Neuraxis,1
+6149,Never Shout Never,1
+6150,New Edition,1
+6151,New Politics,1
+6152,Niall Horan,1
+6153,Nick Cave & Warren Ellis,1
+6154,Nick Lowe,1
+6155,Nico & Vinz,1
+6156,Nicolette Larson,1
+6157,Night Ranger,1
+6158,Nightnoise,1
+6159,Nikka Costa,1
+6160,Nina Hagen,1
+6161,Nite Jewel,1
+6162,No More,1
+6163,No Use for a Name,1
+6164,Noel Gallagher's High Flying Birds,1
+6165,Nomy,1
+6166,Nonpoint,1
+6167,Northaunt,1
+6168,Novo Amor,1
+6169,Nuclear Assault,1
+6170,Nusrat Fateh Ali Khan,1
+6171,ORANGE RANGE,1
+6172,Oathbreaker,1
+6173,Oblivians,1
+6174,Odyssey,1
+6175,Ofrin,1
+6176,"Oh, Sleeper",1
+6177,Ol' Dirty Bastard,1
+6178,Oliver Schories,1
+6179,Oliver Tank,1
+6180,Olivia Ruiz,1
+6181,Omar Akram,1
+6182,Omara Portuondo,1
+6183,Omi,1
+6184,On Broken Wings,1
+6185,Operation Ivy,1
+6186,Operator Please,1
+6187,Orchid,1
+6188,Oren Ambarchi,1
+6189,Organek,1
+6190,Orgatronics,1
+6191,Origin,1
+6192,Original Sin,1
+6193,Orishas,1
+6194,Orphan Songs,1
+6195,Orsten,1
+6196,Otherwise,1
+6197,Otis Redding,1
+6198,Ottmar Liebert,1
+6199,Ovlov,1
+6200,Owls,1
+6201,Oxbow,1
+6202,Ozymandias,1
+6203,PUP,1
+6204,Pacha Massive,1
+6205,Pacific Air,1
+6206,Pacific!,1
+6207,Paddock Park,1
+6208,Pagoda,1
+6209,Paige Armstrong,1
+6210,Paige Morgan,1
+6211,Panic Lift,1
+6212,Panteón Rococó,1
+6213,Paper Route,1
+6214,Paprika Korps,1
+6215,Pat Boone,1
+6216,Pat Metheny,1
+6217,Pato Fu,1
+6218,Patricia Kaas,1
+6219,Patrick Swayze,1
+6220,Paula Cole,1
+6221,Pauline London,1
+6222,Pennywise,1
+6223,Pepper,1
+6224,Percy Sledge,1
+6225,Perlieu,1
+6226,Perry Como,1
+6227,Pete and the Pirates,1
+6228,Peter & Gordon,1
+6229,Peter Kater,1
+6230,Peter Tosh,1
+6231,PeterLicht,1
+6232,Petey Pablo,1
+6233,Petite Meller,1
+6234,Peverelist,1
+6235,Pg.99,1
+6236,Phil Vassar,1
+6237,Philip Sayce Group,1
+6238,Philip Wesley,1
+6239,Pictureplane,1
+6240,Piperrak,1
+6241,Pity Sex,1
+6242,Plain White T's,1
+6243,Plants and Animals,1
+6244,Plazma,1
+6245,Plini,1
+6246,Plushgun,1
+6247,Pohlmann.,1
+6248,Poison,1
+6249,Popol Vuh,1
+6250,Populous,1
+6251,Porcelain Raft,1
+6252,Port Blue,1
+6253,Port O'Brien,1
+6254,Post Malone,1
+6255,Preoccupations,1
+6256,Prinzhorn Dance School,1
+6257,Priory,1
+6258,Priscilla Ahn,1
+6259,Promoe,1
+6260,Protomartyr,1
+6261,Public Enemy,1
+6262,Puddle of Mudd,1
+6263,Quasimoto,1
+6264,Queen Adreena,1
+6265,Quicksilver Messenger Service,1
+6266,RADWIMPS,1
+6267,Rachel Browne,1
+6268,Radio Citizen,1
+6269,Rafael Anton Irisarri,1
+6270,Rahim,1
+6271,Raison D'Être,1
+6272,Ramin Djawadi,1
+6273,Ramona Falls,1
+6274,Random Hand,1
+6275,Randy Crawford,1
+6276,Randy Newman,1
+6277,Randy Travis,1
+6278,Rascal Flatts,1
+6279,Rata Blanca,1
+6280,Raudive,1
+6281,Ray Charles,1
+6282,Razika,1
+6283,RazorBladeKisses,1
+6284,Razzberry,1
+6285,ReVamp,1
+6286,Red Five,1
+6287,Red House Painters,1
+6288,Red Velvet,1
+6289,Redbone,1
+6290,Rednek,1
+6291,Reik,1
+6292,Remo Drive,1
+6293,Renaud,1
+6294,Rev Theory,1
+6295,Reverend Bizarre,1
+6296,Reverend and the Makers,1
+6297,Revolting Cocks,1
+6298,Revolver,1
+6299,Rex Orange County,1
+6300,Rex the Dog,1
+6301,Richard Durand,1
+6302,Rick Astley,1
+6303,Rina Sawayama,1
+6304,Rio Reiser,1
+6305,Rise Of The Northstar,1
+6306,Rival Sons,1
+6307,Robby Roadsteamer,1
+6308,Robot Koch,1
+6309,Rodger Collins,1
+6310,Rodrigo Amarante,1
+6311,Rodriguez,1
+6312,Roger Sanchez,1
+6313,Rogue Traders,1
+6314,Romy Low,1
+6315,Ronan Hardiman,1
+6316,Room Eleven,1
+6317,Roots Manuva,1
+6318,Ros Sereysothea,1
+6319,Roudoudou,1
+6320,Roy Orbison,1
+6321,Ruby Falls,1
+6322,Russell Watson,1
+6323,Ryan Adams & The Cardinals,1
+6324,Ryan Bingham,1
+6325,SOHN,1
+6326,SR-71,1
+6327,SZA,1
+6328,Saetia,1
+6329,Saga,1
+6330,Saint Privat,1
+6331,Saltatio Mortis,1
+6332,Salter Cane,1
+6333,Sam Hunt,1
+6334,Sam Roberts,1
+6335,Sam and the Womp,1
+6336,Samantha Fox,1
+6337,Samaris,1
+6338,"Sammy Davis, Jr.",1
+6339,Samuel E. Wright,1
+6340,San Cisco,1
+6341,Sanctuary,1
+6342,Sandy e Junior,1
+6343,Sara Evans,1
+6344,Sarah Jaffe,1
+6345,Sarah Jarosz,1
+6346,Sarah Vaughan,1
+6347,Savage Garden,1
+6348,Savages,1
+6349,Savatage,1
+6350,Save Ferris,1
+6351,Saving Abel,1
+6352,Savoy,1
+6353,Saycet,1
+6354,Scarlett O'Hara,1
+6355,Scarlett Rabe,1
+6356,Schoolboy,1
+6357,Scott Matthews,1
+6358,Sea Of Treachery,1
+6359,Seal,1
+6360,Seals & Crofts,1
+6361,Seas of Years,1
+6362,Seaspin,1
+6363,Secret Service,1
+6364,Section 25,1
+6365,Selena Garcia,1
+6366,Senses Fail,1
+6367,Sexy Sushi,1
+6368,Shaka Ponk,1
+6369,Shakin' Stevens,1
+6370,Shanice,1
+6371,Sharon Van Etten,1
+6372,Shawn Lee,1
+6373,Shawn Mendes,1
+6374,Shazalakazoo,1
+6375,Shenandoah,1
+6376,Sherwood,1
+6377,Shivaree,1
+6378,Showbread,1
+6379,Sick Puppies,1
+6380,Sick of It All,1
+6381,Sidestepper,1
+6382,Sidney Samson,1
+6383,Siege,1
+6384,Sigala,1
+6385,Signe Tollefsen,1
+6386,Silje Nergaard,1
+6387,Silly Wizard,1
+6388,Silvio Rodríguez,1
+6389,Simian,1
+6390,Sister Hazel,1
+6391,Sixpence None the Richer,1
+6392,Sixth June,1
+6393,Sixx:A.M.,1
+6394,Skaos,1
+6395,Skillet,1
+6396,Skin Yard,1
+6397,Skinlab,1
+6398,Skinny Patrini,1
+6399,Skunk Anansie,1
+6400,Sky Eats Airplane,1
+6401,Sky Ferreira,1
+6402,Sky Larkin,1
+6403,Sky Sailing,1
+6404,Skyfire,1
+6405,Skyforger,1
+6406,Skálmöld,1
+6407,Slash's Snakepit,1
+6408,Slaughter To Prevail,1
+6409,Sleeping with Sirens,1
+6410,Sloan,1
+6411,Slowblow,1
+6412,Slum Village,1
+6413,Small Black,1
+6414,Smile,1
+6415,Smokey Robinson and The Miracles,1
+6416,Snakeskin,1
+6417,Social Distortion,1
+6418,Sohodolls,1
+6419,Sola Rosa,1
+6420,Soldiers of Jah Army,1
+6421,Solid Groove,1
+6422,Solomon Burke,1
+6423,Son By Four,1
+6424,Sonny James,1
+6425,Sophie,1
+6426,Soul Coughing,1
+6427,South,1
+6428,Space,1
+6429,Spacemen 3,1
+6430,Spank Rock,1
+6431,Sparks The Rescue,1
+6432,Spazz,1
+6433,Split Enz,1
+6434,Squeeze,1
+6435,St. South,1
+6436,Stacey Kent,1
+6437,Stam1na,1
+6438,Star Fucking Hipsters,1
+6439,Star One,1
+6440,Starsplash,1
+6441,State Champs,1
+6442,Steamhammer,1
+6443,Stephen Malkmus,1
+6444,Stephen Malkmus and the Jicks,1
+6445,Stevie Nicks,1
+6446,Stillste Stund,1
+6447,Strand of Oaks,1
+6448,Strawberry Switchblade,1
+6449,Street Sweeper Social Club,1
+6450,Sturm und Drang,1
+6451,Sub Zero,1
+6452,Subkulture,1
+6453,Suburban Legends,1
+6454,Sugar Minott,1
+6455,Sugarcult,1
+6456,Summer Camp,1
+6457,Summer Heart,1
+6458,Summer of Haze,1
+6459,Sunset Strippers,1
+6460,Superbus,1
+6461,Superchunk,1
+6462,Survivor,1
+6463,Susan Boyle,1
+6464,Susana Baca,1
+6465,Suspiria,1
+6466,Swirlies,1
+6467,Syd Matters,1
+6468,Syl Johnson,1
+6469,Sylvan Esso,1
+6470,Syven,1
+6471,Sérgio Mendes & Brasil '66,1
+6472,T'Pau,1
+6473,T-Bone Walker,1
+6474,T-Pain,1
+6475,TK from 凛として時雨,1
+6476,TWICE,1
+6477,Taco,1
+6478,Tahiti 80,1
+6479,Tal Bachman,1
+6480,Talkdemonic,1
+6481,Tamir Hendelman,1
+6482,Tanita Tikaram,1
+6483,Tantrum Desire,1
+6484,Tape Five,1
+6485,Taylor Dayne,1
+6486,Teach-In,1
+6487,Technoir,1
+6488,Tedeschi Trucks Band,1
+6489,Teenage Fanclub,1
+6490,Tei Shi,1
+6491,Tender Forever,1
+6492,Terence Trent D'Arby,1
+6493,Terra Tenebrosa,1
+6494,Teräsbetoni,1
+6495,Test Icicles,1
+6496,Textures,1
+6497,Teyana Taylor,1
+6498,That Handsome Devil,1
+6499,The 88,1
+6500,The Academy Is...,1
+6501,The Agony Scene,1
+6502,The Angelic Process,1
+6503,The Arusha Accord,1
+6504,The Association,1
+6505,The Automatic,1
+6506,The Be Good Tanyas,1
+6507,The Black Ryder,1
+6508,The Blackout,1
+6509,The Blood Brothers,1
+6510,The Blood of Heroes,1
+6511,The Bodysnatchers,1
+6512,The Boo Radleys,1
+6513,The Books and José González,1
+6514,The BossHoss,1
+6515,The Boy Will Drown,1
+6516,The Brook Lee Catastrophe,1
+6517,The Budos Band,1
+6518,The Buggles,1
+6519,The Car Is On Fire,1
+6520,The Chariot,1
+6521,The Clientele,1
+6522,The Cloud Room,1
+6523,The Cooper Temple Clause,1
+6524,The Corrs,1
+6525,The Count Five,1
+6526,The Crazy World Of Arthur Brown,1
+6527,The Daysleepers,1
+6528,The Dead 60s,1
+6529,The Dears,1
+6530,The Devil Makes Three,1
+6531,The Dirty,1
+6532,The Doll,1
+6533,The Downtown Fiction,1
+6534,The Drifters,1
+6535,The English Beat,1
+6536,The Ethiopians,1
+6537,The Expendables,1
+6538,The Fabulous Thunderbirds,1
+6539,The Fashion,1
+6540,The Flock,1
+6541,The Four Tops,1
+6542,The Gaslamp Killer,1
+6543,The Getaway Plan,1
+6544,The Glove,1
+6545,The Go! Team,1
+6546,The Gourds,1
+6547,The Grass Roots,1
+6548,The Hellacopters,1
+6549,The Heptones,1
+6550,The High Numbers,1
+6551,The Highwaymen,1
+6552,The Honorary Title,1
+6553,The Horny Bitches,1
+6554,The Horrible Crowes,1
+6555,The Horrorist,1
+6556,The Hu,1
+6557,The Impressions,1
+6558,The Japanese House,1
+6559,The Jimmy Castor Bunch,1
+6560,The Knocks,1
+6561,The Last Shadow Puppets,1
+6562,The Left Banke,1
+6563,The Legendary Pink Dots,1
+6564,The Lemonheads,1
+6565,The Lounge Lizards,1
+6566,The Lovely Feathers,1
+6567,The Low Anthem,1
+6568,The Magic Numbers,1
+6569,The Marketts,1
+6570,The Matthew Herbert Big Band,1
+6571,The Metros,1
+6572,The Miracles,1
+6573,The Moldy Peaches,1
+6574,The Monkees,1
+6575,The Moon and the Nightspirit,1
+6576,The Morning Benders,1
+6577,The Music,1
+6578,The Nightwatchman,1
+6579,The O'Jays,1
+6580,The Ordinary Boys,1
+6581,The Partisans,1
+6582,The Penny Black Remedy,1
+6583,The Peter Malick Group,1
+6584,The Pink Spiders,1
+6585,The Pioneers,1
+6586,The Pretty Reckless,1
+6587,The Pussycat Dolls,1
+6588,The Raincoats,1
+6589,The Rascals,1
+6590,The Rasmus,1
+6591,The Reflecting Skin,1
+6592,The Rifles,1
+6593,The Rooftop Singers,1
+6594,The Royal Concept,1
+6595,The Scene Aesthetic,1
+6596,The Scientists,1
+6597,The Searchers,1
+6598,The Seekers,1
+6599,The Shamen,1
+6600,The Similou,1
+6601,The Sins of Thy Beloved,1
+6602,The Slackers,1
+6603,The Sleeping,1
+6604,The Sonics,1
+6605,The Soup Dragons,1
+6606,The Stone Foxes,1
+6607,The Story So Far,1
+6608,The Supermen Lovers,1
+6609,The Supervillains,1
+6610,The Supremes,1
+6611,The Swell Season,1
+6612,The Tear Garden,1
+6613,The The,1
+6614,The Tokens,1
+6615,The Undisputed Truth,1
+6616,The Unguided,1
+6617,The Uniques,1
+6618,The United States of America,1
+6619,The Vapors,1
+6620,The Weather Girls,1
+6621,The Wedding Present,1
+6622,The West Coast Pop Art Experimental Band,1
+6623,The World Is a Beautiful Place & I Am No Longer Afraid to Die,1
+6624,The Yellow Monkey,1
+6625,The-Dream,1
+6626,Them,1
+6627,Thirteen Senses,1
+6628,This Century,1
+6629,This Romantic Tragedy,1
+6630,Thomas Jack,1
+6631,Thompson Square,1
+6632,Three Dog Night,1
+6633,Throwdown,1
+6634,Thunderclap Newman,1
+6635,Tiffany,1
+6636,Tiken Jah Fakoly,1
+6637,Times New Viking,1
+6638,Times of Grace,1
+6639,Tinchy Stryder,1
+6640,Tindersticks,1
+6641,Titiyo,1
+6642,Toadies,1
+6643,Tobacco,1
+6644,Tobias Jesso Jr.,1
+6645,Tokio Hotel,1
+6646,Tom Tom Club,1
+6647,Tom Zé,1
+6648,Tonight Alive,1
+6649,Tony Toni Toné,1
+6650,Tor,1
+6651,Torture Killer,1
+6652,Toumani Diabaté's Symmetric Orchestra,1
+6653,Tove Styrke,1
+6654,Tower of Rome,1
+6655,Toxic Holocaust,1
+6656,Trace Adkins,1
+6657,Tracey Chattaway,1
+6658,Tractile,1
+6659,Transplants,1
+6660,Trapt,1
+6661,Tristan Prettyman,1
+6662,Trobar de Morte,1
+6663,Tsunami Bomb,1
+6664,Tubelord,1
+6665,Tulipa Ruiz,1
+6666,Turbo,1
+6667,Tut Tut Child,1
+6668,Tvangeste,1
+6669,Tweaker,1
+6670,Ty Segall,1
+6671,Tyler Hilton,1
+6672,Tyrese,1
+6673,Tyrone Davis,1
+6674,Uh Huh Her,1
+6675,Ultraje A Rigor,1
+6676,Uncle Acid & the Deadbeats,1
+6677,Under Byen,1
+6678,Uneven Structure,1
+6679,Unsun,1
+6680,Unwritten Law,1
+6681,Upon a Burning Body,1
+6682,Urban Symphony,1
+6683,Vance Joy,1
+6684,Vanessa Carlton,1
+6685,Vanna,1
+6686,Varien,1
+6687,Vaya Con Dios,1
+6688,Verjnuarmu,1
+6689,Veronica Falls,1
+6690,Vic Mensa,1
+6691,Vicente Fernández,1
+6692,Vigiland,1
+6693,Viikate,1
+6694,Virgin,1
+6695,Vladislav Delay,1
+6696,Voices Of Black,1
+6697,Voivod,1
+6698,Volumes,1
+6699,Vomitory,1
+6700,Voo Voo,1
+6701,WWO,1
+6702,Wailing Souls,1
+6703,Wake Owl,1
+6704,Wall of Voodoo,1
+6705,Walsh & McAuley,1
+6706,Wanda Jackson,1
+6707,Wang Chung,1
+6708,War,1
+6709,Warrant,1
+6710,Wave Machines,1
+6711,Wax,1
+6712,Wayne Shorter,1
+6713,We Are the Fallen,1
+6714,Weathertunes,1
+6715,Wet,1
+6716,White Hills,1
+6717,Whitney Houston,1
+6718,Wild Belle,1
+6719,Wild Child,1
+6720,Will Smith,1
+6721,William Basinski,1
+6722,William Orbit,1
+6723,Wilson Pickett,1
+6724,Windy & Carl,1
+6725,Wings,1
+6726,Wintersleep,1
+6727,With Blood Comes Cleansing,1
+6728,Wolf Gang,1
+6729,Woods of Ypres,1
+6730,Woody Guthrie,1
+6731,Work Drugs,1
+6732,Working For A Nuclear Free City,1
+6733,World Party,1
+6734,Wynardtage,1
+6735,X-Perience,1
+6736,X-Ray Spex,1
+6737,Year of No Light,1
+6738,Years & Years,1
+6739,Yma Sumac,1
+6740,Yoav,1
+6741,York,1
+6742,"You, Me, and Everyone We Know",1
+6743,Young Knives,1
+6744,Youssou N'Dour,1
+6745,Zac Brown Band,1
+6746,Zakk Wylde,1
+6747,Zakopower,1
+6748,Zap Mama,1
+6749,Zeal & Ardor,1
+6750,Zebda,1
+6751,Zebrahead,1
+6752,Ziggy Marley & The Melody Makers,1
+6753,Zone,1
+6754,Zoot Woman,1
+6755,Zoë Keating,1
+6756,[spunge],1
+6757,cLOUDDEAD,1
+6758,dead prez,1
+6759,jj,1
+6760,miaou,1
+6761,port-royal,1
+6762,submerse,1
+6763,the GazettE,1
+6764,Étienne de Crécy,1
+6765,Órla Fallon,1
+6766,Ёлка,1
+6767,Ані Лорак,1
+6768,Браво,1
+6769,Валентин Стрыкало,1
+6770,Время и стекло,1
+6771,Вячеслав Бутусов,1
+6772,Глюкоза,1
+6773,Иванушки International,1
+6774,Кипелов,1
+6775,Леприконсы,1
+6776,Луна,1
+6777,Любэ,1
+6778,Машина времени,1
+6779,НЮША,1
+6780,Нейромонах Феофан,1
+6781,Нэнси,1
+6782,Океан Ельзи,1
+6783,Торба-на-Круче,1
+6784,Чичерина,1
+6785,Элизиум,1
+6786,Ю-Питер,1
+6787,Юта,1
+6788,Янка Дягилева,1
+6789,ундервуд,1
+6790,スピッツ,1
+6791,中島美嘉,1
+6792,周杰倫,1
+6793,坂本九,1
+6794,嶺川貴子,1
+6795,平沢進,1
+6796,矢井田瞳,1
+6797,米津玄師,1
+6798,譚盾,1
+6799,鷺巣詩郎,1
+6800,소녀시대,1

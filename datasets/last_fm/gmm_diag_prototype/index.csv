@@ -1,0 +1,9 @@
+label,gmm_path,artists_path,num_artists
+break,break.gmm.npz,break.artists.csv,150
+bridge,bridge.gmm.npz,bridge.artists.csv,460
+chorus,chorus.gmm.npz,chorus.artists.csv,4812
+inst,inst.gmm.npz,inst.artists.csv,1763
+intro,intro.gmm.npz,intro.artists.csv,3013
+outro,outro.gmm.npz,outro.artists.csv,1715
+solo,solo.gmm.npz,solo.artists.csv,2149
+verse,verse.gmm.npz,verse.artists.csv,4176
