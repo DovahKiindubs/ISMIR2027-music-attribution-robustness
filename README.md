@@ -41,16 +41,10 @@ For CPU tests, install the appropriate Torch 2.5.1 build and
 ## Data
 
 Frozen query segmentation and [generation prompts](datasets/metadata/suno_prompts.md)
-are included. Query audio is distributed separately as `AI_gen_audio.zip` with
-`AI_gen_audio.zip.sha256` in GitHub Releases. Download both files to the repository
-root, then verify and extract (on Linux, use `sha256sum -c` instead of `shasum`):
+are included. Query audio is distributed separately as `AI_gen_audio.zip`. Download the file to the repository
+root, then extract.
 
-```bash
-shasum -a 256 -c AI_gen_audio.zip.sha256
-unzip AI_gen_audio.zip -d datasets
-```
-
-This creates `datasets/AI_gen/audios/001_v01.mp3`, etc. The archive contains the
+The archive contains the
 100 original MP3s without transcoding. The metadata restore command places the
 manifest and structure JSON under `datasets/AI_gen/`. Artist/title information
 stays in metadata, not filenames.
