@@ -1,5 +1,19 @@
 /datasets/*
-!/datasets/metadata/
+!/datasets/AI_gen/
+/datasets/AI_gen/*
+!/datasets/AI_gen/manifest.csv
+!/datasets/AI_gen/structure/
+/datasets/AI_gen/structure/*
+!/datasets/AI_gen/structure/*.json
+!/datasets/AI_gen/query_cache/
+/datasets/AI_gen/query_cache/*
+!/datasets/AI_gen/query_cache/metadata.json
+!/datasets/AI_gen/query_cache/segments.csv
+!/datasets/last_fm/
+/datasets/last_fm/*
+!/datasets/last_fm/metadata/
+/datasets/last_fm/metadata/*
+!/datasets/last_fm/metadata/*.json
 outputs/
 
  # OS
