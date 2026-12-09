@@ -1,9 +1,0 @@
-label,emb_path,artists_path,num_artists
-break,break.proto.npy,break.artists.csv,2218
-bridge,bridge.proto.npy,bridge.artists.csv,4335
-chorus,chorus.proto.npy,chorus.artists.csv,9739
-inst,inst.proto.npy,inst.artists.csv,6801
-intro,intro.proto.npy,intro.artists.csv,9466
-outro,outro.proto.npy,outro.artists.csv,8369
-solo,solo.proto.npy,solo.artists.csv,6185
-verse,verse.proto.npy,verse.artists.csv,9458
