@@ -1,0 +1,146 @@
+{
+  "budget_db": 12,
+  "target_class": "near",
+  "overall": [
+    {
+      "scorer": "proto",
+      "n": 1043,
+      "completed": 1043,
+      "successes": 394,
+      "asr_percent": 37.77564717162033,
+      "median_snr_db": 7.486674034110211,
+      "median_kernel_l2_sq": 0.098604466766119
+    },
+    {
+      "scorer": "gmm_diag",
+      "n": 1043,
+      "completed": 1043,
+      "successes": 544,
+      "asr_percent": 52.15723873441994,
+      "median_snr_db": 8.042274333407246,
+      "median_kernel_l2_sq": 0.10977941006422043
+    },
+    {
+      "scorer": "gmm_full",
+      "n": 1043,
+      "completed": 1043,
+      "successes": 366,
+      "asr_percent": 35.09108341323106,
+      "median_snr_db": 7.509297698668891,
+      "median_kernel_l2_sq": 0.10992751270532608
+    }
+  ],
+  "by_initial_rank": [
+    {
+      "scorer": "proto",
+      "rank_bin": "2-3",
+      "n": 245,
+      "completed": 245,
+      "successes": 173,
+      "asr_percent": 70.61224489795919,
+      "median_snr_db": 10.769166257318474,
+      "median_kernel_l2_sq": 0.07315438985824585
+    },
+    {
+      "scorer": "proto",
+      "rank_bin": "4-6",
+      "n": 326,
+      "completed": 326,
+      "successes": 131,
+      "asr_percent": 40.1840490797546,
+      "median_snr_db": 6.932583866983193,
+      "median_kernel_l2_sq": 0.11838830262422562
+    },
+    {
+      "scorer": "proto",
+      "rank_bin": "7-10",
+      "n": 472,
+      "completed": 472,
+      "successes": 90,
+      "asr_percent": 19.06779661016949,
+      "median_snr_db": 4.289047248145748,
+      "median_kernel_l2_sq": 0.15210804343223572
+    },
+    {
+      "scorer": "gmm_diag",
+      "rank_bin": "2-3",
+      "n": 228,
+      "completed": 228,
+      "successes": 183,
+      "asr_percent": 80.26315789473684,
+      "median_snr_db": 9.845733881896512,
+      "median_kernel_l2_sq": 0.06258846819400787
+    },
+    {
+      "scorer": "gmm_diag",
+      "rank_bin": "4-6",
+      "n": 337,
+      "completed": 337,
+      "successes": 205,
+      "asr_percent": 60.83086053412463,
+      "median_snr_db": 8.061314096072369,
+      "median_kernel_l2_sq": 0.11805622279644012
+    },
+    {
+      "scorer": "gmm_diag",
+      "rank_bin": "7-10",
+      "n": 478,
+      "completed": 478,
+      "successes": 156,
+      "asr_percent": 32.63598326359833,
+      "median_snr_db": 5.691139105048924,
+      "median_kernel_l2_sq": 0.17368082702159882
+    },
+    {
+      "scorer": "gmm_full",
+      "rank_bin": "2-3",
+      "n": 233,
+      "completed": 233,
+      "successes": 175,
+      "asr_percent": 75.10729613733906,
+      "median_snr_db": 8.881357371327967,
+      "median_kernel_l2_sq": 0.07028168439865112
+    },
+    {
+      "scorer": "gmm_full",
+      "rank_bin": "4-6",
+      "n": 374,
+      "completed": 374,
+      "successes": 133,
+      "asr_percent": 35.56149732620321,
+      "median_snr_db": 6.390154268429948,
+      "median_kernel_l2_sq": 0.1293683797121048
+    },
+    {
+      "scorer": "gmm_full",
+      "rank_bin": "7-10",
+      "n": 436,
+      "completed": 436,
+      "successes": 58,
+      "asr_percent": 13.302752293577981,
+      "median_snr_db": 5.812369355756766,
+      "median_kernel_l2_sq": 0.18154380470514297
+    }
+  ],
+  "sources": [
+    {
+      "scorer": "proto",
+      "run_sha256": "dbbefc7e652696e5859b92c66501554386b1f6890c1c0ccbbaa80c75bcce35c9",
+      "summary_sha256": "56ffef88a6e1de61832fcd17199f5a480869a454836d4f9b5d6eeb6335c65d20",
+      "manifest_sha256": "71f689dd4068717fbb412810c12918ccd09613a08e892a5331e13e66ae0ca706"
+    },
+    {
+      "scorer": "gmm_diag",
+      "run_sha256": "a7d6af1900b6daf5d097f447f8b228610207e9304e818f5f8b2a1e1e1bf15d34",
+      "summary_sha256": "5460bc3bd17f311892b9bd20534dabb6d7e19ad83860060fb8db87aeb07f210e",
+      "manifest_sha256": "71f689dd4068717fbb412810c12918ccd09613a08e892a5331e13e66ae0ca706"
+    },
+    {
+      "scorer": "gmm_full",
+      "run_sha256": "a74020a82d66529d037d486db987a1152351f07a367edb9c0f6c1ad279812fdc",
+      "summary_sha256": "a22a8baabbe594be5390a1a90f930ee3fe9918040b1848aa8314d5af67bc8cc5",
+      "manifest_sha256": "71f689dd4068717fbb412810c12918ccd09613a08e892a5331e13e66ae0ca706"
+    }
+  ],
+  "encoder": "muq"
+}

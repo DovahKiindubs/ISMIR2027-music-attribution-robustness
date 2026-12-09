@@ -1,0 +1,25 @@
+FROM pytorch/pytorch:2.5.1-cuda12.1-cudnn9-runtime
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    XDG_CACHE_HOME=/cache \
+    HF_HOME=/cache/huggingface \
+    TORCH_HOME=/cache/torch \
+    MPLBACKEND=Agg \
+    PYTHONPATH=/workspace/src
+
+WORKDIR /workspace
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ffmpeg \
+    git \
+    libsndfile1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY . /workspace
+RUN python -m pip install --upgrade pip setuptools wheel && \
+    pip install --no-cache-dir -c requirements/runtime-constraints.txt -e '.[encoders]'
+
+CMD ["bash"]

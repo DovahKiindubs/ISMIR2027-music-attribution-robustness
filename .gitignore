@@ -1,0 +1,42 @@
+/datasets/*
+!/datasets/metadata/
+outputs/
+
+ # OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+.local/
+.venv/
+.env
+
+# Locally cached model weights
+embedding/CLAP/src/laion_clap/*.pt
+
+# Logs
+*.log
+GEMINI.md
+
+# Build and verification artifacts
+build/
+dist/
+.coverage
+htmlcov/
+# Local authoring material excluded from the code release
+/paper/
+/tmp/
+/.tools/
+/allin1_temp/
+/tools/

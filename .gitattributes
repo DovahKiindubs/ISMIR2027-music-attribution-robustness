@@ -1,0 +1,4 @@
+# Preserve released metadata byte-for-byte, including original CRLF/trailing spaces.
+datasets/metadata/** -text whitespace=cr-at-eol,-blank-at-eol
+# Frozen manifest hashes must remain stable on all platforms.
+experiments/robustness_v2/manifests/** -text whitespace=cr-at-eol

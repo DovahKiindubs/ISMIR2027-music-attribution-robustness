@@ -1,0 +1,39 @@
+{
+  "audio_root": "/mlx_devbox/users/jiahang.123/playground/DD2411/datasets/AI_gen/audios",
+  "cache_version": 1,
+  "crop_seed": 0,
+  "embedding_dimension": 512,
+  "embeddings_sha256": "ac7c6f885c2d7a73afd4c5a01dac589234967d024acb069c8cbefd68350117de",
+  "encoder": "laion-clap",
+  "encoder_checkpoint": "630k-audioset-best.pt",
+  "encoder_checkpoint_sha256": "8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037",
+  "encoder_device": "cuda",
+  "exclude_labels": [
+    "end",
+    "start"
+  ],
+  "git_commit": "013c158a269c95501f42abe0062a5f7fba1bfc72",
+  "identity_index": "/mlx_devbox/users/jiahang.123/playground/DD2411/experiments/robustness_v2/manifests/ai_gen_identity.csv",
+  "identity_index_sha256": "a97037c234e86bcffe66f80eb7dca5aca729013a0ad458c6bb7774ed2beecc60",
+  "include_labels": [],
+  "label_counts": {
+    "break": 2,
+    "bridge": 28,
+    "chorus": 404,
+    "inst": 73,
+    "intro": 135,
+    "outro": 90,
+    "solo": 53,
+    "verse": 258
+  },
+  "max_tracks": 0,
+  "num_segments": 1043,
+  "num_tracks": 100,
+  "segments_sha256": "7e8ffdd6ad7384b900c19955cf5609fbd34a41a3ab6326dfe7e21a511814dbb8",
+  "skipped_segments": 0,
+  "structure_root": "/mlx_devbox/users/jiahang.123/playground/DD2411/datasets/AI_gen/structure",
+  "target_sample_rate": 48000,
+  "total_identity_tracks": 100,
+  "total_segment_duration_seconds": 20500.229999999938,
+  "release_note": "Runtime paths simplified to flat prompt/version filenames. Artist/title metadata and audio/embedding bytes retained."
+}

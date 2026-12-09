@@ -1,0 +1,6 @@
+[submodule "embedding/CLAP"]
+	path = embedding/CLAP
+	url = https://github.com/LAION-AI/CLAP.git
+[submodule "embedding/MuQ"]
+	path = embedding/MuQ
+	url = https://github.com/tencent-ailab/MuQ.git

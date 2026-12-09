@@ -1,0 +1,4 @@
+# Install from the repository root after installing the platform-specific Torch stack.
+# Bounds are maintained in pyproject.toml; this is not the historical paper lockfile.
+-c requirements/runtime-constraints.txt
+-e .[encoders]

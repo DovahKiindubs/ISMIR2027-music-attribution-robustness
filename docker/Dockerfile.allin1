@@ -1,0 +1,34 @@
+ARG BASE_IMAGE=pytorch/pytorch:2.2.2-cuda12.1-cudnn8-devel
+FROM ${BASE_IMAGE}
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    XDG_CACHE_HOME=/cache \
+    HF_HOME=/cache/huggingface \
+    TORCH_HOME=/cache/torch
+
+WORKDIR /workspace
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ffmpeg \
+    git \
+    libsndfile1 \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python -m pip install --upgrade pip setuptools wheel
+
+RUN pip install --index-url https://download.pytorch.org/whl/cu121 \
+    "torch==2.5.0+cu121" \
+    "torchaudio==2.5.0+cu121"
+
+RUN pip install "Cython<3"
+
+RUN pip install "git+https://github.com/CPJKU/madmom"
+
+RUN pip install "git+https://github.com/mir-aidj/all-in-one.git@refs/pull/36/head"
+
+RUN pip install --find-links https://whl.natten.org/cu121/torch2.5.0/ \
+    "natten==0.17.5+torch250cu121"
+
+CMD ["bash"]

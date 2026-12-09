@@ -1,0 +1,148 @@
+{
+  "budget_db": 12,
+  "target_class": "near",
+  "overall": [
+    {
+      "scorer": "proto",
+      "n": 1043,
+      "completed": 1043,
+      "successes": 638,
+      "asr_percent": 61.169702780441035,
+      "median_snr_db": 8.637836700125758,
+      "median_kernel_l2_sq": 0.08073990792036057
+    },
+    {
+      "scorer": "gmm_diag",
+      "n": 1043,
+      "completed": 1043,
+      "successes": 647,
+      "asr_percent": 62.032598274209015,
+      "median_snr_db": 8.649318975515598,
+      "median_kernel_l2_sq": 0.08229781687259674
+    },
+    {
+      "scorer": "gmm_full",
+      "n": 1043,
+      "completed": 1043,
+      "successes": 412,
+      "asr_percent": 39.50143815915628,
+      "median_snr_db": 8.373099515475724,
+      "median_kernel_l2_sq": 0.09371499344706535
+    }
+  ],
+  "by_initial_rank": [
+    {
+      "scorer": "proto",
+      "rank_bin": "2-3",
+      "n": 211,
+      "completed": 211,
+      "successes": 187,
+      "asr_percent": 88.62559241706161,
+      "median_snr_db": 10.743790706622235,
+      "median_kernel_l2_sq": 0.054643597453832626
+    },
+    {
+      "scorer": "proto",
+      "rank_bin": "4-6",
+      "n": 338,
+      "completed": 338,
+      "successes": 224,
+      "asr_percent": 66.27218934911242,
+      "median_snr_db": 8.58745120504974,
+      "median_kernel_l2_sq": 0.08833054453134537
+    },
+    {
+      "scorer": "proto",
+      "rank_bin": "7-10",
+      "n": 494,
+      "completed": 494,
+      "successes": 227,
+      "asr_percent": 45.95141700404859,
+      "median_snr_db": 6.928779318777197,
+      "median_kernel_l2_sq": 0.10828448832035065
+    },
+    {
+      "scorer": "gmm_diag",
+      "rank_bin": "2-3",
+      "n": 215,
+      "completed": 215,
+      "successes": 186,
+      "asr_percent": 86.51162790697674,
+      "median_snr_db": 11.543382179321505,
+      "median_kernel_l2_sq": 0.05238482728600502
+    },
+    {
+      "scorer": "gmm_diag",
+      "rank_bin": "4-6",
+      "n": 352,
+      "completed": 352,
+      "successes": 233,
+      "asr_percent": 66.19318181818181,
+      "median_snr_db": 8.008264652431091,
+      "median_kernel_l2_sq": 0.08401233702898026
+    },
+    {
+      "scorer": "gmm_diag",
+      "rank_bin": "7-10",
+      "n": 476,
+      "completed": 476,
+      "successes": 228,
+      "asr_percent": 47.89915966386555,
+      "median_snr_db": 6.771698305152187,
+      "median_kernel_l2_sq": 0.11607958748936653
+    },
+    {
+      "scorer": "gmm_full",
+      "rank_bin": "2-3",
+      "n": 225,
+      "completed": 225,
+      "successes": 165,
+      "asr_percent": 73.33333333333333,
+      "median_snr_db": 11.581194654745598,
+      "median_kernel_l2_sq": 0.05521664023399353
+    },
+    {
+      "scorer": "gmm_full",
+      "rank_bin": "4-6",
+      "n": 324,
+      "completed": 324,
+      "successes": 149,
+      "asr_percent": 45.98765432098765,
+      "median_snr_db": 7.085102278757511,
+      "median_kernel_l2_sq": 0.11690536141395569
+    },
+    {
+      "scorer": "gmm_full",
+      "rank_bin": "7-10",
+      "n": 494,
+      "completed": 494,
+      "successes": 98,
+      "asr_percent": 19.838056680161944,
+      "median_snr_db": 5.198921888022089,
+      "median_kernel_l2_sq": 0.16257895529270172
+    }
+  ],
+  "sources": [
+    {
+      "scorer": "proto",
+      "run_sha256": "b6be54665655bf9796782c51465e83225d77463fe0296002eabe4eedf5c4737c",
+      "summary_sha256": "71ed5800b67081a001c7f0e404a0ec2141a6581eb9a2df56f12911d3179b3760",
+      "manifest_sha256": "d70f3d45150fb68130073e75439d0b7122528531712918605c0e98154b9ac768"
+    },
+    {
+      "scorer": "gmm_diag",
+      "run_sha256": "904be60d19b3850bb4f23bd1f40240087532b8d624a4debd57f419c907a41c94",
+      "summary_sha256": "17b137eed80dc5f6372aadfedaf8bd3f8dde14faac43c11272e8880fc1e4540c",
+      "manifest_sha256": "d70f3d45150fb68130073e75439d0b7122528531712918605c0e98154b9ac768"
+    },
+    {
+      "scorer": "gmm_full",
+      "run_sha256": "809bb3c8211aca7d24bd369703f36a9e836960a4225ff904c18933d5828c2b28",
+      "summary_sha256": "6c3e1dbb4784efa19f31a65f8608615364a8018bc9da32932c8818897e0bdea9",
+      "manifest_sha256": "d70f3d45150fb68130073e75439d0b7122528531712918605c0e98154b9ac768"
+    }
+  ],
+  "encoder": "clap",
+  "release_manifest_sha256": "6c217a221a6fcffcaeee2572c1579b19a8d55c92b629c456034c7ddf90a6e207",
+  "release_note": "Paths and dataset ID changed; target artists, row order, scores and selection settings retained. Historical source hashes are unchanged."
+}

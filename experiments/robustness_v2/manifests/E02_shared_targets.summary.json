@@ -1,0 +1,87 @@
+{
+  "clean_prediction_sha256": {
+    "gmm_diag": "f7795e1c68ca8ab23d86b614bf48b384d5a3820bd74ccc3ec59b021a2ed1e607",
+    "gmm_full": "732271d2f034a2fafbd1c37f301438611f07c90af1b50915ca54bd4915a0afc2",
+    "proto": "d370d57c65719b36ae0e4f4d3696f1501f6600c18e92f0ced4cffec7ad4e9961"
+  },
+  "clean_ranking_sha256": {
+    "gmm_diag": "2d21546914d913dc70ecaa31aef966c244703a094eaa60dd8b9a247c83e6b35f",
+    "gmm_full": "6d2f71ef4ae2a9f07f83e6689e2673971506f29af20ef2e8ba5ae9030cce3ac3",
+    "proto": "12660318765b46d20fcdb971426b9b8f4af3eec4bdb79f48ab608f119ca7573c"
+  },
+  "clean_root": "/mlx_devbox/users/jiahang.123/playground/DD2411/outputs/robustness_v2/clean",
+  "exclusion_reasons": {
+    "gmm_diag": {
+      "far": {},
+      "near": {}
+    },
+    "gmm_full": {
+      "far": {},
+      "near": {}
+    },
+    "proto": {
+      "far": {},
+      "near": {}
+    }
+  },
+  "num_manifest_rows": 6258,
+  "num_segments": 1043,
+  "protocol": {
+    "far_rank_range": [
+      100,
+      500
+    ],
+    "near_rank_range": [
+      2,
+      10
+    ],
+    "scorers": [
+      "proto",
+      "gmm_diag",
+      "gmm_full"
+    ],
+    "selection_seed": "E02-local-v2",
+    "target_scope": "scorer-local",
+    "target_selection": "SHA-256(selection_seed, target_scorer, target_class, segment_id) modulo scorer-local rank candidates"
+  },
+  "summary": {
+    "gmm_diag": {
+      "far": {
+        "eligible": 1043,
+        "excluded": 0,
+        "total": 1043
+      },
+      "near": {
+        "eligible": 1043,
+        "excluded": 0,
+        "total": 1043
+      }
+    },
+    "gmm_full": {
+      "far": {
+        "eligible": 1043,
+        "excluded": 0,
+        "total": 1043
+      },
+      "near": {
+        "eligible": 1043,
+        "excluded": 0,
+        "total": 1043
+      }
+    },
+    "proto": {
+      "far": {
+        "eligible": 1043,
+        "excluded": 0,
+        "total": 1043
+      },
+      "near": {
+        "eligible": 1043,
+        "excluded": 0,
+        "total": 1043
+      }
+    }
+  },
+  "release_manifest_sha256": "6c217a221a6fcffcaeee2572c1579b19a8d55c92b629c456034c7ddf90a6e207",
+  "release_note": "Paths and dataset ID changed; target artists, row order, scores and selection settings retained. Historical source hashes are unchanged."
+}

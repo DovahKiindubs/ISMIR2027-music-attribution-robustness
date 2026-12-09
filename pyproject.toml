@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-attribution"
+version = "0.1.0"
+description = "Structure-aware music attribution robustness experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "librosa",
+  "numpy>=1.24.2,<2.0",
+  "scipy>=1.15.0",
+  "torch",
+  "soundfile",
+  "matplotlib",
+  "scikit-learn",
+  "joblib",
+]
+
+[project.optional-dependencies]
+encoders = [
+  "torchaudio", "torchvision", "transformers>=4.51.3,<5",
+  "einops", "nnAudio", "x_clip", "easydict", "torchlibrosa", "ftfy",
+  "braceexpand", "webdataset", "wget", "regex", "h5py", "progressbar",
+  "tqdm", "pandas>=2.2.0", "umap-learn",
+]
+dev = ["pytest>=8"]
+
+[project.scripts]
+music-attribution = "music_attribution.cli:main"
+music-attribution-attack = "music_attribution.attacks.budgeted:main"
+music-attribution-targets = "music_attribution.data.targets:main"
+music-attribution-summarize = "music_attribution.analysis.summarize:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
